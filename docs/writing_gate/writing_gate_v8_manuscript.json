@@ -1,7 +1,7 @@
 [
   {
-    "file": "Manuscript_en_v7_InjuryPrevention.md",
-    "chars": 35347,
+    "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\Manuscript_en_v8_InjuryPrevention.md",
+    "chars": 35373,
     "level": "PASS_WITH_WARN",
     "reason": "存在 3 处警告项，需逐条判断后改写",
     "ai": {
@@ -616,8 +616,8 @@
         },
         {
           "index": 121,
-          "score": 17.3,
-          "len": 446
+          "score": 16.2,
+          "len": 472
         },
         {
           "index": 122,
@@ -726,8 +726,8 @@
         "severity": "warn",
         "advice": "密度门控；单次出现不必改，≥阈值时用具体证据替换（'robust performance' → 'RMSE 2.1→1.3'）。",
         "match": "robust",
-        "offset": 34375,
-        "end": 34381,
+        "offset": 34401,
+        "end": 34407,
         "line": 217,
         "paragraph": 84
       },
@@ -1049,7 +1049,7 @@
         "match": "Note: Log-linear annual change from ordi…",
         "line": 217,
         "paragraph": 84,
-        "offset": 34285
+        "offset": 34311
       }
     ],
     "suppressed": [

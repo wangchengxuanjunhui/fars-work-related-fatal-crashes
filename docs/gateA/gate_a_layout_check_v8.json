@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27 05:07:55",
+ "generated": "2026-12-27 05:24:24",
  "documents": {
   "main": {
    "scope": "main",
-   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v7_InjuryPrevention.pdf",
-   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v7_InjuryPrevention.docx",
-   "pdf_sha256": "72bea1aaf99313f91af142097e60df8c82f4c9535fb285c0965229b7f84d3d98",
-   "docx_sha256": "1d935832d14ea0115f259df2ed8b678ea08d006e488962393c21bd521f008e26",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v8_InjuryPrevention.pdf",
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v8_InjuryPrevention.docx",
+   "pdf_sha256": "d1a6856ea38cbb905d94abba93a60e95f9adb00c7b086e5e0fab4366e289e0a8",
+   "docx_sha256": "f4662c2a4d21b7ae3c8fea99d656de1cdb9c6dd73d81c89c25c95ce59cc007bc",
    "pages": 12,
    "page_size_a4": true,
    "out_of_page_blocks": [],
@@ -165,7 +165,7 @@
     },
     {
      "page": 11,
-     "chars": 2582,
+     "chars": 2608,
      "text_bbox": [
       72.0,
       72.6,
@@ -197,10 +197,10 @@
   },
   "appendix": {
    "scope": "appendix",
-   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v7_InjuryPrevention.pdf",
-   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v7_InjuryPrevention.docx",
-   "pdf_sha256": "33fb72144db20e26ab91af812e3ab1b5b9ab872cbe883447794b5158f6e9f30b",
-   "docx_sha256": "7ca962564c763ead6470acfef4aa85012ac10868b77abeaa3217d72e3c9a9ce2",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v8_InjuryPrevention.pdf",
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v8_InjuryPrevention.docx",
+   "pdf_sha256": "605905e51e6c40e19ab621abe887fb06eda2694ec8375229008428eac9c31239",
+   "docx_sha256": "c307dbf6f0b4d68a905ad1e6d827534854c0dec31b842dbc78cbfec81f0b2a0e",
    "pages": 2,
    "page_size_a4": true,
    "out_of_page_blocks": [],

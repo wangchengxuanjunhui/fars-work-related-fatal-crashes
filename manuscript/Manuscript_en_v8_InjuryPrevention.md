@@ -200,7 +200,7 @@ FARS recorded 24,102 work-related road traffic deaths over 25 years, a declining
 | 2021 | 43,230 | 873 | 843 | 2.02 | 4,616 | 356 | 11.50 | 986.45 | 5,845 |
 | 2024 | 39,254 | 857 | 810 | 2.18 | 5,304 | 356 | 14.42 | 1,001.39 | 6,517 |
 
-Note: Work-related deaths were decedents with WORK_INJ=1 (Fatal Injury at Work) in the person table. Work-related fatal crashes were crashes with at least one such decedent. MAR, missing-at-random: all fatalities multiplied by the work-related share among decedents coded 0 or 1. Upper bound: all unknown (9) and redacted (7) decedents counted as work-related; sensitivity only. The full 25-year series is available from the corresponding author.
+Note: Work-related deaths were decedents with WORK_INJ=1 (Fatal Injury at Work) in the person table. Work-related fatal crashes were crashes with at least one such decedent. MAR, missing-at-random: all fatalities multiplied by the work-related share among decedents coded 0 or 1. Upper bound: all unknown (9) and redacted (7) decedents counted as work-related; sensitivity only. The full 25-year series is available in the public repository (data/national_year_panel.csv).
 
 ### Table 2. Annual trends in work-related road traffic fatalities, 2000–2024
 

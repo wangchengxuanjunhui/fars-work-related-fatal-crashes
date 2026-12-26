@@ -1,7 +1,7 @@
 [
   {
-    "file": "STROBE_checklist_en_v7.md",
-    "chars": 23790,
+    "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\STROBE_checklist_en_v8.md",
+    "chars": 23870,
     "level": "PASS_WITH_WARN",
     "reason": "存在 2 处警告项，需逐条判断后改写",
     "ai": {
@@ -247,7 +247,7 @@
         {
           "index": 47,
           "score": 19.0,
-          "len": 1058
+          "len": 1138
         }
       ]
     },

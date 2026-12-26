@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-27 05:07:52",
- "source_main": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\Manuscript_en_v7_InjuryPrevention.md",
- "source_main_sha256": "87462fe9dedbaf381c15a9d6f0040b3dbe8741a9be1d10435edb11185944c96e",
- "source_appendix": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\Appendix_en_v7_InjuryPrevention.md",
- "source_appendix_sha256": "ae5c0b4cf34b5c6ca88467a4ec8465bb94c5152fdd638a7e01edaa36bd744137",
+ "generated": "2026-12-27 05:24:20",
+ "source_main": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\Manuscript_en_v8_InjuryPrevention.md",
+ "source_main_sha256": "3c8238822bde87e0ef62f1b2e919f2fc6af4a5c7c6565392d8ee9ce9ef22e9e8",
+ "source_appendix": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\Appendix_en_v8_InjuryPrevention.md",
+ "source_appendix_sha256": "4ee46f1635c4ecfef6b4f76c43f0035e140e9c4893d4cb89d1168c28691e474a",
  "main": {
-  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v7_InjuryPrevention.docx",
-  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v7_InjuryPrevention.pdf",
-  "docx_sha256": "1d935832d14ea0115f259df2ed8b678ea08d006e488962393c21bd521f008e26",
-  "pdf_sha256": "72bea1aaf99313f91af142097e60df8c82f4c9535fb285c0965229b7f84d3d98",
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v8_InjuryPrevention.docx",
+  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v8_InjuryPrevention.pdf",
+  "docx_sha256": "f4662c2a4d21b7ae3c8fea99d656de1cdb9c6dd73d81c89c25c95ce59cc007bc",
+  "pdf_sha256": "d1a6856ea38cbb905d94abba93a60e95f9adb00c7b086e5e0fab4366e289e0a8",
   "pdf_pages": 12,
   "blocks": 119,
   "counts": {
@@ -73,7 +73,7 @@
    },
    {
     "page": 11,
-    "chars": 2392,
+    "chars": 2418,
     "head": "Page 11 of 12 Tables Table 1. National work-related road traffic fatalities and fatal crashes, selected years, 2000–2024 Year All "
    },
    {
@@ -84,10 +84,10 @@
   ]
  },
  "appendix": {
-  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v7_InjuryPrevention.docx",
-  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v7_InjuryPrevention.pdf",
-  "docx_sha256": "7ca962564c763ead6470acfef4aa85012ac10868b77abeaa3217d72e3c9a9ce2",
-  "pdf_sha256": "33fb72144db20e26ab91af812e3ab1b5b9ab872cbe883447794b5158f6e9f30b",
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v8_InjuryPrevention.docx",
+  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v8_InjuryPrevention.pdf",
+  "docx_sha256": "c307dbf6f0b4d68a905ad1e6d827534854c0dec31b842dbc78cbfec81f0b2a0e",
+  "pdf_sha256": "605905e51e6c40e19ab621abe887fb06eda2694ec8375229008428eac9c31239",
   "pdf_pages": 2,
   "blocks": 9,
   "counts": {
@@ -114,13 +114,13 @@
  },
  "word_pdf": {
   "main": {
-   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v7_InjuryPrevention.docx",
-   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v7_InjuryPrevention.pdf",
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v8_InjuryPrevention.docx",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v8_InjuryPrevention.pdf",
    "pages": 12
   },
   "appendix": {
-   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v7_InjuryPrevention.docx",
-   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v7_InjuryPrevention.pdf",
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v8_InjuryPrevention.docx",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v8_InjuryPrevention.pdf",
    "pages": 2
   }
  },
@@ -292,6 +292,14 @@
   {
    "key": "Appendix Tables A1 and A2",
    "present": true
+  },
+  {
+   "key": "The full 25-year series is available in the public repository (data/national_year_panel.csv)",
+   "present": true
+  },
+  {
+   "key": "data/national_year_panel.csv",
+   "present": true
   }
  ],
  "pdf_text_checks_appendix": [
@@ -400,7 +408,7 @@
    "present": true
   },
   {
-   "key": "Manuscript_en_v7_InjuryPrevention.md",
+   "key": "Manuscript_en_v8_InjuryPrevention.md",
    "present": true
   },
   {
@@ -411,6 +419,14 @@
  "pdf_absent_checks": [
   {
    "key": "1 supplementary table",
+   "absent": true
+  },
+  {
+   "key": "from the corresponding author",
+   "absent": true
+  },
+  {
+   "key": "corresponding author",
    "absent": true
   }
  ],
