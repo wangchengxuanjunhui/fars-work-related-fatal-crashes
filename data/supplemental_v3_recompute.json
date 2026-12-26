@@ -1,0 +1,533 @@
+{
+  "func_sys": {
+    "rows": [
+      {
+        "code": "1",
+        "label": "Interstate",
+        "wi1": 2998,
+        "non_wi1": 41811,
+        "all": 44809
+      },
+      {
+        "code": "2",
+        "label": "Principal Arterial - Other Freeways and Expressways",
+        "wi1": 442,
+        "non_wi1": 15355,
+        "all": 15797
+      },
+      {
+        "code": "3",
+        "label": "Principal Arterial - Other",
+        "wi1": 2024,
+        "non_wi1": 104194,
+        "all": 106218
+      },
+      {
+        "code": "4",
+        "label": "Minor Arterial",
+        "wi1": 1312,
+        "non_wi1": 77312,
+        "all": 78624
+      },
+      {
+        "code": "5",
+        "label": "Major Collector",
+        "wi1": 1200,
+        "non_wi1": 54113,
+        "all": 55313
+      },
+      {
+        "code": "6",
+        "label": "Minor Collector",
+        "wi1": 247,
+        "non_wi1": 11994,
+        "all": 12241
+      },
+      {
+        "code": "7",
+        "label": "Local",
+        "wi1": 732,
+        "non_wi1": 42758,
+        "all": 43490
+      },
+      {
+        "code": "96",
+        "label": "Trafficway Not in State Inventory",
+        "wi1": 29,
+        "non_wi1": 924,
+        "all": 953
+      },
+      {
+        "code": "98",
+        "label": "Not Reported",
+        "wi1": 16,
+        "non_wi1": 614,
+        "all": 630
+      },
+      {
+        "code": "99",
+        "label": "Unknown",
+        "wi1": 3,
+        "non_wi1": 382,
+        "all": 385
+      }
+    ],
+    "table_wi1_vs_nonwi1": [
+      [
+        2998,
+        442,
+        2024,
+        1312,
+        1200,
+        247,
+        732,
+        29,
+        16,
+        3
+      ],
+      [
+        41811,
+        15355,
+        104194,
+        77312,
+        54113,
+        11994,
+        42758,
+        924,
+        614,
+        382
+      ]
+    ],
+    "chi2": 3755.206,
+    "df": 9,
+    "p": 0.0,
+    "cramers_v": 0.1024,
+    "min_expected": 9.67,
+    "cells_expected_lt5": 0,
+    "n_wi1": 9003,
+    "n_non_wi1": 349457
+  },
+  "rur_urb": {
+    "rows": [
+      {
+        "code": "1",
+        "label": "Rural",
+        "wi1": 5818,
+        "non_wi1": 146729,
+        "all": 152547
+      },
+      {
+        "code": "2",
+        "label": "Urban",
+        "wi1": 3149,
+        "non_wi1": 201238,
+        "all": 204387
+      },
+      {
+        "code": "6",
+        "label": "Trafficway Not in State Inventory",
+        "wi1": 29,
+        "non_wi1": 924,
+        "all": 953
+      },
+      {
+        "code": "8",
+        "label": "Not Reported",
+        "wi1": 5,
+        "non_wi1": 245,
+        "all": 250
+      },
+      {
+        "code": "9",
+        "label": "Unknown",
+        "wi1": 2,
+        "non_wi1": 321,
+        "all": 323
+      }
+    ],
+    "table_wi1_vs_nonwi1": [
+      [
+        5818,
+        3149,
+        29,
+        5,
+        2
+      ],
+      [
+        146729,
+        201238,
+        924,
+        245,
+        321
+      ]
+    ],
+    "chi2": 1849.601,
+    "df": 4,
+    "p": 0.0,
+    "cramers_v": 0.0718,
+    "min_expected": 6.28,
+    "cells_expected_lt5": 0,
+    "n_wi1": 9003,
+    "n_non_wi1": 349457
+  },
+  "light_cond": {
+    "rows": [
+      {
+        "code": "1",
+        "label": "Daylight",
+        "wi1": 5658,
+        "non_wi1": 159747,
+        "all": 165405
+      },
+      {
+        "code": "2",
+        "label": "Dark - Not Lighted",
+        "wi1": 2130,
+        "non_wi1": 95721,
+        "all": 97851
+      },
+      {
+        "code": "3",
+        "label": "Dark - Lighted",
+        "wi1": 738,
+        "non_wi1": 73498,
+        "all": 74236
+      },
+      {
+        "code": "4",
+        "label": "Dawn",
+        "wi1": 287,
+        "non_wi1": 6428,
+        "all": 6715
+      },
+      {
+        "code": "5",
+        "label": "Dusk",
+        "wi1": 132,
+        "non_wi1": 8585,
+        "all": 8717
+      },
+      {
+        "code": "6",
+        "label": "Dark - Unknown Lighting",
+        "wi1": 35,
+        "non_wi1": 3219,
+        "all": 3254
+      },
+      {
+        "code": "7",
+        "label": "Other",
+        "wi1": 1,
+        "non_wi1": 165,
+        "all": 166
+      },
+      {
+        "code": "8",
+        "label": "Not Reported",
+        "wi1": 4,
+        "non_wi1": 560,
+        "all": 564
+      },
+      {
+        "code": "9",
+        "label": "Unknown",
+        "wi1": 18,
+        "non_wi1": 1534,
+        "all": 1552
+      }
+    ],
+    "table_wi1_vs_nonwi1": [
+      [
+        5658,
+        2130,
+        738,
+        287,
+        132,
+        35,
+        1,
+        4,
+        18
+      ],
+      [
+        159747,
+        95721,
+        73498,
+        6428,
+        8585,
+        3219,
+        165,
+        560,
+        1534
+      ]
+    ],
+    "chi2": 1470.802,
+    "df": 8,
+    "p": 0.0,
+    "cramers_v": 0.0641,
+    "min_expected": 4.17,
+    "cells_expected_lt5": 1,
+    "n_wi1": 9003,
+    "n_non_wi1": 349457
+  },
+  "external_calibration_v3": {
+    "byler_2010": {
+      "cfoi_cases": 1044,
+      "matched": 953,
+      "fars_wi1_2010": 779,
+      "matched_share_pct": 91.28,
+      "fars_of_cfoi_pct": 74.62,
+      "matched_within_agreement_pct": 81.74,
+      "correction_factor_exact": 1.3402,
+      "corrected_25y": 32301.0
+    },
+    "rodriguez_acosta_2011_2014": {
+      "matched_workers": 4060,
+      "fars_wi1_2011_2014": 3535,
+      "matched_crashes": 3822,
+      "fars_wi1_crashes": 3368,
+      "matched_within_workers_pct": 87.07,
+      "matched_within_crashes_pct": 88.12,
+      "correction_factor_workers_exact": 1.1485,
+      "corrected_25y_workers": 27681.5
+    },
+    "range_exact": [
+      27681.5,
+      32301.0
+    ],
+    "note": "Matched-within agreement ratios are not capture against all CFOI cases; 25-year scaling is a static order-of-magnitude illustration assuming constant capture and that FARS work-related deaths correspond to the same target population."
+  },
+  "sensitivity_pairs": {
+    "exclude_2020_2021": {
+      "label": "exclude 2020-2021",
+      "pair": {
+        "loglin_2000_2024": {
+          "annual_pct": -0.639,
+          "ci_low": -1.153,
+          "ci_high": -0.122,
+          "p": 0.0154
+        },
+        "loglin_mar_2000_2024": {
+          "annual_pct": -0.9,
+          "ci_low": -1.424,
+          "ci_high": -0.373,
+          "p": 0.00083
+        },
+        "loglin_2010_2024": {
+          "annual_pct": 1.001,
+          "ci_low": -0.231,
+          "ci_high": 2.247,
+          "p": 0.11165
+        },
+        "loglin_mar_2010_2024": {
+          "annual_pct": 1.235,
+          "ci_low": 0.268,
+          "ci_high": 2.211,
+          "p": 0.01221
+        }
+      }
+    },
+    "exclude_2024": {
+      "label": "exclude 2024",
+      "pair": {
+        "loglin_2000_2024": {
+          "annual_pct": -0.694,
+          "ci_low": -1.233,
+          "ci_high": -0.151,
+          "p": 0.01225
+        },
+        "loglin_mar_2000_2024": {
+          "annual_pct": -0.985,
+          "ci_low": -1.507,
+          "ci_high": -0.46,
+          "p": 0.00024
+        },
+        "loglin_2010_2024": {
+          "annual_pct": 1.089,
+          "ci_low": 0.093,
+          "ci_high": 2.096,
+          "p": 0.03202
+        },
+        "loglin_mar_2010_2024": {
+          "annual_pct": 1.221,
+          "ci_low": 0.257,
+          "ci_high": 2.194,
+          "p": 0.01293
+        }
+      }
+    },
+    "exclude_2020_2021_2024": {
+      "label": "exclude 2020-2021 and 2024",
+      "pair": {
+        "loglin_2000_2024": {
+          "annual_pct": -0.589,
+          "ci_low": -1.159,
+          "ci_high": -0.015,
+          "p": 0.04438
+        },
+        "loglin_mar_2000_2024": {
+          "annual_pct": -0.989,
+          "ci_low": -1.586,
+          "ci_high": -0.39,
+          "p": 0.00125
+        },
+        "loglin_2010_2024": {
+          "annual_pct": 1.652,
+          "ci_low": 0.549,
+          "ci_high": 2.767,
+          "p": 0.00324
+        },
+        "loglin_mar_2010_2024": {
+          "annual_pct": 1.559,
+          "ci_low": 0.363,
+          "ci_high": 2.769,
+          "p": 0.01048
+        }
+      }
+    },
+    "exclude_2000": {
+      "label": "exclude 2000",
+      "pair": {
+        "loglin_2000_2024": {
+          "annual_pct": -0.69,
+          "ci_low": -1.266,
+          "ci_high": -0.111,
+          "p": 0.01952
+        },
+        "loglin_mar_2000_2024": {
+          "annual_pct": -0.802,
+          "ci_low": -1.348,
+          "ci_high": -0.252,
+          "p": 0.00428
+        },
+        "loglin_2010_2024": {
+          "annual_pct": 0.711,
+          "ci_low": -0.301,
+          "ci_high": 1.734,
+          "p": 0.16906
+        },
+        "loglin_mar_2010_2024": {
+          "annual_pct": 1.05,
+          "ci_low": 0.223,
+          "ci_high": 1.883,
+          "p": 0.01273
+        }
+      }
+    },
+    "window_2010_2019": {
+      "label": "2010-2019 only",
+      "pair": {
+        "loglin_2000_2024": {
+          "annual_pct": 2.709,
+          "ci_low": 1.835,
+          "ci_high": 3.59,
+          "p": 0.0
+        },
+        "loglin_mar_2000_2024": {
+          "annual_pct": 2.647,
+          "ci_low": 1.658,
+          "ci_high": 3.645,
+          "p": 0.0
+        },
+        "loglin_2010_2024": {
+          "annual_pct": 2.709,
+          "ci_low": 1.835,
+          "ci_high": 3.59,
+          "p": 0.0
+        },
+        "loglin_mar_2010_2024": {
+          "annual_pct": 2.647,
+          "ci_low": 1.658,
+          "ci_high": 3.645,
+          "p": 0.0
+        }
+      }
+    },
+    "drop_unknown_redacted_ge_20_state_years": {
+      "label": "drop state-years with unknown+redacted >= 20%",
+      "pair": {
+        "loglin_2000_2024": {
+          "annual_pct": -0.368,
+          "ci_low": -0.952,
+          "ci_high": 0.22,
+          "p": 0.21978
+        },
+        "loglin_mar_2000_2024": {
+          "annual_pct": -0.393,
+          "ci_low": -1.002,
+          "ci_high": 0.219,
+          "p": 0.20782
+        },
+        "loglin_2010_2024": {
+          "annual_pct": 1.019,
+          "ci_low": -0.176,
+          "ci_high": 2.227,
+          "p": 0.09491
+        },
+        "loglin_mar_2010_2024": {
+          "annual_pct": 1.157,
+          "ci_low": -0.072,
+          "ci_high": 2.402,
+          "p": 0.06511
+        }
+      }
+    },
+    "drop_unstable_states": {
+      "label": "drop 21 states with >=20pp unknown-share jump",
+      "pair": {
+        "loglin_2000_2024": {
+          "annual_pct": -0.794,
+          "ci_low": -1.365,
+          "ci_high": -0.22,
+          "p": 0.00677
+        },
+        "loglin_mar_2000_2024": {
+          "annual_pct": -0.858,
+          "ci_low": -1.443,
+          "ci_high": -0.27,
+          "p": 0.00432
+        },
+        "loglin_2010_2024": {
+          "annual_pct": 1.433,
+          "ci_low": 0.876,
+          "ci_high": 1.992,
+          "p": 0.0
+        },
+        "loglin_mar_2010_2024": {
+          "annual_pct": 1.47,
+          "ci_low": 0.908,
+          "ci_high": 2.034,
+          "p": 0.0
+        }
+      }
+    },
+    "drop_top5_unknown_states": {
+      "label": "drop top-5 unknown-share states (LA, TX, NY, VA, GA)",
+      "pair": {
+        "loglin_2000_2024": {
+          "annual_pct": -0.998,
+          "ci_low": -1.501,
+          "ci_high": -0.491,
+          "p": 0.00012
+        },
+        "loglin_mar_2000_2024": {
+          "annual_pct": -1.187,
+          "ci_low": -1.755,
+          "ci_high": -0.616,
+          "p": 5e-05
+        },
+        "loglin_2010_2024": {
+          "annual_pct": 0.978,
+          "ci_low": -0.01,
+          "ci_high": 1.976,
+          "p": 0.05237
+        },
+        "loglin_mar_2010_2024": {
+          "annual_pct": 1.222,
+          "ci_low": 0.291,
+          "ci_high": 2.162,
+          "p": 0.00999
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4802 @@
+{
+ "meta": {
+  "generated": "2026-12-27",
+  "script": "_src/round017_radar/verify_stage2_workinj.py",
+  "method": "independent re-parse of the 25 raw FARS zips; manual HC1 OLS; no intermediate panel values reused for primary checks"
+ },
+ "summary": {
+  "total": 796,
+  "passed": 796,
+  "failed": 0
+ },
+ "assertions": [
+  {
+   "name": "year_2000_acc_fatals_eq_person",
+   "expected": 41945,
+   "actual": 41945,
+   "pass": true
+  },
+  {
+   "name": "year_2000_wi1_crashes_match",
+   "expected": 1040,
+   "actual": 1040,
+   "pass": true
+  },
+  {
+   "name": "y2000_all_crashes",
+   "expected": 37526,
+   "actual": 37526,
+   "pass": true
+  },
+  {
+   "name": "y2000_all_fatalities",
+   "expected": 41945,
+   "actual": 41945,
+   "pass": true
+  },
+  {
+   "name": "y2000_wi0",
+   "expected": 33735,
+   "actual": 33735,
+   "pass": true
+  },
+  {
+   "name": "y2000_wi1",
+   "expected": 1070,
+   "actual": 1070,
+   "pass": true
+  },
+  {
+   "name": "y2000_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2000_wi9",
+   "expected": 7140,
+   "actual": 7140,
+   "pass": true
+  },
+  {
+   "name": "y2000_wi1_crashes",
+   "expected": 1040,
+   "actual": 1040,
+   "pass": true
+  },
+  {
+   "name": "y2000_known01",
+   "expected": 34805,
+   "actual": 34805,
+   "pass": true
+  },
+  {
+   "name": "y2000_share",
+   "expected": 2.551,
+   "actual": 2.551,
+   "pass": true
+  },
+  {
+   "name": "y2000_unknown_share",
+   "expected": 17.0223,
+   "actual": 17.0223,
+   "pass": true
+  },
+  {
+   "name": "y2000_mar_adj",
+   "expected": 1289.5,
+   "actual": 1289.5,
+   "pass": true
+  },
+  {
+   "name": "y2000_upper",
+   "expected": 8210,
+   "actual": 8210,
+   "pass": true
+  },
+  {
+   "name": "y2000_state_wi1_sum",
+   "expected": 1070,
+   "actual": 1070,
+   "pass": true
+  },
+  {
+   "name": "y2000_state_unknown_sum",
+   "expected": 7140,
+   "actual": 7140,
+   "pass": true
+  },
+  {
+   "name": "year_2001_acc_fatals_eq_person",
+   "expected": 42196,
+   "actual": 42196,
+   "pass": true
+  },
+  {
+   "name": "year_2001_wi1_crashes_match",
+   "expected": 1031,
+   "actual": 1031,
+   "pass": true
+  },
+  {
+   "name": "y2001_all_crashes",
+   "expected": 37862,
+   "actual": 37862,
+   "pass": true
+  },
+  {
+   "name": "y2001_all_fatalities",
+   "expected": 42196,
+   "actual": 42196,
+   "pass": true
+  },
+  {
+   "name": "y2001_wi0",
+   "expected": 36477,
+   "actual": 36477,
+   "pass": true
+  },
+  {
+   "name": "y2001_wi1",
+   "expected": 1084,
+   "actual": 1084,
+   "pass": true
+  },
+  {
+   "name": "y2001_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2001_wi9",
+   "expected": 4635,
+   "actual": 4635,
+   "pass": true
+  },
+  {
+   "name": "y2001_wi1_crashes",
+   "expected": 1031,
+   "actual": 1031,
+   "pass": true
+  },
+  {
+   "name": "y2001_known01",
+   "expected": 37561,
+   "actual": 37561,
+   "pass": true
+  },
+  {
+   "name": "y2001_share",
+   "expected": 2.569,
+   "actual": 2.569,
+   "pass": true
+  },
+  {
+   "name": "y2001_unknown_share",
+   "expected": 10.9845,
+   "actual": 10.9845,
+   "pass": true
+  },
+  {
+   "name": "y2001_mar_adj",
+   "expected": 1217.76,
+   "actual": 1217.76,
+   "pass": true
+  },
+  {
+   "name": "y2001_upper",
+   "expected": 5719,
+   "actual": 5719,
+   "pass": true
+  },
+  {
+   "name": "y2001_state_wi1_sum",
+   "expected": 1084,
+   "actual": 1084,
+   "pass": true
+  },
+  {
+   "name": "y2001_state_unknown_sum",
+   "expected": 4635,
+   "actual": 4635,
+   "pass": true
+  },
+  {
+   "name": "year_2002_acc_fatals_eq_person",
+   "expected": 43005,
+   "actual": 43005,
+   "pass": true
+  },
+  {
+   "name": "year_2002_wi1_crashes_match",
+   "expected": 1075,
+   "actual": 1075,
+   "pass": true
+  },
+  {
+   "name": "y2002_all_crashes",
+   "expected": 38491,
+   "actual": 38491,
+   "pass": true
+  },
+  {
+   "name": "y2002_all_fatalities",
+   "expected": 43005,
+   "actual": 43005,
+   "pass": true
+  },
+  {
+   "name": "y2002_wi0",
+   "expected": 38348,
+   "actual": 38348,
+   "pass": true
+  },
+  {
+   "name": "y2002_wi1",
+   "expected": 1134,
+   "actual": 1134,
+   "pass": true
+  },
+  {
+   "name": "y2002_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2002_wi9",
+   "expected": 3522,
+   "actual": 3522,
+   "pass": true
+  },
+  {
+   "name": "y2002_wi1_crashes",
+   "expected": 1075,
+   "actual": 1075,
+   "pass": true
+  },
+  {
+   "name": "y2002_known01",
+   "expected": 39482,
+   "actual": 39482,
+   "pass": true
+  },
+  {
+   "name": "y2002_share",
+   "expected": 2.6369,
+   "actual": 2.6369,
+   "pass": true
+  },
+  {
+   "name": "y2002_unknown_share",
+   "expected": 8.1897,
+   "actual": 8.1897,
+   "pass": true
+  },
+  {
+   "name": "y2002_mar_adj",
+   "expected": 1235.19,
+   "actual": 1235.19,
+   "pass": true
+  },
+  {
+   "name": "y2002_upper",
+   "expected": 4656,
+   "actual": 4656,
+   "pass": true
+  },
+  {
+   "name": "y2002_state_wi1_sum",
+   "expected": 1134,
+   "actual": 1134,
+   "pass": true
+  },
+  {
+   "name": "y2002_state_unknown_sum",
+   "expected": 3522,
+   "actual": 3522,
+   "pass": true
+  },
+  {
+   "name": "year_2003_acc_fatals_eq_person",
+   "expected": 42884,
+   "actual": 42884,
+   "pass": true
+  },
+  {
+   "name": "year_2003_wi1_crashes_match",
+   "expected": 1025,
+   "actual": 1025,
+   "pass": true
+  },
+  {
+   "name": "y2003_all_crashes",
+   "expected": 38477,
+   "actual": 38477,
+   "pass": true
+  },
+  {
+   "name": "y2003_all_fatalities",
+   "expected": 42884,
+   "actual": 42884,
+   "pass": true
+  },
+  {
+   "name": "y2003_wi0",
+   "expected": 38435,
+   "actual": 38435,
+   "pass": true
+  },
+  {
+   "name": "y2003_wi1",
+   "expected": 1085,
+   "actual": 1085,
+   "pass": true
+  },
+  {
+   "name": "y2003_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2003_wi9",
+   "expected": 3364,
+   "actual": 3364,
+   "pass": true
+  },
+  {
+   "name": "y2003_wi1_crashes",
+   "expected": 1025,
+   "actual": 1025,
+   "pass": true
+  },
+  {
+   "name": "y2003_known01",
+   "expected": 39520,
+   "actual": 39520,
+   "pass": true
+  },
+  {
+   "name": "y2003_share",
+   "expected": 2.5301,
+   "actual": 2.5301,
+   "pass": true
+  },
+  {
+   "name": "y2003_unknown_share",
+   "expected": 7.8444,
+   "actual": 7.8444,
+   "pass": true
+  },
+  {
+   "name": "y2003_mar_adj",
+   "expected": 1177.36,
+   "actual": 1177.36,
+   "pass": true
+  },
+  {
+   "name": "y2003_upper",
+   "expected": 4449,
+   "actual": 4449,
+   "pass": true
+  },
+  {
+   "name": "y2003_state_wi1_sum",
+   "expected": 1085,
+   "actual": 1085,
+   "pass": true
+  },
+  {
+   "name": "y2003_state_unknown_sum",
+   "expected": 3364,
+   "actual": 3364,
+   "pass": true
+  },
+  {
+   "name": "year_2004_acc_fatals_eq_person",
+   "expected": 42836,
+   "actual": 42836,
+   "pass": true
+  },
+  {
+   "name": "year_2004_wi1_crashes_match",
+   "expected": 1009,
+   "actual": 1009,
+   "pass": true
+  },
+  {
+   "name": "y2004_all_crashes",
+   "expected": 38444,
+   "actual": 38444,
+   "pass": true
+  },
+  {
+   "name": "y2004_all_fatalities",
+   "expected": 42836,
+   "actual": 42836,
+   "pass": true
+  },
+  {
+   "name": "y2004_wi0",
+   "expected": 37886,
+   "actual": 37886,
+   "pass": true
+  },
+  {
+   "name": "y2004_wi1",
+   "expected": 1049,
+   "actual": 1049,
+   "pass": true
+  },
+  {
+   "name": "y2004_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2004_wi9",
+   "expected": 3901,
+   "actual": 3901,
+   "pass": true
+  },
+  {
+   "name": "y2004_wi1_crashes",
+   "expected": 1009,
+   "actual": 1009,
+   "pass": true
+  },
+  {
+   "name": "y2004_known01",
+   "expected": 38935,
+   "actual": 38935,
+   "pass": true
+  },
+  {
+   "name": "y2004_share",
+   "expected": 2.4489,
+   "actual": 2.4489,
+   "pass": true
+  },
+  {
+   "name": "y2004_unknown_share",
+   "expected": 9.1068,
+   "actual": 9.1068,
+   "pass": true
+  },
+  {
+   "name": "y2004_mar_adj",
+   "expected": 1154.1,
+   "actual": 1154.1,
+   "pass": true
+  },
+  {
+   "name": "y2004_upper",
+   "expected": 4950,
+   "actual": 4950,
+   "pass": true
+  },
+  {
+   "name": "y2004_state_wi1_sum",
+   "expected": 1049,
+   "actual": 1049,
+   "pass": true
+  },
+  {
+   "name": "y2004_state_unknown_sum",
+   "expected": 3901,
+   "actual": 3901,
+   "pass": true
+  },
+  {
+   "name": "year_2005_acc_fatals_eq_person",
+   "expected": 43510,
+   "actual": 43510,
+   "pass": true
+  },
+  {
+   "name": "year_2005_wi1_crashes_match",
+   "expected": 1133,
+   "actual": 1133,
+   "pass": true
+  },
+  {
+   "name": "y2005_all_crashes",
+   "expected": 39252,
+   "actual": 39252,
+   "pass": true
+  },
+  {
+   "name": "y2005_all_fatalities",
+   "expected": 43510,
+   "actual": 43510,
+   "pass": true
+  },
+  {
+   "name": "y2005_wi0",
+   "expected": 38623,
+   "actual": 38623,
+   "pass": true
+  },
+  {
+   "name": "y2005_wi1",
+   "expected": 1192,
+   "actual": 1192,
+   "pass": true
+  },
+  {
+   "name": "y2005_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2005_wi9",
+   "expected": 3695,
+   "actual": 3695,
+   "pass": true
+  },
+  {
+   "name": "y2005_wi1_crashes",
+   "expected": 1133,
+   "actual": 1133,
+   "pass": true
+  },
+  {
+   "name": "y2005_known01",
+   "expected": 39815,
+   "actual": 39815,
+   "pass": true
+  },
+  {
+   "name": "y2005_share",
+   "expected": 2.7396,
+   "actual": 2.7396,
+   "pass": true
+  },
+  {
+   "name": "y2005_unknown_share",
+   "expected": 8.4923,
+   "actual": 8.4923,
+   "pass": true
+  },
+  {
+   "name": "y2005_mar_adj",
+   "expected": 1302.62,
+   "actual": 1302.62,
+   "pass": true
+  },
+  {
+   "name": "y2005_upper",
+   "expected": 4887,
+   "actual": 4887,
+   "pass": true
+  },
+  {
+   "name": "y2005_state_wi1_sum",
+   "expected": 1192,
+   "actual": 1192,
+   "pass": true
+  },
+  {
+   "name": "y2005_state_unknown_sum",
+   "expected": 3695,
+   "actual": 3695,
+   "pass": true
+  },
+  {
+   "name": "year_2006_acc_fatals_eq_person",
+   "expected": 42708,
+   "actual": 42708,
+   "pass": true
+  },
+  {
+   "name": "year_2006_wi1_crashes_match",
+   "expected": 1109,
+   "actual": 1109,
+   "pass": true
+  },
+  {
+   "name": "y2006_all_crashes",
+   "expected": 38648,
+   "actual": 38648,
+   "pass": true
+  },
+  {
+   "name": "y2006_all_fatalities",
+   "expected": 42708,
+   "actual": 42708,
+   "pass": true
+  },
+  {
+   "name": "y2006_wi0",
+   "expected": 37583,
+   "actual": 37583,
+   "pass": true
+  },
+  {
+   "name": "y2006_wi1",
+   "expected": 1150,
+   "actual": 1150,
+   "pass": true
+  },
+  {
+   "name": "y2006_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2006_wi9",
+   "expected": 3975,
+   "actual": 3975,
+   "pass": true
+  },
+  {
+   "name": "y2006_wi1_crashes",
+   "expected": 1109,
+   "actual": 1109,
+   "pass": true
+  },
+  {
+   "name": "y2006_known01",
+   "expected": 38733,
+   "actual": 38733,
+   "pass": true
+  },
+  {
+   "name": "y2006_share",
+   "expected": 2.6927,
+   "actual": 2.6927,
+   "pass": true
+  },
+  {
+   "name": "y2006_unknown_share",
+   "expected": 9.3074,
+   "actual": 9.3074,
+   "pass": true
+  },
+  {
+   "name": "y2006_mar_adj",
+   "expected": 1268.02,
+   "actual": 1268.02,
+   "pass": true
+  },
+  {
+   "name": "y2006_upper",
+   "expected": 5125,
+   "actual": 5125,
+   "pass": true
+  },
+  {
+   "name": "y2006_state_wi1_sum",
+   "expected": 1150,
+   "actual": 1150,
+   "pass": true
+  },
+  {
+   "name": "y2006_state_unknown_sum",
+   "expected": 3975,
+   "actual": 3975,
+   "pass": true
+  },
+  {
+   "name": "year_2007_acc_fatals_eq_person",
+   "expected": 41259,
+   "actual": 41259,
+   "pass": true
+  },
+  {
+   "name": "year_2007_wi1_crashes_match",
+   "expected": 983,
+   "actual": 983,
+   "pass": true
+  },
+  {
+   "name": "y2007_all_crashes",
+   "expected": 37435,
+   "actual": 37435,
+   "pass": true
+  },
+  {
+   "name": "y2007_all_fatalities",
+   "expected": 41259,
+   "actual": 41259,
+   "pass": true
+  },
+  {
+   "name": "y2007_wi0",
+   "expected": 35033,
+   "actual": 35033,
+   "pass": true
+  },
+  {
+   "name": "y2007_wi1",
+   "expected": 1015,
+   "actual": 1015,
+   "pass": true
+  },
+  {
+   "name": "y2007_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2007_wi9",
+   "expected": 5211,
+   "actual": 5211,
+   "pass": true
+  },
+  {
+   "name": "y2007_wi1_crashes",
+   "expected": 983,
+   "actual": 983,
+   "pass": true
+  },
+  {
+   "name": "y2007_known01",
+   "expected": 36048,
+   "actual": 36048,
+   "pass": true
+  },
+  {
+   "name": "y2007_share",
+   "expected": 2.4601,
+   "actual": 2.4601,
+   "pass": true
+  },
+  {
+   "name": "y2007_unknown_share",
+   "expected": 12.63,
+   "actual": 12.63,
+   "pass": true
+  },
+  {
+   "name": "y2007_mar_adj",
+   "expected": 1161.73,
+   "actual": 1161.73,
+   "pass": true
+  },
+  {
+   "name": "y2007_upper",
+   "expected": 6226,
+   "actual": 6226,
+   "pass": true
+  },
+  {
+   "name": "y2007_state_wi1_sum",
+   "expected": 1015,
+   "actual": 1015,
+   "pass": true
+  },
+  {
+   "name": "y2007_state_unknown_sum",
+   "expected": 5211,
+   "actual": 5211,
+   "pass": true
+  },
+  {
+   "name": "year_2008_acc_fatals_eq_person",
+   "expected": 37423,
+   "actual": 37423,
+   "pass": true
+  },
+  {
+   "name": "year_2008_wi1_crashes_match",
+   "expected": 842,
+   "actual": 842,
+   "pass": true
+  },
+  {
+   "name": "y2008_all_crashes",
+   "expected": 34172,
+   "actual": 34172,
+   "pass": true
+  },
+  {
+   "name": "y2008_all_fatalities",
+   "expected": 37423,
+   "actual": 37423,
+   "pass": true
+  },
+  {
+   "name": "y2008_wi0",
+   "expected": 30964,
+   "actual": 30964,
+   "pass": true
+  },
+  {
+   "name": "y2008_wi1",
+   "expected": 891,
+   "actual": 891,
+   "pass": true
+  },
+  {
+   "name": "y2008_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2008_wi9",
+   "expected": 5568,
+   "actual": 5568,
+   "pass": true
+  },
+  {
+   "name": "y2008_wi1_crashes",
+   "expected": 842,
+   "actual": 842,
+   "pass": true
+  },
+  {
+   "name": "y2008_known01",
+   "expected": 31855,
+   "actual": 31855,
+   "pass": true
+  },
+  {
+   "name": "y2008_share",
+   "expected": 2.3809,
+   "actual": 2.3809,
+   "pass": true
+  },
+  {
+   "name": "y2008_unknown_share",
+   "expected": 14.8786,
+   "actual": 14.8786,
+   "pass": true
+  },
+  {
+   "name": "y2008_mar_adj",
+   "expected": 1046.74,
+   "actual": 1046.74,
+   "pass": true
+  },
+  {
+   "name": "y2008_upper",
+   "expected": 6459,
+   "actual": 6459,
+   "pass": true
+  },
+  {
+   "name": "y2008_state_wi1_sum",
+   "expected": 891,
+   "actual": 891,
+   "pass": true
+  },
+  {
+   "name": "y2008_state_unknown_sum",
+   "expected": 5568,
+   "actual": 5568,
+   "pass": true
+  },
+  {
+   "name": "year_2009_acc_fatals_eq_person",
+   "expected": 33883,
+   "actual": 33883,
+   "pass": true
+  },
+  {
+   "name": "year_2009_wi1_crashes_match",
+   "expected": 653,
+   "actual": 653,
+   "pass": true
+  },
+  {
+   "name": "y2009_all_crashes",
+   "expected": 30862,
+   "actual": 30862,
+   "pass": true
+  },
+  {
+   "name": "y2009_all_fatalities",
+   "expected": 33883,
+   "actual": 33883,
+   "pass": true
+  },
+  {
+   "name": "y2009_wi0",
+   "expected": 29876,
+   "actual": 29876,
+   "pass": true
+  },
+  {
+   "name": "y2009_wi1",
+   "expected": 677,
+   "actual": 677,
+   "pass": true
+  },
+  {
+   "name": "y2009_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2009_wi9",
+   "expected": 3330,
+   "actual": 3330,
+   "pass": true
+  },
+  {
+   "name": "y2009_wi1_crashes",
+   "expected": 653,
+   "actual": 653,
+   "pass": true
+  },
+  {
+   "name": "y2009_known01",
+   "expected": 30553,
+   "actual": 30553,
+   "pass": true
+  },
+  {
+   "name": "y2009_share",
+   "expected": 1.9981,
+   "actual": 1.9981,
+   "pass": true
+  },
+  {
+   "name": "y2009_unknown_share",
+   "expected": 9.8279,
+   "actual": 9.8279,
+   "pass": true
+  },
+  {
+   "name": "y2009_mar_adj",
+   "expected": 750.79,
+   "actual": 750.79,
+   "pass": true
+  },
+  {
+   "name": "y2009_upper",
+   "expected": 4007,
+   "actual": 4007,
+   "pass": true
+  },
+  {
+   "name": "y2009_state_wi1_sum",
+   "expected": 677,
+   "actual": 677,
+   "pass": true
+  },
+  {
+   "name": "y2009_state_unknown_sum",
+   "expected": 3330,
+   "actual": 3330,
+   "pass": true
+  },
+  {
+   "name": "year_2010_acc_fatals_eq_person",
+   "expected": 32999,
+   "actual": 32999,
+   "pass": true
+  },
+  {
+   "name": "year_2010_wi1_crashes_match",
+   "expected": 754,
+   "actual": 754,
+   "pass": true
+  },
+  {
+   "name": "y2010_all_crashes",
+   "expected": 30296,
+   "actual": 30296,
+   "pass": true
+  },
+  {
+   "name": "y2010_all_fatalities",
+   "expected": 32999,
+   "actual": 32999,
+   "pass": true
+  },
+  {
+   "name": "y2010_wi0",
+   "expected": 30743,
+   "actual": 30743,
+   "pass": true
+  },
+  {
+   "name": "y2010_wi1",
+   "expected": 779,
+   "actual": 779,
+   "pass": true
+  },
+  {
+   "name": "y2010_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2010_wi9",
+   "expected": 1477,
+   "actual": 1477,
+   "pass": true
+  },
+  {
+   "name": "y2010_wi1_crashes",
+   "expected": 754,
+   "actual": 754,
+   "pass": true
+  },
+  {
+   "name": "y2010_known01",
+   "expected": 31522,
+   "actual": 31522,
+   "pass": true
+  },
+  {
+   "name": "y2010_share",
+   "expected": 2.3607,
+   "actual": 2.3607,
+   "pass": true
+  },
+  {
+   "name": "y2010_unknown_share",
+   "expected": 4.4759,
+   "actual": 4.4759,
+   "pass": true
+  },
+  {
+   "name": "y2010_mar_adj",
+   "expected": 815.5,
+   "actual": 815.5,
+   "pass": true
+  },
+  {
+   "name": "y2010_upper",
+   "expected": 2256,
+   "actual": 2256,
+   "pass": true
+  },
+  {
+   "name": "y2010_state_wi1_sum",
+   "expected": 779,
+   "actual": 779,
+   "pass": true
+  },
+  {
+   "name": "y2010_state_unknown_sum",
+   "expected": 1477,
+   "actual": 1477,
+   "pass": true
+  },
+  {
+   "name": "year_2011_acc_fatals_eq_person",
+   "expected": 32479,
+   "actual": 32479,
+   "pass": true
+  },
+  {
+   "name": "year_2011_wi1_crashes_match",
+   "expected": 815,
+   "actual": 815,
+   "pass": true
+  },
+  {
+   "name": "y2011_all_crashes",
+   "expected": 29867,
+   "actual": 29867,
+   "pass": true
+  },
+  {
+   "name": "y2011_all_fatalities",
+   "expected": 32479,
+   "actual": 32479,
+   "pass": true
+  },
+  {
+   "name": "y2011_wi0",
+   "expected": 29700,
+   "actual": 29700,
+   "pass": true
+  },
+  {
+   "name": "y2011_wi1",
+   "expected": 851,
+   "actual": 851,
+   "pass": true
+  },
+  {
+   "name": "y2011_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2011_wi9",
+   "expected": 1928,
+   "actual": 1928,
+   "pass": true
+  },
+  {
+   "name": "y2011_wi1_crashes",
+   "expected": 815,
+   "actual": 815,
+   "pass": true
+  },
+  {
+   "name": "y2011_known01",
+   "expected": 30551,
+   "actual": 30551,
+   "pass": true
+  },
+  {
+   "name": "y2011_share",
+   "expected": 2.6202,
+   "actual": 2.6202,
+   "pass": true
+  },
+  {
+   "name": "y2011_unknown_share",
+   "expected": 5.9361,
+   "actual": 5.9361,
+   "pass": true
+  },
+  {
+   "name": "y2011_mar_adj",
+   "expected": 904.7,
+   "actual": 904.7,
+   "pass": true
+  },
+  {
+   "name": "y2011_upper",
+   "expected": 2779,
+   "actual": 2779,
+   "pass": true
+  },
+  {
+   "name": "y2011_state_wi1_sum",
+   "expected": 851,
+   "actual": 851,
+   "pass": true
+  },
+  {
+   "name": "y2011_state_unknown_sum",
+   "expected": 1928,
+   "actual": 1928,
+   "pass": true
+  },
+  {
+   "name": "year_2012_acc_fatals_eq_person",
+   "expected": 33782,
+   "actual": 33782,
+   "pass": true
+  },
+  {
+   "name": "year_2012_wi1_crashes_match",
+   "expected": 866,
+   "actual": 866,
+   "pass": true
+  },
+  {
+   "name": "y2012_all_crashes",
+   "expected": 31006,
+   "actual": 31006,
+   "pass": true
+  },
+  {
+   "name": "y2012_all_fatalities",
+   "expected": 33782,
+   "actual": 33782,
+   "pass": true
+  },
+  {
+   "name": "y2012_wi0",
+   "expected": 30694,
+   "actual": 30694,
+   "pass": true
+  },
+  {
+   "name": "y2012_wi1",
+   "expected": 905,
+   "actual": 905,
+   "pass": true
+  },
+  {
+   "name": "y2012_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2012_wi9",
+   "expected": 2183,
+   "actual": 2183,
+   "pass": true
+  },
+  {
+   "name": "y2012_wi1_crashes",
+   "expected": 866,
+   "actual": 866,
+   "pass": true
+  },
+  {
+   "name": "y2012_known01",
+   "expected": 31599,
+   "actual": 31599,
+   "pass": true
+  },
+  {
+   "name": "y2012_share",
+   "expected": 2.6789,
+   "actual": 2.6789,
+   "pass": true
+  },
+  {
+   "name": "y2012_unknown_share",
+   "expected": 6.462,
+   "actual": 6.462,
+   "pass": true
+  },
+  {
+   "name": "y2012_mar_adj",
+   "expected": 967.52,
+   "actual": 967.52,
+   "pass": true
+  },
+  {
+   "name": "y2012_upper",
+   "expected": 3088,
+   "actual": 3088,
+   "pass": true
+  },
+  {
+   "name": "y2012_state_wi1_sum",
+   "expected": 905,
+   "actual": 905,
+   "pass": true
+  },
+  {
+   "name": "y2012_state_unknown_sum",
+   "expected": 2183,
+   "actual": 2183,
+   "pass": true
+  },
+  {
+   "name": "year_2013_acc_fatals_eq_person",
+   "expected": 32893,
+   "actual": 32893,
+   "pass": true
+  },
+  {
+   "name": "year_2013_wi1_crashes_match",
+   "expected": 807,
+   "actual": 807,
+   "pass": true
+  },
+  {
+   "name": "y2013_all_crashes",
+   "expected": 30202,
+   "actual": 30202,
+   "pass": true
+  },
+  {
+   "name": "y2013_all_fatalities",
+   "expected": 32893,
+   "actual": 32893,
+   "pass": true
+  },
+  {
+   "name": "y2013_wi0",
+   "expected": 29972,
+   "actual": 29972,
+   "pass": true
+  },
+  {
+   "name": "y2013_wi1",
+   "expected": 848,
+   "actual": 848,
+   "pass": true
+  },
+  {
+   "name": "y2013_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2013_wi9",
+   "expected": 2073,
+   "actual": 2073,
+   "pass": true
+  },
+  {
+   "name": "y2013_wi1_crashes",
+   "expected": 807,
+   "actual": 807,
+   "pass": true
+  },
+  {
+   "name": "y2013_known01",
+   "expected": 30820,
+   "actual": 30820,
+   "pass": true
+  },
+  {
+   "name": "y2013_share",
+   "expected": 2.5781,
+   "actual": 2.5781,
+   "pass": true
+  },
+  {
+   "name": "y2013_unknown_share",
+   "expected": 6.3023,
+   "actual": 6.3023,
+   "pass": true
+  },
+  {
+   "name": "y2013_mar_adj",
+   "expected": 905.04,
+   "actual": 905.04,
+   "pass": true
+  },
+  {
+   "name": "y2013_upper",
+   "expected": 2921,
+   "actual": 2921,
+   "pass": true
+  },
+  {
+   "name": "y2013_state_wi1_sum",
+   "expected": 848,
+   "actual": 848,
+   "pass": true
+  },
+  {
+   "name": "y2013_state_unknown_sum",
+   "expected": 2073,
+   "actual": 2073,
+   "pass": true
+  },
+  {
+   "name": "year_2014_acc_fatals_eq_person",
+   "expected": 32744,
+   "actual": 32744,
+   "pass": true
+  },
+  {
+   "name": "year_2014_wi1_crashes_match",
+   "expected": 880,
+   "actual": 880,
+   "pass": true
+  },
+  {
+   "name": "y2014_all_crashes",
+   "expected": 30056,
+   "actual": 30056,
+   "pass": true
+  },
+  {
+   "name": "y2014_all_fatalities",
+   "expected": 32744,
+   "actual": 32744,
+   "pass": true
+  },
+  {
+   "name": "y2014_wi0",
+   "expected": 30022,
+   "actual": 30022,
+   "pass": true
+  },
+  {
+   "name": "y2014_wi1",
+   "expected": 931,
+   "actual": 931,
+   "pass": true
+  },
+  {
+   "name": "y2014_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2014_wi9",
+   "expected": 1791,
+   "actual": 1791,
+   "pass": true
+  },
+  {
+   "name": "y2014_wi1_crashes",
+   "expected": 880,
+   "actual": 880,
+   "pass": true
+  },
+  {
+   "name": "y2014_known01",
+   "expected": 30953,
+   "actual": 30953,
+   "pass": true
+  },
+  {
+   "name": "y2014_share",
+   "expected": 2.8433,
+   "actual": 2.8433,
+   "pass": true
+  },
+  {
+   "name": "y2014_unknown_share",
+   "expected": 5.4697,
+   "actual": 5.4697,
+   "pass": true
+  },
+  {
+   "name": "y2014_mar_adj",
+   "expected": 984.87,
+   "actual": 984.87,
+   "pass": true
+  },
+  {
+   "name": "y2014_upper",
+   "expected": 2722,
+   "actual": 2722,
+   "pass": true
+  },
+  {
+   "name": "y2014_state_wi1_sum",
+   "expected": 931,
+   "actual": 931,
+   "pass": true
+  },
+  {
+   "name": "y2014_state_unknown_sum",
+   "expected": 1791,
+   "actual": 1791,
+   "pass": true
+  },
+  {
+   "name": "year_2015_acc_fatals_eq_person",
+   "expected": 35484,
+   "actual": 35484,
+   "pass": true
+  },
+  {
+   "name": "year_2015_wi1_crashes_match",
+   "expected": 836,
+   "actual": 836,
+   "pass": true
+  },
+  {
+   "name": "y2015_all_crashes",
+   "expected": 32538,
+   "actual": 32538,
+   "pass": true
+  },
+  {
+   "name": "y2015_all_fatalities",
+   "expected": 35484,
+   "actual": 35484,
+   "pass": true
+  },
+  {
+   "name": "y2015_wi0",
+   "expected": 32339,
+   "actual": 32339,
+   "pass": true
+  },
+  {
+   "name": "y2015_wi1",
+   "expected": 867,
+   "actual": 867,
+   "pass": true
+  },
+  {
+   "name": "y2015_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2015_wi9",
+   "expected": 2278,
+   "actual": 2278,
+   "pass": true
+  },
+  {
+   "name": "y2015_wi1_crashes",
+   "expected": 836,
+   "actual": 836,
+   "pass": true
+  },
+  {
+   "name": "y2015_known01",
+   "expected": 33206,
+   "actual": 33206,
+   "pass": true
+  },
+  {
+   "name": "y2015_share",
+   "expected": 2.4434,
+   "actual": 2.4434,
+   "pass": true
+  },
+  {
+   "name": "y2015_unknown_share",
+   "expected": 6.4198,
+   "actual": 6.4198,
+   "pass": true
+  },
+  {
+   "name": "y2015_mar_adj",
+   "expected": 926.48,
+   "actual": 926.48,
+   "pass": true
+  },
+  {
+   "name": "y2015_upper",
+   "expected": 3145,
+   "actual": 3145,
+   "pass": true
+  },
+  {
+   "name": "y2015_state_wi1_sum",
+   "expected": 867,
+   "actual": 867,
+   "pass": true
+  },
+  {
+   "name": "y2015_state_unknown_sum",
+   "expected": 2278,
+   "actual": 2278,
+   "pass": true
+  },
+  {
+   "name": "year_2016_acc_fatals_eq_person",
+   "expected": 37806,
+   "actual": 37806,
+   "pass": true
+  },
+  {
+   "name": "year_2016_wi1_crashes_match",
+   "expected": 987,
+   "actual": 987,
+   "pass": true
+  },
+  {
+   "name": "y2016_all_crashes",
+   "expected": 34748,
+   "actual": 34748,
+   "pass": true
+  },
+  {
+   "name": "y2016_all_fatalities",
+   "expected": 37806,
+   "actual": 37806,
+   "pass": true
+  },
+  {
+   "name": "y2016_wi0",
+   "expected": 34278,
+   "actual": 34278,
+   "pass": true
+  },
+  {
+   "name": "y2016_wi1",
+   "expected": 1024,
+   "actual": 1024,
+   "pass": true
+  },
+  {
+   "name": "y2016_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2016_wi9",
+   "expected": 2504,
+   "actual": 2504,
+   "pass": true
+  },
+  {
+   "name": "y2016_wi1_crashes",
+   "expected": 987,
+   "actual": 987,
+   "pass": true
+  },
+  {
+   "name": "y2016_known01",
+   "expected": 35302,
+   "actual": 35302,
+   "pass": true
+  },
+  {
+   "name": "y2016_share",
+   "expected": 2.7086,
+   "actual": 2.7086,
+   "pass": true
+  },
+  {
+   "name": "y2016_unknown_share",
+   "expected": 6.6233,
+   "actual": 6.6233,
+   "pass": true
+  },
+  {
+   "name": "y2016_mar_adj",
+   "expected": 1096.63,
+   "actual": 1096.63,
+   "pass": true
+  },
+  {
+   "name": "y2016_upper",
+   "expected": 3528,
+   "actual": 3528,
+   "pass": true
+  },
+  {
+   "name": "y2016_state_wi1_sum",
+   "expected": 1024,
+   "actual": 1024,
+   "pass": true
+  },
+  {
+   "name": "y2016_state_unknown_sum",
+   "expected": 2504,
+   "actual": 2504,
+   "pass": true
+  },
+  {
+   "name": "year_2017_acc_fatals_eq_person",
+   "expected": 37473,
+   "actual": 37473,
+   "pass": true
+  },
+  {
+   "name": "year_2017_wi1_crashes_match",
+   "expected": 966,
+   "actual": 966,
+   "pass": true
+  },
+  {
+   "name": "y2017_all_crashes",
+   "expected": 34560,
+   "actual": 34560,
+   "pass": true
+  },
+  {
+   "name": "y2017_all_fatalities",
+   "expected": 37473,
+   "actual": 37473,
+   "pass": true
+  },
+  {
+   "name": "y2017_wi0",
+   "expected": 35249,
+   "actual": 35249,
+   "pass": true
+  },
+  {
+   "name": "y2017_wi1",
+   "expected": 1013,
+   "actual": 1013,
+   "pass": true
+  },
+  {
+   "name": "y2017_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2017_wi9",
+   "expected": 1211,
+   "actual": 1211,
+   "pass": true
+  },
+  {
+   "name": "y2017_wi1_crashes",
+   "expected": 966,
+   "actual": 966,
+   "pass": true
+  },
+  {
+   "name": "y2017_known01",
+   "expected": 36262,
+   "actual": 36262,
+   "pass": true
+  },
+  {
+   "name": "y2017_share",
+   "expected": 2.7033,
+   "actual": 2.7033,
+   "pass": true
+  },
+  {
+   "name": "y2017_unknown_share",
+   "expected": 3.2317,
+   "actual": 3.2317,
+   "pass": true
+  },
+  {
+   "name": "y2017_mar_adj",
+   "expected": 1046.83,
+   "actual": 1046.83,
+   "pass": true
+  },
+  {
+   "name": "y2017_upper",
+   "expected": 2224,
+   "actual": 2224,
+   "pass": true
+  },
+  {
+   "name": "y2017_state_wi1_sum",
+   "expected": 1013,
+   "actual": 1013,
+   "pass": true
+  },
+  {
+   "name": "y2017_state_unknown_sum",
+   "expected": 1211,
+   "actual": 1211,
+   "pass": true
+  },
+  {
+   "name": "year_2018_acc_fatals_eq_person",
+   "expected": 36835,
+   "actual": 36835,
+   "pass": true
+  },
+  {
+   "name": "year_2018_wi1_crashes_match",
+   "expected": 942,
+   "actual": 942,
+   "pass": true
+  },
+  {
+   "name": "y2018_all_crashes",
+   "expected": 33919,
+   "actual": 33919,
+   "pass": true
+  },
+  {
+   "name": "y2018_all_fatalities",
+   "expected": 36835,
+   "actual": 36835,
+   "pass": true
+  },
+  {
+   "name": "y2018_wi0",
+   "expected": 34416,
+   "actual": 34416,
+   "pass": true
+  },
+  {
+   "name": "y2018_wi1",
+   "expected": 990,
+   "actual": 990,
+   "pass": true
+  },
+  {
+   "name": "y2018_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2018_wi9",
+   "expected": 1429,
+   "actual": 1429,
+   "pass": true
+  },
+  {
+   "name": "y2018_wi1_crashes",
+   "expected": 942,
+   "actual": 942,
+   "pass": true
+  },
+  {
+   "name": "y2018_known01",
+   "expected": 35406,
+   "actual": 35406,
+   "pass": true
+  },
+  {
+   "name": "y2018_share",
+   "expected": 2.6877,
+   "actual": 2.6877,
+   "pass": true
+  },
+  {
+   "name": "y2018_unknown_share",
+   "expected": 3.8795,
+   "actual": 3.8795,
+   "pass": true
+  },
+  {
+   "name": "y2018_mar_adj",
+   "expected": 1029.96,
+   "actual": 1029.96,
+   "pass": true
+  },
+  {
+   "name": "y2018_upper",
+   "expected": 2419,
+   "actual": 2419,
+   "pass": true
+  },
+  {
+   "name": "y2018_state_wi1_sum",
+   "expected": 990,
+   "actual": 990,
+   "pass": true
+  },
+  {
+   "name": "y2018_state_unknown_sum",
+   "expected": 1429,
+   "actual": 1429,
+   "pass": true
+  },
+  {
+   "name": "year_2019_acc_fatals_eq_person",
+   "expected": 36355,
+   "actual": 36355,
+   "pass": true
+  },
+  {
+   "name": "year_2019_wi1_crashes_match",
+   "expected": 945,
+   "actual": 945,
+   "pass": true
+  },
+  {
+   "name": "y2019_all_crashes",
+   "expected": 33487,
+   "actual": 33487,
+   "pass": true
+  },
+  {
+   "name": "y2019_all_fatalities",
+   "expected": 36355,
+   "actual": 36355,
+   "pass": true
+  },
+  {
+   "name": "y2019_wi0",
+   "expected": 32956,
+   "actual": 32956,
+   "pass": true
+  },
+  {
+   "name": "y2019_wi1",
+   "expected": 1005,
+   "actual": 1005,
+   "pass": true
+  },
+  {
+   "name": "y2019_wi7",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "y2019_wi9",
+   "expected": 2394,
+   "actual": 2394,
+   "pass": true
+  },
+  {
+   "name": "y2019_wi1_crashes",
+   "expected": 945,
+   "actual": 945,
+   "pass": true
+  },
+  {
+   "name": "y2019_known01",
+   "expected": 33961,
+   "actual": 33961,
+   "pass": true
+  },
+  {
+   "name": "y2019_share",
+   "expected": 2.7644,
+   "actual": 2.7644,
+   "pass": true
+  },
+  {
+   "name": "y2019_unknown_share",
+   "expected": 6.5851,
+   "actual": 6.5851,
+   "pass": true
+  },
+  {
+   "name": "y2019_mar_adj",
+   "expected": 1075.85,
+   "actual": 1075.85,
+   "pass": true
+  },
+  {
+   "name": "y2019_upper",
+   "expected": 3399,
+   "actual": 3399,
+   "pass": true
+  },
+  {
+   "name": "y2019_state_wi1_sum",
+   "expected": 1005,
+   "actual": 1005,
+   "pass": true
+  },
+  {
+   "name": "y2019_state_unknown_sum",
+   "expected": 2394,
+   "actual": 2394,
+   "pass": true
+  },
+  {
+   "name": "year_2020_acc_fatals_eq_person",
+   "expected": 39007,
+   "actual": 39007,
+   "pass": true
+  },
+  {
+   "name": "year_2020_wi1_crashes_match",
+   "expected": 801,
+   "actual": 801,
+   "pass": true
+  },
+  {
+   "name": "y2020_all_crashes",
+   "expected": 35935,
+   "actual": 35935,
+   "pass": true
+  },
+  {
+   "name": "y2020_all_fatalities",
+   "expected": 39007,
+   "actual": 39007,
+   "pass": true
+  },
+  {
+   "name": "y2020_wi0",
+   "expected": 34323,
+   "actual": 34323,
+   "pass": true
+  },
+  {
+   "name": "y2020_wi1",
+   "expected": 837,
+   "actual": 837,
+   "pass": true
+  },
+  {
+   "name": "y2020_wi7",
+   "expected": 343,
+   "actual": 343,
+   "pass": true
+  },
+  {
+   "name": "y2020_wi9",
+   "expected": 3504,
+   "actual": 3504,
+   "pass": true
+  },
+  {
+   "name": "y2020_wi1_crashes",
+   "expected": 801,
+   "actual": 801,
+   "pass": true
+  },
+  {
+   "name": "y2020_known01",
+   "expected": 35160,
+   "actual": 35160,
+   "pass": true
+  },
+  {
+   "name": "y2020_share",
+   "expected": 2.1458,
+   "actual": 2.1458,
+   "pass": true
+  },
+  {
+   "name": "y2020_unknown_share",
+   "expected": 8.983,
+   "actual": 8.983,
+   "pass": true
+  },
+  {
+   "name": "y2020_mar_adj",
+   "expected": 928.58,
+   "actual": 928.58,
+   "pass": true
+  },
+  {
+   "name": "y2020_upper",
+   "expected": 4684,
+   "actual": 4684,
+   "pass": true
+  },
+  {
+   "name": "y2020_state_wi1_sum",
+   "expected": 837,
+   "actual": 837,
+   "pass": true
+  },
+  {
+   "name": "y2020_state_unknown_sum",
+   "expected": 3504,
+   "actual": 3504,
+   "pass": true
+  },
+  {
+   "name": "year_2021_acc_fatals_eq_person",
+   "expected": 43230,
+   "actual": 43230,
+   "pass": true
+  },
+  {
+   "name": "year_2021_wi1_crashes_match",
+   "expected": 843,
+   "actual": 843,
+   "pass": true
+  },
+  {
+   "name": "y2021_all_crashes",
+   "expected": 39785,
+   "actual": 39785,
+   "pass": true
+  },
+  {
+   "name": "y2021_all_fatalities",
+   "expected": 43230,
+   "actual": 43230,
+   "pass": true
+  },
+  {
+   "name": "y2021_wi0",
+   "expected": 37385,
+   "actual": 37385,
+   "pass": true
+  },
+  {
+   "name": "y2021_wi1",
+   "expected": 873,
+   "actual": 873,
+   "pass": true
+  },
+  {
+   "name": "y2021_wi7",
+   "expected": 356,
+   "actual": 356,
+   "pass": true
+  },
+  {
+   "name": "y2021_wi9",
+   "expected": 4616,
+   "actual": 4616,
+   "pass": true
+  },
+  {
+   "name": "y2021_wi1_crashes",
+   "expected": 843,
+   "actual": 843,
+   "pass": true
+  },
+  {
+   "name": "y2021_known01",
+   "expected": 38258,
+   "actual": 38258,
+   "pass": true
+  },
+  {
+   "name": "y2021_share",
+   "expected": 2.0194,
+   "actual": 2.0194,
+   "pass": true
+  },
+  {
+   "name": "y2021_unknown_share",
+   "expected": 10.6778,
+   "actual": 10.6778,
+   "pass": true
+  },
+  {
+   "name": "y2021_mar_adj",
+   "expected": 986.45,
+   "actual": 986.45,
+   "pass": true
+  },
+  {
+   "name": "y2021_upper",
+   "expected": 5845,
+   "actual": 5845,
+   "pass": true
+  },
+  {
+   "name": "y2021_state_wi1_sum",
+   "expected": 873,
+   "actual": 873,
+   "pass": true
+  },
+  {
+   "name": "y2021_state_unknown_sum",
+   "expected": 4616,
+   "actual": 4616,
+   "pass": true
+  },
+  {
+   "name": "year_2022_acc_fatals_eq_person",
+   "expected": 42721,
+   "actual": 42721,
+   "pass": true
+  },
+  {
+   "name": "year_2022_wi1_crashes_match",
+   "expected": 980,
+   "actual": 980,
+   "pass": true
+  },
+  {
+   "name": "y2022_all_crashes",
+   "expected": 39422,
+   "actual": 39422,
+   "pass": true
+  },
+  {
+   "name": "y2022_all_fatalities",
+   "expected": 42721,
+   "actual": 42721,
+   "pass": true
+  },
+  {
+   "name": "y2022_wi0",
+   "expected": 39485,
+   "actual": 39485,
+   "pass": true
+  },
+  {
+   "name": "y2022_wi1",
+   "expected": 1041,
+   "actual": 1041,
+   "pass": true
+  },
+  {
+   "name": "y2022_wi7",
+   "expected": 336,
+   "actual": 336,
+   "pass": true
+  },
+  {
+   "name": "y2022_wi9",
+   "expected": 1859,
+   "actual": 1859,
+   "pass": true
+  },
+  {
+   "name": "y2022_wi1_crashes",
+   "expected": 980,
+   "actual": 980,
+   "pass": true
+  },
+  {
+   "name": "y2022_known01",
+   "expected": 40526,
+   "actual": 40526,
+   "pass": true
+  },
+  {
+   "name": "y2022_share",
+   "expected": 2.4367,
+   "actual": 2.4367,
+   "pass": true
+  },
+  {
+   "name": "y2022_unknown_share",
+   "expected": 4.3515,
+   "actual": 4.3515,
+   "pass": true
+  },
+  {
+   "name": "y2022_mar_adj",
+   "expected": 1097.38,
+   "actual": 1097.38,
+   "pass": true
+  },
+  {
+   "name": "y2022_upper",
+   "expected": 3236,
+   "actual": 3236,
+   "pass": true
+  },
+  {
+   "name": "y2022_state_wi1_sum",
+   "expected": 1041,
+   "actual": 1041,
+   "pass": true
+  },
+  {
+   "name": "y2022_state_unknown_sum",
+   "expected": 1859,
+   "actual": 1859,
+   "pass": true
+  },
+  {
+   "name": "year_2023_acc_fatals_eq_person",
+   "expected": 41025,
+   "actual": 41025,
+   "pass": true
+  },
+  {
+   "name": "year_2023_wi1_crashes_match",
+   "expected": 893,
+   "actual": 893,
+   "pass": true
+  },
+  {
+   "name": "y2023_all_crashes",
+   "expected": 37769,
+   "actual": 37769,
+   "pass": true
+  },
+  {
+   "name": "y2023_all_fatalities",
+   "expected": 41025,
+   "actual": 41025,
+   "pass": true
+  },
+  {
+   "name": "y2023_wi0",
+   "expected": 38345,
+   "actual": 38345,
+   "pass": true
+  },
+  {
+   "name": "y2023_wi1",
+   "expected": 934,
+   "actual": 934,
+   "pass": true
+  },
+  {
+   "name": "y2023_wi7",
+   "expected": 379,
+   "actual": 379,
+   "pass": true
+  },
+  {
+   "name": "y2023_wi9",
+   "expected": 1367,
+   "actual": 1367,
+   "pass": true
+  },
+  {
+   "name": "y2023_wi1_crashes",
+   "expected": 893,
+   "actual": 893,
+   "pass": true
+  },
+  {
+   "name": "y2023_known01",
+   "expected": 39279,
+   "actual": 39279,
+   "pass": true
+  },
+  {
+   "name": "y2023_share",
+   "expected": 2.2767,
+   "actual": 2.2767,
+   "pass": true
+  },
+  {
+   "name": "y2023_unknown_share",
+   "expected": 3.3321,
+   "actual": 3.3321,
+   "pass": true
+  },
+  {
+   "name": "y2023_mar_adj",
+   "expected": 975.52,
+   "actual": 975.52,
+   "pass": true
+  },
+  {
+   "name": "y2023_upper",
+   "expected": 2680,
+   "actual": 2680,
+   "pass": true
+  },
+  {
+   "name": "y2023_state_wi1_sum",
+   "expected": 934,
+   "actual": 934,
+   "pass": true
+  },
+  {
+   "name": "y2023_state_unknown_sum",
+   "expected": 1367,
+   "actual": 1367,
+   "pass": true
+  },
+  {
+   "name": "year_2024_acc_fatals_eq_person",
+   "expected": 39254,
+   "actual": 39254,
+   "pass": true
+  },
+  {
+   "name": "year_2024_wi1_crashes_match",
+   "expected": 810,
+   "actual": 810,
+   "pass": true
+  },
+  {
+   "name": "y2024_all_crashes",
+   "expected": 36297,
+   "actual": 36297,
+   "pass": true
+  },
+  {
+   "name": "y2024_all_fatalities",
+   "expected": 39254,
+   "actual": 39254,
+   "pass": true
+  },
+  {
+   "name": "y2024_wi0",
+   "expected": 32737,
+   "actual": 32737,
+   "pass": true
+  },
+  {
+   "name": "y2024_wi1",
+   "expected": 857,
+   "actual": 857,
+   "pass": true
+  },
+  {
+   "name": "y2024_wi7",
+   "expected": 356,
+   "actual": 356,
+   "pass": true
+  },
+  {
+   "name": "y2024_wi9",
+   "expected": 5304,
+   "actual": 5304,
+   "pass": true
+  },
+  {
+   "name": "y2024_wi1_crashes",
+   "expected": 810,
+   "actual": 810,
+   "pass": true
+  },
+  {
+   "name": "y2024_known01",
+   "expected": 33594,
+   "actual": 33594,
+   "pass": true
+  },
+  {
+   "name": "y2024_share",
+   "expected": 2.1832,
+   "actual": 2.1832,
+   "pass": true
+  },
+  {
+   "name": "y2024_unknown_share",
+   "expected": 13.512,
+   "actual": 13.512,
+   "pass": true
+  },
+  {
+   "name": "y2024_mar_adj",
+   "expected": 1001.39,
+   "actual": 1001.39,
+   "pass": true
+  },
+  {
+   "name": "y2024_upper",
+   "expected": 6517,
+   "actual": 6517,
+   "pass": true
+  },
+  {
+   "name": "y2024_state_wi1_sum",
+   "expected": 857,
+   "actual": 857,
+   "pass": true
+  },
+  {
+   "name": "y2024_state_unknown_sum",
+   "expected": 5304,
+   "actual": 5304,
+   "pass": true
+  },
+  {
+   "name": "total_all_crashes_881056",
+   "expected": 881056,
+   "actual": 881056,
+   "pass": true
+  },
+  {
+   "name": "total_all_fatalities_965736",
+   "expected": 965736,
+   "actual": 965736,
+   "pass": true
+  },
+  {
+   "name": "total_wi1_24102",
+   "expected": 24102,
+   "actual": 24102,
+   "pass": true
+  },
+  {
+   "name": "total_wi1_crashes_23025",
+   "expected": 23025,
+   "actual": 23025,
+   "pass": true
+  },
+  {
+   "name": "total_wi0_859604",
+   "expected": 859604,
+   "actual": 859604,
+   "pass": true
+  },
+  {
+   "name": "total_wi7_1770",
+   "expected": 1770,
+   "actual": 1770,
+   "pass": true
+  },
+  {
+   "name": "total_wi8_1",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "name": "total_wi9_80259",
+   "expected": 80259,
+   "actual": 80259,
+   "pass": true
+  },
+  {
+   "name": "wi1_share_2.50",
+   "expected": 2.5,
+   "actual": 2.5,
+   "pass": true
+  },
+  {
+   "name": "unknown_share_8.31",
+   "expected": 8.31,
+   "actual": 8.31,
+   "pass": true
+  },
+  {
+   "name": "anomaly_year_2002",
+   "expected": 2002,
+   "actual": 2002,
+   "pass": true
+  },
+  {
+   "name": "anomaly_state_22",
+   "expected": "22",
+   "actual": "22",
+   "pass": true
+  },
+  {
+   "name": "anomaly_stcase_220114",
+   "expected": "220114",
+   "actual": "220114",
+   "pass": true
+  },
+  {
+   "name": "anomaly_perno_2",
+   "expected": "2",
+   "actual": "2",
+   "pass": true
+  },
+  {
+   "name": "redacted_years",
+   "expected": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "actual": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "pass": true
+  },
+  {
+   "name": "redacted_2020_343",
+   "expected": 343,
+   "actual": 343,
+   "pass": true
+  },
+  {
+   "name": "redacted_2021_356",
+   "expected": 356,
+   "actual": 356,
+   "pass": true
+  },
+  {
+   "name": "redacted_2022_336",
+   "expected": 336,
+   "actual": 336,
+   "pass": true
+  },
+  {
+   "name": "redacted_2023_379",
+   "expected": 379,
+   "actual": 379,
+   "pass": true
+  },
+  {
+   "name": "redacted_2024_356",
+   "expected": 356,
+   "actual": 356,
+   "pass": true
+  },
+  {
+   "name": "trend_wi1_persons_2000_2024_apc",
+   "expected": -0.718,
+   "actual": -0.718,
+   "pass": true
+  },
+  {
+   "name": "trend_wi1_persons_2000_2024_ci_low",
+   "expected": -1.209,
+   "actual": -1.209,
+   "pass": true
+  },
+  {
+   "name": "trend_wi1_persons_2000_2024_ci_high",
+   "expected": -0.225,
+   "actual": -0.225,
+   "pass": true
+  },
+  {
+   "name": "trend_wi1_persons_2000_2024_r2",
+   "expected": 0.1559,
+   "actual": 0.1559,
+   "pass": true
+  },
+  {
+   "name": "trend_mar_adjusted_count_2000_2024_apc",
+   "expected": -0.911,
+   "actual": -0.911,
+   "pass": true
+  },
+  {
+   "name": "trend_mar_adjusted_count_2000_2024_ci_low",
+   "expected": -1.398,
+   "actual": -1.398,
+   "pass": true
+  },
+  {
+   "name": "trend_mar_adjusted_count_2000_2024_ci_high",
+   "expected": -0.422,
+   "actual": -0.422,
+   "pass": true
+  },
+  {
+   "name": "trend_mar_adjusted_count_2000_2024_r2",
+   "expected": 0.2257,
+   "actual": 0.2257,
+   "pass": true
+  },
+  {
+   "name": "trend_all_fatalities_2000_2024_apc",
+   "expected": -0.33,
+   "actual": -0.33,
+   "pass": true
+  },
+  {
+   "name": "trend_all_fatalities_2000_2024_ci_low",
+   "expected": -0.806,
+   "actual": -0.806,
+   "pass": true
+  },
+  {
+   "name": "trend_all_fatalities_2000_2024_ci_high",
+   "expected": 0.148,
+   "actual": 0.148,
+   "pass": true
+  },
+  {
+   "name": "trend_all_fatalities_2000_2024_r2",
+   "expected": 0.0544,
+   "actual": 0.0544,
+   "pass": true
+  },
+  {
+   "name": "trend_wi1_persons_2010_2024_apc",
+   "expected": 0.711,
+   "actual": 0.711,
+   "pass": true
+  },
+  {
+   "name": "trend_wi1_persons_2010_2024_ci_low",
+   "expected": -0.301,
+   "actual": -0.301,
+   "pass": true
+  },
+  {
+   "name": "trend_wi1_persons_2010_2024_ci_high",
+   "expected": 1.734,
+   "actual": 1.734,
+   "pass": true
+  },
+  {
+   "name": "trend_wi1_persons_2010_2024_r2",
+   "expected": 0.1282,
+   "actual": 0.1282,
+   "pass": true
+  },
+  {
+   "name": "trend_mar_adjusted_count_2010_2024_apc",
+   "expected": 1.05,
+   "actual": 1.05,
+   "pass": true
+  },
+  {
+   "name": "trend_mar_adjusted_count_2010_2024_ci_low",
+   "expected": 0.223,
+   "actual": 0.223,
+   "pass": true
+  },
+  {
+   "name": "trend_mar_adjusted_count_2010_2024_ci_high",
+   "expected": 1.883,
+   "actual": 1.883,
+   "pass": true
+  },
+  {
+   "name": "trend_mar_adjusted_count_2010_2024_r2",
+   "expected": 0.3239,
+   "actual": 0.3239,
+   "pass": true
+  },
+  {
+   "name": "trend_all_fatalities_2010_2024_apc",
+   "expected": 1.959,
+   "actual": 1.959,
+   "pass": true
+  },
+  {
+   "name": "trend_all_fatalities_2010_2024_ci_low",
+   "expected": 1.4,
+   "actual": 1.4,
+   "pass": true
+  },
+  {
+   "name": "trend_all_fatalities_2010_2024_ci_high",
+   "expected": 2.52,
+   "actual": 2.52,
+   "pass": true
+  },
+  {
+   "name": "trend_all_fatalities_2010_2024_r2",
+   "expected": 0.8033,
+   "actual": 0.8033,
+   "pass": true
+  },
+  {
+   "name": "share_slope_2010_2024",
+   "expected": -0.0294,
+   "actual": -0.0294,
+   "pass": true
+  },
+  {
+   "name": "verify_jumps_n",
+   "expected": 56,
+   "actual": 56,
+   "pass": true
+  },
+  {
+   "name": "verify_jumps_results_n",
+   "expected": 56,
+   "actual": 56,
+   "pass": true
+  },
+  {
+   "name": "verify_jumps_states_n",
+   "expected": 21,
+   "actual": 21,
+   "pass": true
+  },
+  {
+   "name": "verify_jumps_sets_equal",
+   "expected": true,
+   "actual": true,
+   "pass": true
+  },
+  {
+   "name": "jump_HI_2004_from",
+   "expected": 99.25,
+   "actual": 99.25,
+   "pass": true
+  },
+  {
+   "name": "jump_HI_2004_to",
+   "expected": 3.52,
+   "actual": 3.52,
+   "pass": true
+  },
+  {
+   "name": "jump_HI_2004_delta",
+   "expected": -95.73,
+   "actual": -95.73,
+   "pass": true
+  },
+  {
+   "name": "jump_MD_2001_from",
+   "expected": 91.67,
+   "actual": 91.67,
+   "pass": true
+  },
+  {
+   "name": "jump_MD_2001_to",
+   "expected": 3.79,
+   "actual": 3.79,
+   "pass": true
+  },
+  {
+   "name": "jump_MD_2001_delta",
+   "expected": -87.87,
+   "actual": -87.87,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2001_from",
+   "expected": 96.93,
+   "actual": 96.93,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2001_to",
+   "expected": 12.53,
+   "actual": 12.53,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2001_delta",
+   "expected": -84.4,
+   "actual": -84.4,
+   "pass": true
+  },
+  {
+   "name": "jump_PA_2017_from",
+   "expected": 97.14,
+   "actual": 97.14,
+   "pass": true
+  },
+  {
+   "name": "jump_PA_2017_to",
+   "expected": 13.28,
+   "actual": 13.28,
+   "pass": true
+  },
+  {
+   "name": "jump_PA_2017_delta",
+   "expected": -83.86,
+   "actual": -83.86,
+   "pass": true
+  },
+  {
+   "name": "jump_CA_2024_from",
+   "expected": 4.01,
+   "actual": 4.01,
+   "pass": true
+  },
+  {
+   "name": "jump_CA_2024_to",
+   "expected": 76.21,
+   "actual": 76.21,
+   "pass": true
+  },
+  {
+   "name": "jump_CA_2024_delta",
+   "expected": 72.21,
+   "actual": 72.21,
+   "pass": true
+  },
+  {
+   "name": "jump_WI_2024_from",
+   "expected": 0.17,
+   "actual": 0.17,
+   "pass": true
+  },
+  {
+   "name": "jump_WI_2024_to",
+   "expected": 69.92,
+   "actual": 69.92,
+   "pass": true
+  },
+  {
+   "name": "jump_WI_2024_delta",
+   "expected": 69.75,
+   "actual": 69.75,
+   "pass": true
+  },
+  {
+   "name": "jump_HI_2002_from",
+   "expected": 17.14,
+   "actual": 17.14,
+   "pass": true
+  },
+  {
+   "name": "jump_HI_2002_to",
+   "expected": 81.51,
+   "actual": 81.51,
+   "pass": true
+  },
+  {
+   "name": "jump_HI_2002_delta",
+   "expected": 64.37,
+   "actual": 64.37,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2007_from",
+   "expected": 17.22,
+   "actual": 17.22,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2007_to",
+   "expected": 80.64,
+   "actual": 80.64,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2007_delta",
+   "expected": 63.42,
+   "actual": 63.42,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2022_from",
+   "expected": 75.4,
+   "actual": 75.4,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2022_to",
+   "expected": 13.72,
+   "actual": 13.73,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2022_delta",
+   "expected": -61.68,
+   "actual": -61.67,
+   "pass": true
+  },
+  {
+   "name": "jump_NY_2005_from",
+   "expected": 97.26,
+   "actual": 97.26,
+   "pass": true
+  },
+  {
+   "name": "jump_NY_2005_to",
+   "expected": 46.23,
+   "actual": 46.23,
+   "pass": true
+  },
+  {
+   "name": "jump_NY_2005_delta",
+   "expected": -51.02,
+   "actual": -51.02,
+   "pass": true
+  },
+  {
+   "name": "jump_AL_2002_from",
+   "expected": 57.21,
+   "actual": 57.21,
+   "pass": true
+  },
+  {
+   "name": "jump_AL_2002_to",
+   "expected": 6.74,
+   "actual": 6.74,
+   "pass": true
+  },
+  {
+   "name": "jump_AL_2002_delta",
+   "expected": -50.47,
+   "actual": -50.47,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2001_from",
+   "expected": 23.25,
+   "actual": 23.25,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2001_to",
+   "expected": 73.27,
+   "actual": 73.27,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2001_delta",
+   "expected": 50.02,
+   "actual": 50.02,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2010_from",
+   "expected": 50.23,
+   "actual": 50.23,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2010_to",
+   "expected": 1.46,
+   "actual": 1.46,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2010_delta",
+   "expected": -48.77,
+   "actual": -48.77,
+   "pass": true
+  },
+  {
+   "name": "jump_NY_2004_from",
+   "expected": 48.56,
+   "actual": 48.56,
+   "pass": true
+  },
+  {
+   "name": "jump_NY_2004_to",
+   "expected": 97.26,
+   "actual": 97.26,
+   "pass": true
+  },
+  {
+   "name": "jump_NY_2004_delta",
+   "expected": 48.7,
+   "actual": 48.7,
+   "pass": true
+  },
+  {
+   "name": "jump_VA_2003_from",
+   "expected": 66.08,
+   "actual": 66.08,
+   "pass": true
+  },
+  {
+   "name": "jump_VA_2003_to",
+   "expected": 18.98,
+   "actual": 18.98,
+   "pass": true
+  },
+  {
+   "name": "jump_VA_2003_delta",
+   "expected": -47.1,
+   "actual": -47.1,
+   "pass": true
+  },
+  {
+   "name": "jump_NM_2024_from",
+   "expected": 0.0,
+   "actual": 0.0,
+   "pass": true
+  },
+  {
+   "name": "jump_NM_2024_to",
+   "expected": 45.97,
+   "actual": 45.97,
+   "pass": true
+  },
+  {
+   "name": "jump_NM_2024_delta",
+   "expected": 45.97,
+   "actual": 45.97,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2009_from",
+   "expected": 95.45,
+   "actual": 95.45,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2009_to",
+   "expected": 50.23,
+   "actual": 50.23,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2009_delta",
+   "expected": -45.23,
+   "actual": -45.23,
+   "pass": true
+  },
+  {
+   "name": "jump_NY_2020_from",
+   "expected": 48.07,
+   "actual": 48.07,
+   "pass": true
+  },
+  {
+   "name": "jump_NY_2020_to",
+   "expected": 2.87,
+   "actual": 2.87,
+   "pass": true
+  },
+  {
+   "name": "jump_NY_2020_delta",
+   "expected": -45.2,
+   "actual": -45.2,
+   "pass": true
+  },
+  {
+   "name": "jump_GA_2014_from",
+   "expected": 65.76,
+   "actual": 65.76,
+   "pass": true
+  },
+  {
+   "name": "jump_GA_2014_to",
+   "expected": 21.91,
+   "actual": 21.91,
+   "pass": true
+  },
+  {
+   "name": "jump_GA_2014_delta",
+   "expected": -43.86,
+   "actual": -43.86,
+   "pass": true
+  },
+  {
+   "name": "jump_LA_2004_from",
+   "expected": 13.62,
+   "actual": 13.62,
+   "pass": true
+  },
+  {
+   "name": "jump_LA_2004_to",
+   "expected": 57.17,
+   "actual": 57.17,
+   "pass": true
+  },
+  {
+   "name": "jump_LA_2004_delta",
+   "expected": 43.56,
+   "actual": 43.56,
+   "pass": true
+  },
+  {
+   "name": "jump_PA_2016_from",
+   "expected": 56.0,
+   "actual": 56.0,
+   "pass": true
+  },
+  {
+   "name": "jump_PA_2016_to",
+   "expected": 97.14,
+   "actual": 97.14,
+   "pass": true
+  },
+  {
+   "name": "jump_PA_2016_delta",
+   "expected": 41.14,
+   "actual": 41.14,
+   "pass": true
+  },
+  {
+   "name": "jump_VA_2001_from",
+   "expected": 61.03,
+   "actual": 61.03,
+   "pass": true
+  },
+  {
+   "name": "jump_VA_2001_to",
+   "expected": 98.29,
+   "actual": 98.29,
+   "pass": true
+  },
+  {
+   "name": "jump_VA_2001_delta",
+   "expected": 37.26,
+   "actual": 37.26,
+   "pass": true
+  },
+  {
+   "name": "jump_NM_2002_from",
+   "expected": 37.07,
+   "actual": 37.07,
+   "pass": true
+  },
+  {
+   "name": "jump_NM_2002_to",
+   "expected": 0.45,
+   "actual": 0.45,
+   "pass": true
+  },
+  {
+   "name": "jump_NM_2002_delta",
+   "expected": -36.62,
+   "actual": -36.62,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2020_from",
+   "expected": 15.14,
+   "actual": 15.14,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2020_to",
+   "expected": 50.28,
+   "actual": 50.28,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2020_delta",
+   "expected": 35.14,
+   "actual": 35.14,
+   "pass": true
+  },
+  {
+   "name": "jump_NY_2019_from",
+   "expected": 13.17,
+   "actual": 13.17,
+   "pass": true
+  },
+  {
+   "name": "jump_NY_2019_to",
+   "expected": 48.07,
+   "actual": 48.07,
+   "pass": true
+  },
+  {
+   "name": "jump_NY_2019_delta",
+   "expected": 34.9,
+   "actual": 34.9,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2009_from",
+   "expected": 0.0,
+   "actual": 0.0,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2009_to",
+   "expected": 33.91,
+   "actual": 33.91,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2009_delta",
+   "expected": 33.91,
+   "actual": 33.91,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2010_from",
+   "expected": 33.91,
+   "actual": 33.91,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2010_to",
+   "expected": 0.0,
+   "actual": 0.0,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2010_delta",
+   "expected": -33.91,
+   "actual": -33.91,
+   "pass": true
+  },
+  {
+   "name": "jump_MN_2006_from",
+   "expected": 39.71,
+   "actual": 39.71,
+   "pass": true
+  },
+  {
+   "name": "jump_MN_2006_to",
+   "expected": 6.07,
+   "actual": 6.07,
+   "pass": true
+  },
+  {
+   "name": "jump_MN_2006_delta",
+   "expected": -33.64,
+   "actual": -33.64,
+   "pass": true
+  },
+  {
+   "name": "jump_WY_2006_from",
+   "expected": 32.35,
+   "actual": 32.35,
+   "pass": true
+  },
+  {
+   "name": "jump_WY_2006_to",
+   "expected": 0.0,
+   "actual": 0.0,
+   "pass": true
+  },
+  {
+   "name": "jump_WY_2006_delta",
+   "expected": -32.35,
+   "actual": -32.35,
+   "pass": true
+  },
+  {
+   "name": "jump_VA_2002_from",
+   "expected": 98.29,
+   "actual": 98.29,
+   "pass": true
+  },
+  {
+   "name": "jump_VA_2002_to",
+   "expected": 66.08,
+   "actual": 66.08,
+   "pass": true
+  },
+  {
+   "name": "jump_VA_2002_delta",
+   "expected": -32.21,
+   "actual": -32.21,
+   "pass": true
+  },
+  {
+   "name": "jump_WY_2005_from",
+   "expected": 0.61,
+   "actual": 0.61,
+   "pass": true
+  },
+  {
+   "name": "jump_WY_2005_to",
+   "expected": 32.35,
+   "actual": 32.35,
+   "pass": true
+  },
+  {
+   "name": "jump_WY_2005_delta",
+   "expected": 31.74,
+   "actual": 31.74,
+   "pass": true
+  },
+  {
+   "name": "jump_NV_2005_from",
+   "expected": 30.89,
+   "actual": 30.89,
+   "pass": true
+  },
+  {
+   "name": "jump_NV_2005_to",
+   "expected": 0.23,
+   "actual": 0.23,
+   "pass": true
+  },
+  {
+   "name": "jump_NV_2005_delta",
+   "expected": -30.65,
+   "actual": -30.65,
+   "pass": true
+  },
+  {
+   "name": "jump_GA_2010_from",
+   "expected": 5.73,
+   "actual": 5.73,
+   "pass": true
+  },
+  {
+   "name": "jump_GA_2010_to",
+   "expected": 35.2,
+   "actual": 35.2,
+   "pass": true
+  },
+  {
+   "name": "jump_GA_2010_delta",
+   "expected": 29.48,
+   "actual": 29.48,
+   "pass": true
+  },
+  {
+   "name": "jump_LA_2010_from",
+   "expected": 81.8,
+   "actual": 81.8,
+   "pass": true
+  },
+  {
+   "name": "jump_LA_2010_to",
+   "expected": 53.26,
+   "actual": 53.26,
+   "pass": true
+  },
+  {
+   "name": "jump_LA_2010_delta",
+   "expected": -28.54,
+   "actual": -28.54,
+   "pass": true
+  },
+  {
+   "name": "jump_PA_2023_from",
+   "expected": 38.68,
+   "actual": 38.68,
+   "pass": true
+  },
+  {
+   "name": "jump_PA_2023_to",
+   "expected": 10.98,
+   "actual": 10.98,
+   "pass": true
+  },
+  {
+   "name": "jump_PA_2023_delta",
+   "expected": -27.69,
+   "actual": -27.69,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2003_from",
+   "expected": 49.12,
+   "actual": 49.12,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2003_to",
+   "expected": 21.73,
+   "actual": 21.73,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2003_delta",
+   "expected": -27.39,
+   "actual": -27.39,
+   "pass": true
+  },
+  {
+   "name": "jump_NC_2020_from",
+   "expected": 0.34,
+   "actual": 0.34,
+   "pass": true
+  },
+  {
+   "name": "jump_NC_2020_to",
+   "expected": 27.57,
+   "actual": 27.57,
+   "pass": true
+  },
+  {
+   "name": "jump_NC_2020_delta",
+   "expected": 27.23,
+   "actual": 27.23,
+   "pass": true
+  },
+  {
+   "name": "jump_LA_2014_from",
+   "expected": 28.02,
+   "actual": 28.02,
+   "pass": true
+  },
+  {
+   "name": "jump_LA_2014_to",
+   "expected": 0.81,
+   "actual": 0.81,
+   "pass": true
+  },
+  {
+   "name": "jump_LA_2014_delta",
+   "expected": -27.21,
+   "actual": -27.21,
+   "pass": true
+  },
+  {
+   "name": "jump_NC_2021_from",
+   "expected": 27.57,
+   "actual": 27.57,
+   "pass": true
+  },
+  {
+   "name": "jump_NC_2021_to",
+   "expected": 2.24,
+   "actual": 2.24,
+   "pass": true
+  },
+  {
+   "name": "jump_NC_2021_delta",
+   "expected": -25.32,
+   "actual": -25.32,
+   "pass": true
+  },
+  {
+   "name": "jump_PA_2015_from",
+   "expected": 30.71,
+   "actual": 30.71,
+   "pass": true
+  },
+  {
+   "name": "jump_PA_2015_to",
+   "expected": 56.0,
+   "actual": 56.0,
+   "pass": true
+  },
+  {
+   "name": "jump_PA_2015_delta",
+   "expected": 25.29,
+   "actual": 25.29,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2021_from",
+   "expected": 50.28,
+   "actual": 50.28,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2021_to",
+   "expected": 75.4,
+   "actual": 75.4,
+   "pass": true
+  },
+  {
+   "name": "jump_TX_2021_delta",
+   "expected": 25.12,
+   "actual": 25.12,
+   "pass": true
+  },
+  {
+   "name": "jump_NV_2004_from",
+   "expected": 6.25,
+   "actual": 6.25,
+   "pass": true
+  },
+  {
+   "name": "jump_NV_2004_to",
+   "expected": 30.89,
+   "actual": 30.89,
+   "pass": true
+  },
+  {
+   "name": "jump_NV_2004_delta",
+   "expected": 24.64,
+   "actual": 24.64,
+   "pass": true
+  },
+  {
+   "name": "jump_MA_2010_from",
+   "expected": 35.0,
+   "actual": 35.0,
+   "pass": true
+  },
+  {
+   "name": "jump_MA_2010_to",
+   "expected": 10.37,
+   "actual": 10.37,
+   "pass": true
+  },
+  {
+   "name": "jump_MA_2010_delta",
+   "expected": -24.63,
+   "actual": -24.63,
+   "pass": true
+  },
+  {
+   "name": "jump_LA_2005_from",
+   "expected": 57.17,
+   "actual": 57.17,
+   "pass": true
+  },
+  {
+   "name": "jump_LA_2005_to",
+   "expected": 81.62,
+   "actual": 81.62,
+   "pass": true
+  },
+  {
+   "name": "jump_LA_2005_delta",
+   "expected": 24.45,
+   "actual": 24.45,
+   "pass": true
+  },
+  {
+   "name": "jump_MI_2013_from",
+   "expected": 30.53,
+   "actual": 30.53,
+   "pass": true
+  },
+  {
+   "name": "jump_MI_2013_to",
+   "expected": 6.12,
+   "actual": 6.12,
+   "pass": true
+  },
+  {
+   "name": "jump_MI_2013_delta",
+   "expected": -24.41,
+   "actual": -24.41,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2002_from",
+   "expected": 73.27,
+   "actual": 73.27,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2002_to",
+   "expected": 49.12,
+   "actual": 49.12,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2002_delta",
+   "expected": -24.15,
+   "actual": -24.15,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2014_from",
+   "expected": 1.4,
+   "actual": 1.4,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2014_to",
+   "expected": 25.5,
+   "actual": 25.5,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2014_delta",
+   "expected": 24.1,
+   "actual": 24.1,
+   "pass": true
+  },
+  {
+   "name": "jump_OK_2024_from",
+   "expected": 0.7,
+   "actual": 0.7,
+   "pass": true
+  },
+  {
+   "name": "jump_OK_2024_to",
+   "expected": 24.5,
+   "actual": 24.5,
+   "pass": true
+  },
+  {
+   "name": "jump_OK_2024_delta",
+   "expected": 23.79,
+   "actual": 23.79,
+   "pass": true
+  },
+  {
+   "name": "jump_AL_2001_from",
+   "expected": 33.43,
+   "actual": 33.43,
+   "pass": true
+  },
+  {
+   "name": "jump_AL_2001_to",
+   "expected": 57.21,
+   "actual": 57.21,
+   "pass": true
+  },
+  {
+   "name": "jump_AL_2001_delta",
+   "expected": 23.78,
+   "actual": 23.78,
+   "pass": true
+  },
+  {
+   "name": "jump_MD_2003_from",
+   "expected": 0.0,
+   "actual": 0.0,
+   "pass": true
+  },
+  {
+   "name": "jump_MD_2003_to",
+   "expected": 23.08,
+   "actual": 23.08,
+   "pass": true
+  },
+  {
+   "name": "jump_MD_2003_delta",
+   "expected": 23.08,
+   "actual": 23.08,
+   "pass": true
+  },
+  {
+   "name": "jump_LA_2012_from",
+   "expected": 63.68,
+   "actual": 63.68,
+   "pass": true
+  },
+  {
+   "name": "jump_LA_2012_to",
+   "expected": 40.8,
+   "actual": 40.8,
+   "pass": true
+  },
+  {
+   "name": "jump_LA_2012_delta",
+   "expected": -22.87,
+   "actual": -22.87,
+   "pass": true
+  },
+  {
+   "name": "jump_PA_2021_from",
+   "expected": 10.36,
+   "actual": 10.36,
+   "pass": true
+  },
+  {
+   "name": "jump_PA_2021_to",
+   "expected": 32.93,
+   "actual": 32.93,
+   "pass": true
+  },
+  {
+   "name": "jump_PA_2021_delta",
+   "expected": 22.56,
+   "actual": 22.56,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2015_from",
+   "expected": 25.5,
+   "actual": 25.5,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2015_to",
+   "expected": 3.55,
+   "actual": 3.55,
+   "pass": true
+  },
+  {
+   "name": "jump_IN_2015_delta",
+   "expected": -21.95,
+   "actual": -21.95,
+   "pass": true
+  },
+  {
+   "name": "jump_OH_2007_from",
+   "expected": 21.81,
+   "actual": 21.81,
+   "pass": true
+  },
+  {
+   "name": "jump_OH_2007_to",
+   "expected": 0.0,
+   "actual": 0.0,
+   "pass": true
+  },
+  {
+   "name": "jump_OH_2007_delta",
+   "expected": -21.81,
+   "actual": -21.81,
+   "pass": true
+  },
+  {
+   "name": "jump_GA_2011_from",
+   "expected": 35.2,
+   "actual": 35.2,
+   "pass": true
+  },
+  {
+   "name": "jump_GA_2011_to",
+   "expected": 56.69,
+   "actual": 56.69,
+   "pass": true
+  },
+  {
+   "name": "jump_GA_2011_delta",
+   "expected": 21.48,
+   "actual": 21.48,
+   "pass": true
+  },
+  {
+   "name": "jump_MA_2009_from",
+   "expected": 14.01,
+   "actual": 14.01,
+   "pass": true
+  },
+  {
+   "name": "jump_MA_2009_to",
+   "expected": 35.0,
+   "actual": 35.0,
+   "pass": true
+  },
+  {
+   "name": "jump_MA_2009_delta",
+   "expected": 20.99,
+   "actual": 20.99,
+   "pass": true
+  },
+  {
+   "name": "CA_2024_fatal",
+   "expected": 3876,
+   "actual": 3876,
+   "pass": true
+  },
+  {
+   "name": "CA_2024_wi1",
+   "expected": 6,
+   "actual": 6,
+   "pass": true
+  },
+  {
+   "name": "CA_2024_unknown",
+   "expected": 2954,
+   "actual": 2954,
+   "pass": true
+  },
+  {
+   "name": "CA_2024_unk_share",
+   "expected": 76.21,
+   "actual": 76.21,
+   "pass": true
+  },
+  {
+   "name": "TX_2024_unknown",
+   "expected": 796,
+   "actual": 796,
+   "pass": true
+  },
+  {
+   "name": "TX_2024_unk_share",
+   "expected": 19.13,
+   "actual": 19.13,
+   "pass": true
+  },
+  {
+   "name": "WI_2024_unknown",
+   "expected": 416,
+   "actual": 416,
+   "pass": true
+  },
+  {
+   "name": "WI_2024_unk_share",
+   "expected": 69.92,
+   "actual": 69.92,
+   "pass": true
+  },
+  {
+   "name": "NM_2024_unknown",
+   "expected": 188,
+   "actual": 188,
+   "pass": true
+  },
+  {
+   "name": "NM_2024_unk_share",
+   "expected": 45.97,
+   "actual": 45.97,
+   "pass": true
+  },
+  {
+   "name": "TX_2000_wi1",
+   "expected": 8,
+   "actual": 8,
+   "pass": true
+  },
+  {
+   "name": "TX_2000_unk_share",
+   "expected": 96.93,
+   "actual": 96.93,
+   "pass": true
+  },
+  {
+   "name": "NY_2004_unknown",
+   "expected": 1454,
+   "actual": 1454,
+   "pass": true
+  },
+  {
+   "name": "NY_2004_unk_share",
+   "expected": 97.26,
+   "actual": 97.26,
+   "pass": true
+  },
+  {
+   "name": "comp_25y_driver",
+   "expected": 19185,
+   "actual": 19185,
+   "pass": true
+  },
+  {
+   "name": "comp_2024_driver",
+   "expected": 653,
+   "actual": 653,
+   "pass": true
+  },
+  {
+   "name": "comp_25y_passenger",
+   "expected": 2025,
+   "actual": 2025,
+   "pass": true
+  },
+  {
+   "name": "comp_2024_passenger",
+   "expected": 68,
+   "actual": 68,
+   "pass": true
+  },
+  {
+   "name": "comp_25y_pedestrian",
+   "expected": 2669,
+   "actual": 2669,
+   "pass": true
+  },
+  {
+   "name": "comp_2024_pedestrian",
+   "expected": 125,
+   "actual": 125,
+   "pass": true
+  },
+  {
+   "name": "comp_25y_bicyclist",
+   "expected": 42,
+   "actual": 42,
+   "pass": true
+  },
+  {
+   "name": "comp_2024_bicyclist",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "name": "comp_25y_other_nonmotorist",
+   "expected": 25,
+   "actual": 25,
+   "pass": true
+  },
+  {
+   "name": "comp_2024_other_nonmotorist",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "comp_25y_other_unknown",
+   "expected": 156,
+   "actual": 156,
+   "pass": true
+  },
+  {
+   "name": "comp_2024_other_unknown",
+   "expected": 10,
+   "actual": 10,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2000_2009_driver",
+   "expected": 8245,
+   "actual": 8245,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2000_2009_passenger",
+   "expected": 983,
+   "actual": 983,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2000_2009_pedestrian",
+   "expected": 1024,
+   "actual": 1024,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2000_2009_bicyclist",
+   "expected": 17,
+   "actual": 17,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2000_2009_other_nonmotorist",
+   "expected": 14,
+   "actual": 14,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2000_2009_other_unknown",
+   "expected": 64,
+   "actual": 64,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2010_2019_driver",
+   "expected": 7336,
+   "actual": 7336,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2010_2019_passenger",
+   "expected": 705,
+   "actual": 705,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2010_2019_pedestrian",
+   "expected": 1080,
+   "actual": 1080,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2010_2019_bicyclist",
+   "expected": 21,
+   "actual": 21,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2010_2019_other_nonmotorist",
+   "expected": 10,
+   "actual": 10,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2010_2019_other_unknown",
+   "expected": 61,
+   "actual": 61,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2020_2024_driver",
+   "expected": 3604,
+   "actual": 3604,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2020_2024_passenger",
+   "expected": 337,
+   "actual": 337,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2020_2024_pedestrian",
+   "expected": 565,
+   "actual": 565,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2020_2024_bicyclist",
+   "expected": 4,
+   "actual": 4,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2020_2024_other_nonmotorist",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "name": "comp_period_2020_2024_other_unknown",
+   "expected": 31,
+   "actual": 31,
+   "pass": true
+  },
+  {
+   "name": "sex_25y_male",
+   "expected": 22251,
+   "actual": 22251,
+   "pass": true
+  },
+  {
+   "name": "sex_2024_male",
+   "expected": 784,
+   "actual": 784,
+   "pass": true
+  },
+  {
+   "name": "sex_25y_female",
+   "expected": 1838,
+   "actual": 1838,
+   "pass": true
+  },
+  {
+   "name": "sex_2024_female",
+   "expected": 72,
+   "actual": 72,
+   "pass": true
+  },
+  {
+   "name": "sex_25y_unknown",
+   "expected": 13,
+   "actual": 13,
+   "pass": true
+  },
+  {
+   "name": "sex_2024_unknown",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "name": "age_25y_0-15",
+   "expected": 60,
+   "actual": 60,
+   "pass": true
+  },
+  {
+   "name": "age_2024_0-15",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "name": "age_25y_16-24",
+   "expected": 1840,
+   "actual": 1840,
+   "pass": true
+  },
+  {
+   "name": "age_2024_16-24",
+   "expected": 56,
+   "actual": 56,
+   "pass": true
+  },
+  {
+   "name": "age_25y_25-34",
+   "expected": 3990,
+   "actual": 3990,
+   "pass": true
+  },
+  {
+   "name": "age_2024_25-34",
+   "expected": 136,
+   "actual": 136,
+   "pass": true
+  },
+  {
+   "name": "age_25y_35-44",
+   "expected": 5074,
+   "actual": 5074,
+   "pass": true
+  },
+  {
+   "name": "age_2024_35-44",
+   "expected": 166,
+   "actual": 166,
+   "pass": true
+  },
+  {
+   "name": "age_25y_45-54",
+   "expected": 5705,
+   "actual": 5705,
+   "pass": true
+  },
+  {
+   "name": "age_2024_45-54",
+   "expected": 156,
+   "actual": 156,
+   "pass": true
+  },
+  {
+   "name": "age_25y_55-64",
+   "expected": 4881,
+   "actual": 4881,
+   "pass": true
+  },
+  {
+   "name": "age_2024_55-64",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "name": "age_25y_65-74",
+   "expected": 1900,
+   "actual": 1900,
+   "pass": true
+  },
+  {
+   "name": "age_2024_65-74",
+   "expected": 105,
+   "actual": 105,
+   "pass": true
+  },
+  {
+   "name": "age_25y_75+",
+   "expected": 641,
+   "actual": 641,
+   "pass": true
+  },
+  {
+   "name": "age_2024_75+",
+   "expected": 35,
+   "actual": 35,
+   "pass": true
+  },
+  {
+   "name": "age_25y_unknown",
+   "expected": 11,
+   "actual": 11,
+   "pass": true
+  },
+  {
+   "name": "age_2024_unknown",
+   "expected": 2,
+   "actual": 2,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_1_wi1",
+   "expected": 2998,
+   "actual": 2998,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_1_all",
+   "expected": 44809,
+   "actual": 44809,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_2_wi1",
+   "expected": 442,
+   "actual": 442,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_2_all",
+   "expected": 15797,
+   "actual": 15797,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_3_wi1",
+   "expected": 2024,
+   "actual": 2024,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_3_all",
+   "expected": 106218,
+   "actual": 106218,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_4_wi1",
+   "expected": 1312,
+   "actual": 1312,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_4_all",
+   "expected": 78624,
+   "actual": 78624,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_5_wi1",
+   "expected": 1200,
+   "actual": 1200,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_5_all",
+   "expected": 55313,
+   "actual": 55313,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_6_wi1",
+   "expected": 247,
+   "actual": 247,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_6_all",
+   "expected": 12241,
+   "actual": 12241,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_7_wi1",
+   "expected": 732,
+   "actual": 732,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_7_all",
+   "expected": 43490,
+   "actual": 43490,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_96_wi1",
+   "expected": 29,
+   "actual": 29,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_96_all",
+   "expected": 953,
+   "actual": 953,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_98_wi1",
+   "expected": 16,
+   "actual": 16,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_98_all",
+   "expected": 630,
+   "actual": 630,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_99_wi1",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_99_all",
+   "expected": 385,
+   "actual": 385,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_1_wi1",
+   "expected": 253,
+   "actual": 253,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_1_all",
+   "expected": 4395,
+   "actual": 4395,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_2_wi1",
+   "expected": 35,
+   "actual": 35,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_2_all",
+   "expected": 1442,
+   "actual": 1442,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_3_wi1",
+   "expected": 183,
+   "actual": 183,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_3_all",
+   "expected": 10893,
+   "actual": 10893,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_4_wi1",
+   "expected": 129,
+   "actual": 129,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_4_all",
+   "expected": 8427,
+   "actual": 8427,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_5_wi1",
+   "expected": 112,
+   "actual": 112,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_5_all",
+   "expected": 5821,
+   "actual": 5821,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_6_wi1",
+   "expected": 29,
+   "actual": 29,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_6_all",
+   "expected": 1199,
+   "actual": 1199,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_7_wi1",
+   "expected": 60,
+   "actual": 60,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_7_all",
+   "expected": 3764,
+   "actual": 3764,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_96_wi1",
+   "expected": 4,
+   "actual": 4,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_96_all",
+   "expected": 127,
+   "actual": 127,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_98_wi1",
+   "expected": 5,
+   "actual": 5,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_98_all",
+   "expected": 213,
+   "actual": 213,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_99_wi1",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "geo2024_func_sys_99_all",
+   "expected": 16,
+   "actual": 16,
+   "pass": true
+  },
+  {
+   "name": "geo_func_sys_total_wi1",
+   "expected": 9003,
+   "actual": 9003,
+   "pass": true
+  },
+  {
+   "name": "geo_rur_urb_1_wi1",
+   "expected": 5818,
+   "actual": 5818,
+   "pass": true
+  },
+  {
+   "name": "geo_rur_urb_1_all",
+   "expected": 152547,
+   "actual": 152547,
+   "pass": true
+  },
+  {
+   "name": "geo_rur_urb_2_wi1",
+   "expected": 3149,
+   "actual": 3149,
+   "pass": true
+  },
+  {
+   "name": "geo_rur_urb_2_all",
+   "expected": 204387,
+   "actual": 204387,
+   "pass": true
+  },
+  {
+   "name": "geo_rur_urb_6_wi1",
+   "expected": 29,
+   "actual": 29,
+   "pass": true
+  },
+  {
+   "name": "geo_rur_urb_6_all",
+   "expected": 953,
+   "actual": 953,
+   "pass": true
+  },
+  {
+   "name": "geo_rur_urb_8_wi1",
+   "expected": 5,
+   "actual": 5,
+   "pass": true
+  },
+  {
+   "name": "geo_rur_urb_8_all",
+   "expected": 250,
+   "actual": 250,
+   "pass": true
+  },
+  {
+   "name": "geo_rur_urb_9_wi1",
+   "expected": 2,
+   "actual": 2,
+   "pass": true
+  },
+  {
+   "name": "geo_rur_urb_9_all",
+   "expected": 323,
+   "actual": 323,
+   "pass": true
+  },
+  {
+   "name": "geo2024_rur_urb_1_wi1",
+   "expected": 517,
+   "actual": 517,
+   "pass": true
+  },
+  {
+   "name": "geo2024_rur_urb_1_all",
+   "expected": 14442,
+   "actual": 14442,
+   "pass": true
+  },
+  {
+   "name": "geo2024_rur_urb_2_wi1",
+   "expected": 285,
+   "actual": 285,
+   "pass": true
+  },
+  {
+   "name": "geo2024_rur_urb_2_all",
+   "expected": 21527,
+   "actual": 21527,
+   "pass": true
+  },
+  {
+   "name": "geo2024_rur_urb_6_wi1",
+   "expected": 4,
+   "actual": 4,
+   "pass": true
+  },
+  {
+   "name": "geo2024_rur_urb_6_all",
+   "expected": 127,
+   "actual": 127,
+   "pass": true
+  },
+  {
+   "name": "geo2024_rur_urb_8_wi1",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "name": "geo2024_rur_urb_8_all",
+   "expected": 148,
+   "actual": 148,
+   "pass": true
+  },
+  {
+   "name": "geo2024_rur_urb_9_wi1",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "name": "geo2024_rur_urb_9_all",
+   "expected": 53,
+   "actual": 53,
+   "pass": true
+  },
+  {
+   "name": "geo_rur_urb_total_wi1",
+   "expected": 9003,
+   "actual": 9003,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_1_wi1",
+   "expected": 5658,
+   "actual": 5658,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_1_all",
+   "expected": 165405,
+   "actual": 165405,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_2_wi1",
+   "expected": 2130,
+   "actual": 2130,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_2_all",
+   "expected": 97851,
+   "actual": 97851,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_3_wi1",
+   "expected": 738,
+   "actual": 738,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_3_all",
+   "expected": 74236,
+   "actual": 74236,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_4_wi1",
+   "expected": 287,
+   "actual": 287,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_4_all",
+   "expected": 6715,
+   "actual": 6715,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_5_wi1",
+   "expected": 132,
+   "actual": 132,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_5_all",
+   "expected": 8717,
+   "actual": 8717,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_6_wi1",
+   "expected": 35,
+   "actual": 35,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_6_all",
+   "expected": 3254,
+   "actual": 3254,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_7_wi1",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_7_all",
+   "expected": 166,
+   "actual": 166,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_8_wi1",
+   "expected": 4,
+   "actual": 4,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_8_all",
+   "expected": 564,
+   "actual": 564,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_9_wi1",
+   "expected": 18,
+   "actual": 18,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_9_all",
+   "expected": 1552,
+   "actual": 1552,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_1_wi1",
+   "expected": 524,
+   "actual": 524,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_1_all",
+   "expected": 16386,
+   "actual": 16386,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_2_wi1",
+   "expected": 186,
+   "actual": 186,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_2_all",
+   "expected": 9623,
+   "actual": 9623,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_3_wi1",
+   "expected": 59,
+   "actual": 59,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_3_all",
+   "expected": 7990,
+   "actual": 7990,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_4_wi1",
+   "expected": 19,
+   "actual": 19,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_4_all",
+   "expected": 649,
+   "actual": 649,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_5_wi1",
+   "expected": 15,
+   "actual": 15,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_5_all",
+   "expected": 941,
+   "actual": 941,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_6_wi1",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_6_all",
+   "expected": 453,
+   "actual": 453,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_7_wi1",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_7_all",
+   "expected": 15,
+   "actual": 15,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_8_wi1",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_8_all",
+   "expected": 95,
+   "actual": 95,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_9_wi1",
+   "expected": 4,
+   "actual": 4,
+   "pass": true
+  },
+  {
+   "name": "geo2024_light_cond_9_all",
+   "expected": 145,
+   "actual": 145,
+   "pass": true
+  },
+  {
+   "name": "geo_light_cond_total_wi1",
+   "expected": 9003,
+   "actual": 9003,
+   "pass": true
+  },
+  {
+   "name": "geo_total_wi1_9003",
+   "expected": 9003,
+   "actual": 9003,
+   "pass": true
+  },
+  {
+   "name": "geo_total_all_358460",
+   "expected": 358460,
+   "actual": 358460,
+   "pass": true
+  },
+  {
+   "name": "anchor_2010_persons",
+   "expected": 779,
+   "actual": 779,
+   "pass": true
+  },
+  {
+   "name": "anchor_1114_persons",
+   "expected": 3535,
+   "actual": 3535,
+   "pass": true
+  },
+  {
+   "name": "anchor_1114_crashes",
+   "expected": 3368,
+   "actual": 3368,
+   "pass": true
+  },
+  {
+   "name": "anchor_drivers_1114_2822",
+   "expected": 2822,
+   "actual": 2822,
+   "pass": true
+  },
+  {
+   "name": "anchor_coverage_exact",
+   "expected": 81.74,
+   "actual": 81.74,
+   "pass": true
+  },
+  {
+   "name": "anchor_factor_exact",
+   "expected": 1.2234,
+   "actual": 1.2234,
+   "pass": true
+  },
+  {
+   "name": "anchor_corrected_high",
+   "expected": 29485.5,
+   "actual": 29485.5,
+   "pass": true
+  },
+  {
+   "name": "anchor_corrected_low",
+   "expected": 27681.5,
+   "actual": 27681.5,
+   "pass": true
+  },
+  {
+   "name": "main_assertions_failed_0",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "name": "main_assertions_passed",
+   "expected": 245,
+   "actual": 245,
+   "pass": true
+  }
+ ]
+}

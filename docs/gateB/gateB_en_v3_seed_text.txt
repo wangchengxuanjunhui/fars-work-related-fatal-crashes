@@ -1,0 +1,58 @@
+## Answers to four gate questions  
+
+### 1. Contribution in one sentence  
+The study provides a 25-year single-source FARS series of work-related road traffic fatalities, including trend analyses, state-year coding discontinuity audits, composition data, and external validation with matched CFOI studies—supporting evidence-based monitoring but limited by coding uncertainties.  
+
+### 2. Strength relative to a plain table  
+It is substantially stronger than a plain table of counts: it includes **trend analyses** (log-linear, quasi-Poisson), **sensitivity adjustments** (missing-at-random [MAR], upper bound), **state-year coding audits** (56+ jumps), **composition analysis** (person type, roadway environment), and **external calibration** with CFOI-FARS matches. The main analysis appropriately compares observed vs. adjusted trends and with all traffic fatalities, which a plain table cannot do.  
+
+### 3. Conclusions vs. evidence  
+Conclusions are mostly proportionate but overstate some claims:  
+- **Supported**: "Observed series declined; after 2010, no significant observed trend but lower slope than all traffic deaths" (Table 2, p=0.036 for slope difference).  
+- **Overstated**: "Direction depends on state-year coding practice"—MAR-adjusted trends were positive in 2010–2024, but the study does not empirically disentangle coding changes from real mortality trends (e.g., no links to state policies/data collection shifts).  
+- **Adequate handling of unknowns**: Acknowledges jumps as "reporting practice" but does not test competing explanations (e.g., coding training, data system changes), limiting confidence in causal attribution.  
+- **Appropriate**: Static scaling to 27,700–32,300 is labeled "order of magnitude," avoiding overclaiming.  
+
+### 4. Injury Prevention fit and requirements  
+**Fit**: Aligns with Aims & Scope (public health-focused, data-driven, policy relevance: targets rural/Interstate corridors, coding transparency).  
+**Requirements met**: STROBE (33/34 items), word count (2,999), abstract (249), key messages (three headings), PPI statement, Data Availability (will deposit), ORCID, no "accident" (uses "crash"), Vancouver references (29, 13 from *Injury Prevention* 2021–2026).  
+**Minor gaps**: Figures/tables (4 total, within 6 limit); references (29 < 40).  
+
+
+## Verification of v2 gate B items  
+
+| Item | Status | Evidence from v3 |  
+|------|--------|------------------|  
+| P0-1 | FIXED | Reports 953/1,044 matched (91.28%), 779/1,044 CFOI (74.62%), 779/953 matched agreement (81.74%), inverse ratios (1.3402, 1.1485), and clarifies "constant-capture assumptions." |  
+| P1-1 | FIXED | Sensitivity scenarios label "observed vs. MAR-adjusted" and report all six window values (e.g., 2010–2019-only: +2.709% observed, +2.647% MAR). |  
+| P1-2 | FIXED | Observedseries is "primary result"; "grew more slowly/slower than" removed from text/conclusions. |  
+| P1-3 | FIXED | 2010–2024 observed: +0.711% (non-significant), slope lower than all traffic (p=0.036); MAR: +1.050% (p=0.013), slope difference p=0.076 (Table 2). |  
+| P1-4 | FIXED | 2015–2024 comparison: 9,003 vs. 349,457 crashes; chi-square (3,755.206/1,849.601/1,470.802), Cramer V (0.1024/0.0718/0.0641), and other-crash shares (16.36%/41.99%/57.59%/45.71%). |  
+| P1-5 | FIXED | Methods: "FUNC_SYS and RUR_URB available from 2015; LGT_COND available for all years but restricted to 2015–2024." |  
+| P1-6 | FIXED | References: 13 from *Injury Prevention* (12 2021–2026); no *Traffic Injury Prevention* count. |  
+| P1-7 | FIXED | Methods: Code 7 (redacted) documented in [29] (Iowa 2020–2024); codes 0/1/8/9 in [28] (1975–2009). |  
+| P2-2 | FIXED | Results: "One 2002 Florida record carried code 8 despite a fatal injury code and was kept separate." |  
+
+
+## Problems (P0 / P1 / P2)  
+
+**No P0 remains** (all fatal flaws from v2 fixed; numerical traceability, STROBE, and journal requirements met).  
+
+### P1 (Material weaknesses)  
+1. **Unclear rationale for redacted code 7**: Methods cite [29] but do not explain why Iowa uses code 7 (e.g., data privacy, coding error). Readers cannot assess if it is truly "redacted" vs. a miscoded category, undermining validity of the 0.18% redacted share.  
+2. **Small effect sizes overstated**: Cramer’s V for roadway environment (0.10–0.06) indicates weak associations between work-related crashes and rural/Interstate corridors. Conclusions framing these as "targets for prevention" overstate the strength of evidence.  
+3. **MAR-adjusted slope difference misframed**: The MAR-adjusted 2010–2024 slope difference (p=0.076) is marginal, not significant, but results do not clarify this—risking misinterpretation that adjusted trends are strongly differentiated from all traffic fatalities.  
+
+### P2 (Optional improvements)  
+1. **Expand PPI statement**: Currently states "not involved"—could mention consulting occupational safety experts or state agencies to contextualize coding practices.  
+2. **Clarify upper bound terminology**: Label "upper bound" as "theoretical maximum" in figures/tables to avoid misinterpretation as a valid estimate.  
+3. **Add state jump context**: Include a map or table of the 21 unstable states to enhance readability of coding discontinuity findings (Figure 2 describes but does not visualize jumps).  
+
+
+## Verdict  
+Major revision (addresses P1 weaknesses: code 7 rationale, effect size qualification, MAR slope difference clarity).  
+
+## Top 3 fixes  
+1. **Methods**: Explain the Iowa code 7 rationale (e.g., "redacted due to state data privacy protocols" vs. coding error) to justify treating it as a separate category.  
+2. **Discussion**: Qualify rural/Interstate corridor conclusions by noting small Cramer’s V values ("weak association" rather than "key targets").  
+3. **Results**: Clarify that the MAR-adjusted 2010–2024 slope difference (p=0.076) is "marginally significant" to avoid overstating divergence from all traffic fatalities.

@@ -1,0 +1,469 @@
+{
+ "summary": {
+  "total": 29,
+  "verified_doi": 25,
+  "verified_pmid": 2,
+  "verified_datacite_doi_pdf": 1,
+  "report_no_identifier": 1,
+  "other": []
+ },
+ "results": [
+  {
+   "number": 1,
+   "entry": "Lai J, Li X, Liu W, et al. Global, regional and national burdens of occupational injuries, 1990–2019: a systematic analysis for the Global Burden of Disease Study 2019. Inj Prev. 2024;31(1):52–59. doi:10.1136/ip-2023-045149. PMID: 38789248.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1136/ip-2023-045149",
+   "title": "Global, regional and national burdens of occupational injuries, 1990–2019: a systematic analysis for the Global Burden of Disease Study 2019",
+   "year": 2024,
+   "authors": [
+    "Lai",
+    "Li",
+    "Liu",
+    "Liufu",
+    "Zhong"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 2,
+   "entry": "Driscoll T, Marsh S, McNoe B, et al. Comparison of fatalities from work related motor vehicle traffic incidents in Australia, New Zealand, and the United States. Inj Prev. 2005;11(5):294–299. doi:10.1136/ip.2004.008094.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1136/ip.2004.008094",
+   "title": "Comparison of fatalities from work related motor vehicle traffic incidents in Australia, New Zealand, and the United States",
+   "year": 2005,
+   "authors": [
+    "Driscoll",
+    "Marsh",
+    "McNoe",
+    "Langley",
+    "Stout",
+    "Feyer"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 3,
+   "entry": "Centers for Disease Control and Prevention (CDC). Work-related roadway crashes—United States, 1992–2002. MMWR Morb Mortal Wkly Rep. 2004;53(12):260–264. PMID: 15057191.",
+   "status": "VERIFIED_PMID",
+   "notes": [],
+   "pmid": "15057191",
+   "title": "Work-related roadway crashes--United States, 1992-2002.",
+   "source": "MMWR Morb Mortal Wkly Rep",
+   "pubdate": "2004 Apr 2",
+   "volume": "53",
+   "issue": "12",
+   "pages": "260-4"
+  },
+  {
+   "number": 4,
+   "entry": "Centers for Disease Control and Prevention (CDC). Occupational highway transportation deaths—United States, 2003–2008. MMWR Morb Mortal Wkly Rep. 2011;60(16):497–502. PMID: 21527886.",
+   "status": "VERIFIED_PMID",
+   "notes": [],
+   "pmid": "21527886",
+   "title": "Occupational highway transportation deaths --- United States, 2003--2008.",
+   "source": "MMWR Morb Mortal Wkly Rep",
+   "pubdate": "2011 Apr 29",
+   "volume": "60",
+   "issue": "16",
+   "pages": "497-502"
+  },
+  {
+   "number": 5,
+   "entry": "Pratt S, Hagan-Haynes K. Applying a health equity lens to work-related motor vehicle safety in the United States. Int J Environ Res Public Health. 2023;20(20):6909. doi:10.3390/ijerph20206909.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.3390/ijerph20206909",
+   "title": "Applying a Health Equity Lens to Work-Related Motor Vehicle Safety in the United States",
+   "year": 2023,
+   "authors": [
+    "Pratt",
+    "Hagan-Haynes"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 6,
+   "entry": "Byler C, Kesy L, Richardson S, et al. Work-related fatal motor vehicle traffic crashes: matching of 2010 data from the Census of Fatal Occupational Injuries and the Fatality Analysis Reporting System. Accid Anal Prev. 2016;92:97–106. doi:10.1016/j.aap.2016.02.004.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1016/j.aap.2016.02.004",
+   "title": "Work-related fatal motor vehicle traffic crashes: Matching of 2010 data from the Census of Fatal Occupational Injuries and the Fatality Analysis Reporting System",
+   "year": 2016,
+   "authors": [
+    "Byler",
+    "Kesy",
+    "Richardson",
+    "Pratt",
+    "Rodríguez-Acosta"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 7,
+   "entry": "Rodríguez-Acosta RL, Byler CG, Pratt SG. Fatal work-related motor vehicle crashes in the United States, 2011–2014: analysis of matched data from the Census of Fatal Occupational Injuries and the Fatality Analysis Reporting System. J Safety Res. 2025;93:354–364. doi:10.1016/j.jsr.2025.03.009.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1016/j.jsr.2025.03.009",
+   "title": "Fatal work-related motor vehicle crashes in the United States, 2011–2014: Analysis of matched data from the Census of Fatal Occupational Injuries and the Fatality Analysis Reporting System",
+   "year": 2025,
+   "authors": [
+    "Rodríguez-Acosta",
+    "Byler",
+    "Pratt"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 8,
+   "entry": "Rudisill TM, Menon S, Hendricks B, et al. Differences between occupational and non-occupational-related motor vehicle collisions in West Virginia: a cross-sectional and spatial analysis. PLoS One. 2019;14(12):e0227388. doi:10.1371/journal.pone.0227388.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1371/journal.pone.0227388",
+   "title": "Differences between occupational and non-occupational-related motor vehicle collisions in West Virginia: A cross-sectional and spatial analysis",
+   "year": 2019,
+   "authors": [
+    "Rudisill",
+    "Menon",
+    "Hendricks",
+    "Zhu",
+    "Smith"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 9,
+   "entry": "Thomas AM, Thygerson SM, Merrill RM, Cook LJ. Identifying work-related motor vehicle crashes in multiple databases. Traffic Inj Prev. 2012;13(4):348–354. doi:10.1080/15389588.2012.658480.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1080/15389588.2012.658480",
+   "title": "Identifying Work-Related Motor Vehicle Crashes in Multiple Databases",
+   "year": 2012,
+   "authors": [
+    "Thomas",
+    "Thygerson",
+    "Merrill",
+    "Cook"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 10,
+   "entry": "French MT, Gumus G. Death on the job: the Great Recession and work-related traffic fatalities. Soc Sci Med. 2021;280:113979. doi:10.1016/j.socscimed.2021.113979.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1016/j.socscimed.2021.113979",
+   "title": "Death on the job: The Great Recession and work-related traffic fatalities",
+   "year": 2021,
+   "authors": [
+    "French",
+    "Gumus"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 11,
+   "entry": "Chen GX, Amandus HE, Wu N. Occupational fatalities among driver/sales workers and truck drivers in the United States, 2003–2008. Am J Ind Med. 2014;57(7):800–809. doi:10.1002/ajim.22320.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1002/ajim.22320",
+   "title": "Occupational fatalities among driver/sales workers and truck drivers in the United States, 2003–2008",
+   "year": 2014,
+   "authors": [
+    "Chen",
+    "Amandus",
+    "Wu"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 12,
+   "entry": "Ore T, Fosbroke DE. Motor vehicle fatalities in the United States construction industry. Accid Anal Prev. 1997;29(5):613–626. doi:10.1016/S0001-4575(97)00013-4.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1016/S0001-4575(97)00013-4",
+   "title": "Motor vehicle fatalities in the United States construction industry",
+   "year": 1997,
+   "authors": [
+    "Ore",
+    "Fosbroke"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 13,
+   "entry": "Iacobucci E, McDonald NC, Naumann RB, Kucera KL. Examining injury trends in parcel delivery drivers in the United States: challenges and opportunities. Am J Ind Med. 2023;66(6):441–453. doi:10.1002/ajim.23473.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1002/ajim.23473",
+   "title": "Examining injury trends in parcel delivery drivers in the United States: Challenges and opportunities",
+   "year": 2023,
+   "authors": [
+    "Iacobucci",
+    "McDonald",
+    "Naumann",
+    "Kucera"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 14,
+   "entry": "Northcutt CA, Stamatiadis N, Fields MA, Souleyrette R. Estimating occupation-related crashes in light and medium size vehicles in Kentucky: a text mining and data linkage approach. Accid Anal Prev. 2024;207:107749. doi:10.1016/j.aap.2024.107749.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1016/j.aap.2024.107749",
+   "title": "Estimating occupation-related crashes in light and medium size vehicles in Kentucky: A text mining and data linkage approach",
+   "year": 2024,
+   "authors": [
+    "Northcutt",
+    "Stamatiadis",
+    "Fields",
+    "Souleyrette"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 15,
+   "entry": "Fort E, Connesson N, Brière J, et al. Work-related road traffic accidents: emergence of new modes of personal journey – analysis based on data from a register of road traffic accidents in France. Inj Prev. 2024;31(3):242–252. doi:10.1136/ip-2023-045102.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1136/ip-2023-045102",
+   "title": "Work-related road traffic accidents: emergence of new modes of personal journey – analysis based on data from a register of road traffic accidents in France",
+   "year": 2024,
+   "authors": [
+    "Fort",
+    "Connesson",
+    "Brière",
+    "Ndiaye",
+    "Gadegbeku",
+    "Charbotel"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 16,
+   "entry": "Gray-Gariazzo N, Balladares Hernández J, Orozco-Rencoret A, Chávez-Herting D. Severe work-related road traffic injuries: identifying targets for prevention from a national administrative dataset in Chile, 2013–2023. Inj Prev. 2026 Oct 13:ip-2026-046305. doi:10.1136/ip-2026-046305. PMID: 42869647.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1136/ip-2026-046305",
+   "title": "Severe work-related road traffic injuries: identifying targets for prevention from a national administrative dataset in Chile, 2013–2023",
+   "year": 2026,
+   "authors": [
+    "Gray-Gariazzo",
+    "Balladares Hernández",
+    "Orozco-Rencoret",
+    "Chávez-Herting"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 17,
+   "entry": "McFalls M, Virnig B, Ryan AD, et al. Acute work-related injuries among older adults in the USA on Medicare, 2016–2019: a national longitudinal study. Inj Prev. 2025;32(6):973–980. doi:10.1136/ip-2024-045363.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1136/ip-2024-045363",
+   "title": "Acute work-related injuries among older adults in the USA on Medicare, 2016–2019: a national longitudinal study",
+   "year": 2025,
+   "authors": [
+    "McFalls",
+    "Virnig",
+    "Ryan",
+    "Kim",
+    "Alexander",
+    "Ramirez"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 18,
+   "entry": "von Elm E, Altman DG, Egger M, et al. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies. Lancet. 2007;370(9596):1453–1457. doi:10.1016/S0140-6736(07)61602-X.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1016/S0140-6736(07)61602-X",
+   "title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies",
+   "year": 2007,
+   "authors": [
+    "von Elm",
+    "Altman",
+    "Egger",
+    "Pocock",
+    "Gøtzsche",
+    "Vandenbroucke"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 19,
+   "entry": "Stewart CC, Simon G, Ahmedani BK, et al. Variation in completeness of coding external cause of injuries under ICD-10-CM. Inj Prev. 2024;31(5):412–415. doi:10.1136/ip-2023-045164.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1136/ip-2023-045164",
+   "title": "Variation in completeness of coding external cause of injuries under ICD-10-CM",
+   "year": 2024,
+   "authors": [
+    "Stewart",
+    "Simon",
+    "Ahmedani",
+    "Beck",
+    "Daida",
+    "Lynch"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 20,
+   "entry": "Bush AM, Bunn TL, Liford M. Identification of work-related injury emergency department visits using International Classification of Diseases, Tenth Revision, Clinical Modification (ICD-10-CM) codes. Inj Prev. 2021;27(Suppl 1):i3–i8. doi:10.1136/injuryprev-2019-043507.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1136/injuryprev-2019-043507",
+   "title": "Identification of work-related injury emergency department visits using International Classification of Diseases, Tenth Revision, Clinical Modification (ICD-10-CM) codes",
+   "year": 2021,
+   "authors": [
+    "Bush",
+    "Bunn",
+    "Liford"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 21,
+   "entry": "Ramirez MR, Boonstra DE, Moskowitz AF, et al. Improving agricultural injury surveillance: comparing injuries captured by Iowa's workers' compensation and trauma registry data. Inj Prev. 2025 Jun 18:ip-2024-045456. doi:10.1136/ip-2024-045456. PMID: 40533142.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1136/ip-2024-045456",
+   "title": "Improving agricultural injury surveillance: comparing injuries captured by Iowa’s workers’ compensation and trauma registry data",
+   "year": 2025,
+   "authors": [
+    "Ramirez",
+    "Boonstra",
+    "Moskowitz",
+    "Gerr",
+    "Cavanaugh",
+    "Casteel"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 22,
+   "entry": "Bhalla K, Job S, Mitra S, et al. Assessing discrepancies in estimates of road traffic deaths in Brazil. Inj Prev. 2023;29(5):412–417. doi:10.1136/ip-2023-044871.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1136/ip-2023-044871",
+   "title": "Assessing discrepancies in estimates of road traffic deaths in Brazil",
+   "year": 2023,
+   "authors": [
+    "Bhalla",
+    "Job",
+    "Mitra",
+    "Harrison",
+    "Mbugua",
+    "Neki"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 23,
+   "entry": "Barry V, Matthews SA, Beck L, et al. Motor vehicle crash death rates among passenger vehicle occupants and pedestrians by county-level social vulnerability and urbanicity: the USA, 2019. Inj Prev. 2025;32(6):987–994. doi:10.1136/ip-2025-045633.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1136/ip-2025-045633",
+   "title": "Motor vehicle crash death rates among passenger vehicle occupants and pedestrians by county-level social vulnerability and urbanicity: the USA, 2019",
+   "year": 2025,
+   "authors": [
+    "Barry",
+    "Matthews",
+    "Beck",
+    "Rockhill",
+    "Fletcher",
+    "West"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 24,
+   "entry": "Martin CL, Richardson D, Richey M, et al. Twenty-five year occupational homicide mortality trends in North Carolina: 1992–2017. Inj Prev. 2024;30(4):283–289. doi:10.1136/ip-2023-044991.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1136/ip-2023-044991",
+   "title": "Twenty-five year occupational homicide mortality trends in North Carolina: 1992–2017",
+   "year": 2024,
+   "authors": [
+    "Martin",
+    "Richardson",
+    "Richey",
+    "Nocera",
+    "Cantrell",
+    "McClure"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 25,
+   "entry": "Wah W, Berecki-Gisolf J, Walker-Bone K. Injuries at work amongst workers aged over 60 years in Victoria, Australia, 2013–2024. Inj Prev. 2026 Jun 1:ip-2025-045955. doi:10.1136/ip-2025-045955. PMID: 42225394.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1136/ip-2025-045955",
+   "title": "Injuries at work amongst workers aged over 60 years in Victoria, Australia, 2013–2024",
+   "year": 2026,
+   "authors": [
+    "Wah",
+    "Berecki-Gisolf",
+    "Walker-Bone"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 26,
+   "entry": "Guillot-Wright S, McClure ES, Ramirez MR, et al. Occupational health equity: a call to consider social–structural factors in injury prevention research. Inj Prev. 2025;31(5):354–356. doi:10.1136/ip-2024-045603.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.1136/ip-2024-045603",
+   "title": "Occupational health equity: a call to consider social–structural factors in injury prevention research",
+   "year": 2025,
+   "authors": [
+    "Guillot-Wright",
+    "McClure",
+    "Ramirez",
+    "Grimes Trotter",
+    "Richardson"
+   ],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 27,
+   "entry": "National Institute for Occupational Safety and Health. Preventing work-related motor vehicle crashes. Atlanta (GA): Centers for Disease Control and Prevention, NIOSH; 2015. doi:10.26616/NIOSHPUB2015111.",
+   "status": "VERIFIED",
+   "notes": [],
+   "doi": "10.26616/NIOSHPUB2015111",
+   "title": "Preventing work-related motor vehicle crashes.",
+   "year": 2015,
+   "authors": [],
+   "title_overlap": 1.0
+  },
+  {
+   "number": 28,
+   "entry": "National Highway Traffic Safety Administration. FARS analytical reference guide, 1975 to 2009. Washington (DC): US Department of Transportation; 2009.",
+   "status": "REPORT_NO_IDENTIFIER",
+   "notes": [
+    "government report; verified from local FARS PDF excerpts, no DOI/PMID"
+   ]
+  },
+  {
+   "number": 29,
+   "entry": "National Center for Statistics and Analysis. Fatality Analysis Reporting System analytical user's manual, 1975-2024 (Report No. DOT HS 813 794). Washington (DC): National Highway Traffic Safety Administration; 2026. doi:10.21949/dz60-ft73.",
+   "status": "VERIFIED_DATACITE_DOI_PDF",
+   "notes": [
+    "DataCite DOI 10.21949/dz60-ft73 resolves to crashstats.nhtsa.dot.gov PDF 813794 (9,477,173 bytes, 823 pages) retrieved 2026-12-27; title page DOT HS 813 794 April 2026; SP2 Fatal Injury at Work p.337 lists codes 0,1,8,9; Appendix G p.G-4 lists Injury at Work (Person.WORK_INJ) 7 Redacted for Iowa starting 2020.",
+    "Crossref has no record; not_found in Crossref is not fabrication."
+   ],
+   "doi": "10.21949/dz60-ft73",
+   "title": "Fatality Analysis Reporting System Analytical User's Manual, 1975-2024",
+   "year": 2026,
+   "authors": [
+    "National Center for Statistics and Analysis"
+   ],
+   "title_overlap": 1.0
+  }
+ ]
+}

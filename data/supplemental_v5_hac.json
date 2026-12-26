@@ -1,0 +1,77 @@
+{
+  "window": [
+    2010,
+    2024
+  ],
+  "source_panel": "national_year_panel.csv",
+  "date": "2026-12-27",
+  "model": "pooled OLS of log annual counts on year, series indicator and year x series; slope difference = interaction coefficient",
+  "observed_vs_all_fatalities": {
+    "HC1": {
+      "diff_log_units_per_year": 0.01231,
+      "se": 0.00587,
+      "z": 2.098,
+      "p": 0.03591,
+      "n_obs": 30,
+      "n_years": 15
+    },
+    "HAC_lag1": {
+      "diff_log_units_per_year": 0.01231,
+      "se": 0.0054,
+      "z": 2.278,
+      "p": 0.02273,
+      "n_obs": 30,
+      "n_years": 15
+    },
+    "HAC_lag2": {
+      "diff_log_units_per_year": 0.01231,
+      "se": 0.00474,
+      "z": 2.597,
+      "p": 0.00942,
+      "n_obs": 30,
+      "n_years": 15
+    },
+    "HAC_lag3": {
+      "diff_log_units_per_year": 0.01231,
+      "se": 0.00454,
+      "z": 2.711,
+      "p": 0.00672,
+      "n_obs": 30,
+      "n_years": 15
+    }
+  },
+  "mar_adjusted_vs_all_fatalities": {
+    "HC1": {
+      "diff_log_units_per_year": 0.00896,
+      "se": 0.00504,
+      "z": 1.777,
+      "p": 0.07565,
+      "n_obs": 30,
+      "n_years": 15
+    },
+    "HAC_lag1": {
+      "diff_log_units_per_year": 0.00896,
+      "se": 0.00471,
+      "z": 1.9,
+      "p": 0.05738,
+      "n_obs": 30,
+      "n_years": 15
+    },
+    "HAC_lag2": {
+      "diff_log_units_per_year": 0.00896,
+      "se": 0.00425,
+      "z": 2.109,
+      "p": 0.03498,
+      "n_obs": 30,
+      "n_years": 15
+    },
+    "HAC_lag3": {
+      "diff_log_units_per_year": 0.00896,
+      "se": 0.00406,
+      "z": 2.204,
+      "p": 0.02753,
+      "n_obs": 30,
+      "n_years": 15
+    }
+  }
+}

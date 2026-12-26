@@ -1,0 +1,326 @@
+{
+ "meta": {
+  "generated": "2026-12-27",
+  "script": "_src/round017_radar/verify_stage2_doc_numbers_workinj.py",
+  "purpose": "check key numbers cited in 结果.md are present and equal to results_stage2.json"
+ },
+ "summary": {
+  "total": 52,
+  "passed": 52,
+  "failed": 0
+ },
+ "checks": [
+  {
+   "name": "total_crashes",
+   "token": "881,056",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "total_fatalities",
+   "token": "965,736",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "wi1_persons",
+   "token": "24,102",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "wi1_crashes",
+   "token": "23,025",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "unknown_total",
+   "token": "80,259",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "redacted_total",
+   "token": "1,770",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "wi1_share_2.50",
+   "token": "2.50%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "unknown_share_8.31",
+   "token": "8.31%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "unknown_redacted_8.49",
+   "token": "8.49%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "apc_wi1_2000",
+   "token": "−0.718%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "apc_mar_2000",
+   "token": "−0.911%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "apc_mar_2010",
+   "token": "+1.050%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "apc_all_2010",
+   "token": "+1.959%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "change_wi1_2000_2024",
+   "token": "−19.91%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "change_wi1_2010_2024",
+   "token": "+10.01%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "peak_wi1",
+   "token": "1,192",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "low_wi1",
+   "token": "677",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "slope_diff_2010",
+   "token": "0.01231",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "jumps_56",
+   "token": "56 个",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "jumps_states_21",
+   "token": "21 个州",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "jump_top_HI",
+   "token": "99.25%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "jump_top_CA",
+   "token": "76.21%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "high_cells_82",
+   "token": "82 个",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "high_cells_31",
+   "token": "31 个",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "high_cells_14",
+   "token": "14 个",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "state_top_LA",
+   "token": "30.44%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "state_top_TX",
+   "token": "26.62%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "state2024_CA",
+   "token": "2,954",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "comp_driver",
+   "token": "79.60%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "comp_pedestrian",
+   "token": "11.07%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "comp_passenger",
+   "token": "8.40%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "comp_2024_ped",
+   "token": "14.59%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "period_ped_2020",
+   "token": "12.44%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sex_male",
+   "token": "92.32%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sex_female",
+   "token": "7.63%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "age_35_64",
+   "token": "15,660",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "geo_rural",
+   "token": "64.62%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "geo_urban",
+   "token": "34.98%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "geo_interstate",
+   "token": "33.30%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "geo_chi_func",
+   "token": "3,455.985",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "geo_chi_rur",
+   "token": "1,753.597",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sens_excl_pandemic",
+   "token": "−0.639%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sens_excl_2024",
+   "token": "−0.694%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sens_drop_high",
+   "token": "−0.368%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sens_drop_unstable",
+   "token": "−0.794%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sens_drop_top5",
+   "token": "−0.998%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "anchor_2010",
+   "token": "81.74%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "anchor_1114",
+   "token": "87.07%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "anchor_corrected_high",
+   "token": "29,485.5",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "anchor_corrected_low",
+   "token": "27,681.5",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "assertion_summary_245",
+   "token": "245 项断言",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "verify_summary_796",
+   "token": "796 项断言",
+   "present_in_doc": true,
+   "pass": true
+  }
+ ]
+}

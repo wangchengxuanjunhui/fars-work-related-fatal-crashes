@@ -1,0 +1,54 @@
+## Answers to four gate questions
+
+1. **Contribution in one sentence:** A 25-year single-source FARS series of 24,102 WORK_INJ=1 decedents, with an explicit state-year coding-completeness audit and external matched-study ratios; the descriptive series, trend windows, and coding-discontinuity measurement are supported by the evidence shown. The causal language is minimal and the limitations mostly neutralize the overinterpretation risks.
+
+2. **How much stronger than a plain table of counts:** It is substantially stronger than a year-by-year WORK_INJ table or a press-release number. It adds prespecified trend windows, a quasi-Poisson alternative, MAR-style ratio adjustment, an upper-bound boundary, state-year discontinuity detection, composition by person type, rural/Interstate comparisons against other fatal crashes, and a full sensitivity table. The appropriate comparison is present for the central slope claim: observed work-related deaths are compared with all traffic fatalities in the same windows, though not all six windows named in the Methods are actually reported.
+
+3. **Do the conclusions exceed the evidence:** Mostly no, but two edges remain. The “27,700–32,300 deaths” scaling is explicitly labelled static, under constant capture, and not an annual corrected series, so it does not exceed the evidence. The statement that direction depends on state-year coding practice is directly supported by the California, Wisconsin, and Texas discontinuities. The phrase “social-structural inequalities in occupational road safety” goes beyond what this dataset measures, although it is citation-supported rather than causal. Competing explanations for unknown-share changes are handled adequately only as limitations: no state death-certificate manual or FARS coding archive was consulted, which leaves the coding-share interpretation plausible but unconfirmed.
+
+4. **Would Injury Prevention send it for review / scope and requirements:** Yes. The topic fits the journal’s occupational and traffic-injury prevention scope, and the article has data-driven policy relevance. The main text is 2,995 words, the abstract 249 words, the Key messages have the three required headings, PPI is present, the Data Availability Statement exists, STROBE is reported, ORCID is present, “accident” is avoided, Vancouver references appear numbered, and the figure/table count is within limits. I would send it to review, with the P1 fixes below required.
+
+## Verification of v3 gate B items
+
+- **P1-a — comparison-group wording:** FIXED. Methods, Results, Discussion, and Table 2 note now say “other fatal crashes (without a WORK_INJ=1 decedent)”; no longer “non-work-related”.
+- **P1-b — all eight sensitivity scenarios:** FIXED. Appendix Table A1 reports all 15 estimates with observed and MAR-adjusted annual change, 95% CI, p, and years n; Methods and Results point to it.
+- **P1-c — 51 jurisdictions:** FIXED. Methods says “50 states and the District of Columbia (51 jurisdictions)” and “1,275 cells”.
+- **P1-d — Discussion comparison shares:** FIXED. Discussion now uses 64.62% and 38.21% against 41.99% and 16.36% of other fatal crashes, matching Results.
+- **P1-e — MAR assumption:** FIXED. Discussion now states “The MAR series assumes non-informative missingness and is not an estimate of true burden.” I still object to the term “MAR” below, but the v3 objection is addressed.
+- **P1-f — code 7:** FIXED. Methods says code 7 is “a manual-defined redacted value that appears only in Iowa records in the 2020–2024 files [29]”.
+- **P1-g — descriptive priority wording:** FIXED. Key messages say “with descriptive priority for rural and Interstate corridors”; Discussion says “Descriptively, prevention priorities include rural and highway corridors”.
+- **P1-h — MAR slope difference p=0.076:** FIXED. Results and Discussion now state “not significant” for the 2010–2024 MAR slope difference.
+
+## Problems (P0 / P1 / P2)
+
+**No P0 remains.**
+
+### P1
+
+1. **The Methods promise six window estimates, but not all are reported.** Methods states: “We report six windows (2000–2024, 2000–2019, 2010–2024, 2020–2024, 2000–2009 and 2010–2019).” Table 2 reports 2000–2024, 2000–2019, 2010–2024, all-traffic 2000–2024, and all-traffic 2010–2024; the text gives 2020–2024; Appendix Table A1 gives 2010–2019 only as a sensitivity scenario. The 2000–2009 observed and MAR-adjusted trend is not reported anywhere. Either report it or revise “six windows” to match the actual output.
+
+2. **“Missing-at-random” is not technically what was done.** The MAR series applies the observed work-related share among decedents coded 0 or 1 to all fatalities. That is a complete-case share ratio adjustment, not a conditional missing-data model; the usual MAR name requires assumptions about missingness conditional on observed covariates. The sentence that it “assumes non-informative missingness” reduces the overclaim, but the acronym MAR remains misleading. Rename it in the abstract, Methods, Results, Table 2, and Appendix Table A1, or fit and report a true conditional model.
+
+3. **The central 2010–2024 slope-difference claim rests on p=0.036 with standard HC1 robust errors on n=15 annual counts.** Annual counts may be serially correlated, and HC1 does not account for that. The claim “lower than all traffic fatalities” could change under Newey-West or comparable autocorrelation-robust standard errors. Report one autocorrelation-robust check for Table 2 and Appendix Table A1, or temper the comparison.
+
+### P2
+
+4. **Arithmetic/rounding discrepancy in the one-time static scaling.** The text reports 24,102 × 1.1485 = 27,681.5. The direct calculation gives 24,102 × 1.1485 = 27,681.1. This does not change the order-of-magnitude conclusion, but the exact reported value should be corrected.
+
+5. **“Social-structural inequalities in occupational road safety” is citation-supported but not measured.** No socioeconomic, occupational class, race/ethnicity, or vulnerability index is analysed in this study. Cite references [26,27] as context, or use “such as social-structural factors” rather than implying the current data document those inequalities.
+
+6. **The jump rule is explicit but arbitrary.** The 20 percentage point threshold and ≥100 fatality denominator are prespecified and descriptively useful, but there is no sensitivity for alternative thresholds. A short supplementary line or appendix row could show whether the 21-state list is stable to thresholds near 10–15 percentage points. This is optional.
+
+7. **The external matched-study comparison is abstract-level only.** The manuscript repeatedly acknowledges this, so this is only a minor wording issue: the title says “comparison with matched studies” but no new matching was performed. “Comparison with published matched-study counts” would be more precise.
+
+## Verdict
+
+Minor revision before submission.
+
+**No P0 remains.**
+
+## Top 3 fixes
+
+1. Report the missing 2000–2009 trend or revise “six windows” so Methods matches Tables 1–2 and Appendix Table A1.
+2. Rename the “MAR” series as a complete-case ratio adjustment or fit a genuine conditional model; avoid the term “missing-at-random” unless truly MAR.
+3. Add an autocorrelation-robust sensitivity for the 2010–2024 slope difference and correct the 27,681.1 arithmetic rounding.

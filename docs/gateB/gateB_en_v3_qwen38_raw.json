@@ -1,0 +1,11 @@
+{
+  "provider": "siliconflow",
+  "model": "Qwen/Qwen3.8-27B",
+  "prompt_file": "gateB_en_v3_prompt_qwen.txt",
+  "prompt_chars": 53132,
+  "prompt_sha256": "a0b18b66469bfd99dcb708457a12f2acd63392a754600575213f13e1bfb5519f",
+  "requested_at": "2026-12-27T04:12:28",
+  "ok": false,
+  "elapsed_sec": 900.1,
+  "error": "TimeoutError('The read operation timed out')"
+}

@@ -1,0 +1,382 @@
+{
+  "source_results": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-工作相关致命道路事故\\results_stage2.json",
+  "source_hac": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\supplemental_v5_hac.json",
+  "table_a1_rows": [
+    {
+      "scenario": "exclude_2020_2021",
+      "label": "Exclude 2020–2021",
+      "n_years": 23,
+      "window": "2000–2024",
+      "observed": {
+        "annual_pct": -0.639,
+        "ci_low": -1.153,
+        "ci_high": -0.122,
+        "p": 0.0154
+      },
+      "mar": {
+        "annual_pct": -0.9,
+        "ci_low": -1.424,
+        "ci_high": -0.373,
+        "p": 0.00083
+      }
+    },
+    {
+      "scenario": "exclude_2020_2021",
+      "label": "Exclude 2020–2021",
+      "n_years": 13,
+      "window": "2010–2024",
+      "observed": {
+        "annual_pct": 1.001,
+        "ci_low": -0.231,
+        "ci_high": 2.247,
+        "p": 0.11165
+      },
+      "mar": {
+        "annual_pct": 1.235,
+        "ci_low": 0.268,
+        "ci_high": 2.211,
+        "p": 0.01221
+      }
+    },
+    {
+      "scenario": "exclude_2024",
+      "label": "Exclude 2024",
+      "n_years": 24,
+      "window": "2000–2024",
+      "observed": {
+        "annual_pct": -0.694,
+        "ci_low": -1.233,
+        "ci_high": -0.151,
+        "p": 0.01225
+      },
+      "mar": {
+        "annual_pct": -0.985,
+        "ci_low": -1.507,
+        "ci_high": -0.46,
+        "p": 0.00024
+      }
+    },
+    {
+      "scenario": "exclude_2024",
+      "label": "Exclude 2024",
+      "n_years": 14,
+      "window": "2010–2024",
+      "observed": {
+        "annual_pct": 1.089,
+        "ci_low": 0.093,
+        "ci_high": 2.096,
+        "p": 0.03202
+      },
+      "mar": {
+        "annual_pct": 1.221,
+        "ci_low": 0.257,
+        "ci_high": 2.194,
+        "p": 0.01293
+      }
+    },
+    {
+      "scenario": "exclude_2020_2021_2024",
+      "label": "Exclude 2020–2021 and 2024",
+      "n_years": 22,
+      "window": "2000–2024",
+      "observed": {
+        "annual_pct": -0.589,
+        "ci_low": -1.159,
+        "ci_high": -0.015,
+        "p": 0.04438
+      },
+      "mar": {
+        "annual_pct": -0.989,
+        "ci_low": -1.586,
+        "ci_high": -0.39,
+        "p": 0.00125
+      }
+    },
+    {
+      "scenario": "exclude_2020_2021_2024",
+      "label": "Exclude 2020–2021 and 2024",
+      "n_years": 12,
+      "window": "2010–2024",
+      "observed": {
+        "annual_pct": 1.652,
+        "ci_low": 0.549,
+        "ci_high": 2.767,
+        "p": 0.00324
+      },
+      "mar": {
+        "annual_pct": 1.559,
+        "ci_low": 0.363,
+        "ci_high": 2.769,
+        "p": 0.01048
+      }
+    },
+    {
+      "scenario": "exclude_2000",
+      "label": "Exclude 2000",
+      "n_years": 24,
+      "window": "2000–2024",
+      "observed": {
+        "annual_pct": -0.69,
+        "ci_low": -1.266,
+        "ci_high": -0.111,
+        "p": 0.01952
+      },
+      "mar": {
+        "annual_pct": -0.802,
+        "ci_low": -1.348,
+        "ci_high": -0.252,
+        "p": 0.00428
+      }
+    },
+    {
+      "scenario": "exclude_2000",
+      "label": "Exclude 2000",
+      "n_years": 15,
+      "window": "2010–2024",
+      "observed": {
+        "annual_pct": 0.711,
+        "ci_low": -0.301,
+        "ci_high": 1.734,
+        "p": 0.16906
+      },
+      "mar": {
+        "annual_pct": 1.05,
+        "ci_low": 0.223,
+        "ci_high": 1.883,
+        "p": 0.01273
+      }
+    },
+    {
+      "scenario": "window_2010_2019",
+      "label": "2010–2019 only",
+      "n_years": 10,
+      "window": "2010–2019",
+      "observed": {
+        "annual_pct": 2.709,
+        "ci_low": 1.835,
+        "ci_high": 3.59,
+        "p": 0.0
+      },
+      "mar": {
+        "annual_pct": 2.647,
+        "ci_low": 1.658,
+        "ci_high": 3.645,
+        "p": 0.0
+      }
+    },
+    {
+      "scenario": "drop_unknown_redacted_ge_20_state_years",
+      "label": "Drop state-years with unknown plus redacted share of at least 20%",
+      "n_years": 25,
+      "window": "2000–2024",
+      "observed": {
+        "annual_pct": -0.368,
+        "ci_low": -0.952,
+        "ci_high": 0.22,
+        "p": 0.21978
+      },
+      "mar": {
+        "annual_pct": -0.393,
+        "ci_low": -1.002,
+        "ci_high": 0.219,
+        "p": 0.20782
+      }
+    },
+    {
+      "scenario": "drop_unknown_redacted_ge_20_state_years",
+      "label": "Drop state-years with unknown plus redacted share of at least 20%",
+      "n_years": 15,
+      "window": "2010–2024",
+      "observed": {
+        "annual_pct": 1.019,
+        "ci_low": -0.176,
+        "ci_high": 2.227,
+        "p": 0.09491
+      },
+      "mar": {
+        "annual_pct": 1.157,
+        "ci_low": -0.072,
+        "ci_high": 2.402,
+        "p": 0.06511
+      }
+    },
+    {
+      "scenario": "drop_unstable_states",
+      "label": "Drop 21 unstable states",
+      "n_years": 25,
+      "window": "2000–2024",
+      "observed": {
+        "annual_pct": -0.794,
+        "ci_low": -1.365,
+        "ci_high": -0.22,
+        "p": 0.00677
+      },
+      "mar": {
+        "annual_pct": -0.858,
+        "ci_low": -1.443,
+        "ci_high": -0.27,
+        "p": 0.00432
+      }
+    },
+    {
+      "scenario": "drop_unstable_states",
+      "label": "Drop 21 unstable states",
+      "n_years": 15,
+      "window": "2010–2024",
+      "observed": {
+        "annual_pct": 1.433,
+        "ci_low": 0.876,
+        "ci_high": 1.992,
+        "p": 0.0
+      },
+      "mar": {
+        "annual_pct": 1.47,
+        "ci_low": 0.908,
+        "ci_high": 2.034,
+        "p": 0.0
+      }
+    },
+    {
+      "scenario": "drop_top5_unknown_states",
+      "label": "Drop five highest-unknown states",
+      "n_years": 25,
+      "window": "2000–2024",
+      "observed": {
+        "annual_pct": -0.998,
+        "ci_low": -1.501,
+        "ci_high": -0.491,
+        "p": 0.00012
+      },
+      "mar": {
+        "annual_pct": -1.187,
+        "ci_low": -1.755,
+        "ci_high": -0.616,
+        "p": 5e-05
+      }
+    },
+    {
+      "scenario": "drop_top5_unknown_states",
+      "label": "Drop five highest-unknown states",
+      "n_years": 15,
+      "window": "2010–2024",
+      "observed": {
+        "annual_pct": 0.978,
+        "ci_low": -0.01,
+        "ci_high": 1.976,
+        "p": 0.05237
+      },
+      "mar": {
+        "annual_pct": 1.222,
+        "ci_low": 0.291,
+        "ci_high": 2.162,
+        "p": 0.00999
+      }
+    },
+    {
+      "scenario": "window_2000_2009",
+      "label": "2000–2009 window",
+      "n_years": 10,
+      "window": "2000–2009",
+      "observed": {
+        "annual_pct": -3.421,
+        "ci_low": -6.755,
+        "ci_high": 0.031,
+        "p": 0.05208
+      },
+      "mar": {
+        "annual_pct": -3.507,
+        "ci_low": -6.736,
+        "ci_high": -0.166,
+        "p": 0.03984
+      }
+    }
+  ],
+  "table_a1_row_count": 16,
+  "table_a2_rows": [
+    {
+      "series": "observed_vs_all_fatalities",
+      "estimator": "HC1",
+      "label": "Observed WORK_INJ=1 vs all traffic fatalities",
+      "estimator_label": "HC1",
+      "diff_log_units_per_year": 0.01231,
+      "se": 0.00587,
+      "z": 2.098,
+      "p": 0.03591
+    },
+    {
+      "series": "observed_vs_all_fatalities",
+      "estimator": "HAC_lag1",
+      "label": "Observed WORK_INJ=1 vs all traffic fatalities",
+      "estimator_label": "Newey–West HAC, lag 1",
+      "diff_log_units_per_year": 0.01231,
+      "se": 0.0054,
+      "z": 2.278,
+      "p": 0.02273
+    },
+    {
+      "series": "observed_vs_all_fatalities",
+      "estimator": "HAC_lag2",
+      "label": "Observed WORK_INJ=1 vs all traffic fatalities",
+      "estimator_label": "Newey–West HAC, lag 2",
+      "diff_log_units_per_year": 0.01231,
+      "se": 0.00474,
+      "z": 2.597,
+      "p": 0.00942
+    },
+    {
+      "series": "observed_vs_all_fatalities",
+      "estimator": "HAC_lag3",
+      "label": "Observed WORK_INJ=1 vs all traffic fatalities",
+      "estimator_label": "Newey–West HAC, lag 3",
+      "diff_log_units_per_year": 0.01231,
+      "se": 0.00454,
+      "z": 2.711,
+      "p": 0.00672
+    },
+    {
+      "series": "mar_adjusted_vs_all_fatalities",
+      "estimator": "HC1",
+      "label": "MAR-adjusted vs all traffic fatalities",
+      "estimator_label": "HC1",
+      "diff_log_units_per_year": 0.00896,
+      "se": 0.00504,
+      "z": 1.777,
+      "p": 0.07565
+    },
+    {
+      "series": "mar_adjusted_vs_all_fatalities",
+      "estimator": "HAC_lag1",
+      "label": "MAR-adjusted vs all traffic fatalities",
+      "estimator_label": "Newey–West HAC, lag 1",
+      "diff_log_units_per_year": 0.00896,
+      "se": 0.00471,
+      "z": 1.9,
+      "p": 0.05738
+    },
+    {
+      "series": "mar_adjusted_vs_all_fatalities",
+      "estimator": "HAC_lag2",
+      "label": "MAR-adjusted vs all traffic fatalities",
+      "estimator_label": "Newey–West HAC, lag 2",
+      "diff_log_units_per_year": 0.00896,
+      "se": 0.00425,
+      "z": 2.109,
+      "p": 0.03498
+    },
+    {
+      "series": "mar_adjusted_vs_all_fatalities",
+      "estimator": "HAC_lag3",
+      "label": "MAR-adjusted vs all traffic fatalities",
+      "estimator_label": "Newey–West HAC, lag 3",
+      "diff_log_units_per_year": 0.00896,
+      "se": 0.00406,
+      "z": 2.204,
+      "p": 0.02753
+    }
+  ],
+  "table_a2_row_count": 8,
+  "appendix_md": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\Appendix_en_v5_InjuryPrevention.md",
+  "bytes": 4963,
+  "chars": 4786,
+  "sha256": "535a92347839a21c17af2f36b904b6b2f2b539196c6b9169fbc5ba7ed9bcf4b9"
+}

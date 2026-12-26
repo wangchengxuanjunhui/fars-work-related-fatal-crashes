@@ -1,0 +1,458 @@
+{
+  "generated_from": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-工作相关致命道路事故\\results_stage2.json",
+  "generated_at": "2026-12-27",
+  "script": "figures/make_figures.py",
+  "inputs": {
+    "results_stage2.json": "9fcc42b3efbb9158326b4556b4a283e370873e8783faba42d3cced260ecd5bf1",
+    "national_year_panel.csv": "e8d8068fe6de7ec4f92c16d6c9746bdcc5edbe5b24c3cd50cda666a7451b7649",
+    "state_year_panel.csv": "879ac3f6b9069511b7a21ff1098b921b613787e014e1e99cdb4c14957342ff21"
+  },
+  "figures": {
+    "Figure1": {
+      "png": {
+        "name": "Figure1.png",
+        "bytes": 365800,
+        "sha256": "d86940f33b931934bc9badb848f3dab3fda1be040d884d8140e43e22f1ca80b5",
+        "size_px": [
+          3791,
+          1485
+        ],
+        "mode": "RGB",
+        "dpi": [
+          600.0,
+          600.0
+        ]
+      },
+      "tif": {
+        "name": "Figure1.tif",
+        "bytes": 440528,
+        "sha256": "8bd1e4835b4185aaa5d8bb8be8260f14b5c8dec28bbd9a725931690985408d2b",
+        "size_px": [
+          3791,
+          1485
+        ],
+        "compression": "tiff_lzw",
+        "dpi": [
+          600.0,
+          600.0
+        ]
+      },
+      "source_csv": {
+        "name": "Figure1_source.csv",
+        "bytes": 1361,
+        "sha256": "b3955ef6ceaaaabef0a057b5554002ea34492dd6055daa892180a719169b1cdc"
+      }
+    },
+    "Figure2": {
+      "png": {
+        "name": "Figure2.png",
+        "bytes": 258187,
+        "sha256": "86476b9dee47df08c09f46d123181b8e37eab38f981569888ac86470ec71d313",
+        "size_px": [
+          3708,
+          1917
+        ],
+        "mode": "RGB",
+        "dpi": [
+          600.0,
+          600.0
+        ]
+      },
+      "tif": {
+        "name": "Figure2.tif",
+        "bytes": 503356,
+        "sha256": "d99527050db4f57a953baeced93611a9fd102b85d4d7eee2cc07e8f8275bdb1f",
+        "size_px": [
+          3708,
+          1917
+        ],
+        "compression": "tiff_lzw",
+        "dpi": [
+          600.0,
+          600.0
+        ]
+      },
+      "source_csv": {
+        "name": "Figure2_source.csv",
+        "bytes": 1505,
+        "sha256": "d94714684a258a0419fdfcbcdbafdc7fe60168deb3d4b001d84ee5593a63bcdf"
+      }
+    }
+  },
+  "key_values": {
+    "wi1_persons_2000_2024": 24102,
+    "wi1_crashes_2000_2024": 23025,
+    "all_fatalities_2000_2024": 965736,
+    "annual_series": {
+      "year": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "wi1_persons": [
+        1070,
+        1084,
+        1134,
+        1085,
+        1049,
+        1192,
+        1150,
+        1015,
+        891,
+        677,
+        779,
+        851,
+        905,
+        848,
+        931,
+        867,
+        1024,
+        1013,
+        990,
+        1005,
+        837,
+        873,
+        1041,
+        934,
+        857
+      ],
+      "wi1_crashes": [
+        1040,
+        1031,
+        1075,
+        1025,
+        1009,
+        1133,
+        1109,
+        983,
+        842,
+        653,
+        754,
+        815,
+        866,
+        807,
+        880,
+        836,
+        987,
+        966,
+        942,
+        945,
+        801,
+        843,
+        980,
+        893,
+        810
+      ],
+      "all_fatalities": [
+        41945,
+        42196,
+        43005,
+        42884,
+        42836,
+        43510,
+        42708,
+        41259,
+        37423,
+        33883,
+        32999,
+        32479,
+        33782,
+        32893,
+        32744,
+        35484,
+        37806,
+        37473,
+        36835,
+        36355,
+        39007,
+        43230,
+        42721,
+        41025,
+        39254
+      ],
+      "wi1_share_all_pct": [
+        2.551,
+        2.569,
+        2.6369,
+        2.5301,
+        2.4489,
+        2.7396,
+        2.6927,
+        2.4601,
+        2.3809,
+        1.9981,
+        2.3607,
+        2.6202,
+        2.6789,
+        2.5781,
+        2.8433,
+        2.4434,
+        2.7086,
+        2.7033,
+        2.6877,
+        2.7644,
+        2.1458,
+        2.0194,
+        2.4367,
+        2.2767,
+        2.1832
+      ],
+      "unknown_redacted_share_pct": [
+        17.0223,
+        10.9845,
+        8.1897,
+        7.8444,
+        9.1068,
+        8.4923,
+        9.3074,
+        12.63,
+        14.8786,
+        9.8279,
+        4.4759,
+        5.9361,
+        6.462,
+        6.3023,
+        5.4697,
+        6.4198,
+        6.6233,
+        3.2317,
+        3.8795,
+        6.5851,
+        9.8623,
+        11.5013,
+        5.138,
+        4.2559,
+        14.4189
+      ]
+    },
+    "state_25y_top15": [
+      {
+        "state": "LA",
+        "fatalities": 20959,
+        "unknown_persons": 6379,
+        "wi1_persons": 547,
+        "unknown_share_pct": 30.44
+      },
+      {
+        "state": "TX",
+        "fatalities": 91997,
+        "unknown_persons": 24490,
+        "wi1_persons": 2096,
+        "unknown_share_pct": 26.62
+      },
+      {
+        "state": "NY",
+        "fatalities": 30635,
+        "unknown_persons": 7557,
+        "wi1_persons": 457,
+        "unknown_share_pct": 24.67
+      },
+      {
+        "state": "VA",
+        "fatalities": 21549,
+        "unknown_persons": 3711,
+        "wi1_persons": 582,
+        "unknown_share_pct": 17.22
+      },
+      {
+        "state": "GA",
+        "fatalities": 37609,
+        "unknown_persons": 5761,
+        "wi1_persons": 1158,
+        "unknown_share_pct": 15.32
+      },
+      {
+        "state": "PA",
+        "fatalities": 33064,
+        "unknown_persons": 4541,
+        "wi1_persons": 669,
+        "unknown_share_pct": 13.73
+      },
+      {
+        "state": "IN",
+        "fatalities": 21206,
+        "unknown_persons": 2529,
+        "wi1_persons": 737,
+        "unknown_share_pct": 11.93
+      },
+      {
+        "state": "MD",
+        "fatalities": 14168,
+        "unknown_persons": 1602,
+        "wi1_persons": 249,
+        "unknown_share_pct": 11.31
+      },
+      {
+        "state": "TN",
+        "fatalities": 28579,
+        "unknown_persons": 3185,
+        "wi1_persons": 636,
+        "unknown_share_pct": 11.14
+      },
+      {
+        "state": "HI",
+        "fatalities": 2891,
+        "unknown_persons": 281,
+        "wi1_persons": 40,
+        "unknown_share_pct": 9.72
+      },
+      {
+        "state": "OK",
+        "fatalities": 17522,
+        "unknown_persons": 1514,
+        "wi1_persons": 745,
+        "unknown_share_pct": 8.64
+      },
+      {
+        "state": "MN",
+        "fatalities": 11544,
+        "unknown_persons": 897,
+        "wi1_persons": 304,
+        "unknown_share_pct": 7.77
+      },
+      {
+        "state": "NM",
+        "fatalities": 10275,
+        "unknown_persons": 722,
+        "wi1_persons": 438,
+        "unknown_share_pct": 7.03
+      },
+      {
+        "state": "CA",
+        "fatalities": 93646,
+        "unknown_persons": 6480,
+        "wi1_persons": 1735,
+        "unknown_share_pct": 6.92
+      },
+      {
+        "state": "OH",
+        "fatalities": 29861,
+        "unknown_persons": 2010,
+        "wi1_persons": 761,
+        "unknown_share_pct": 6.73
+      }
+    ],
+    "state_25y_median_pct": 2.28,
+    "jumps_top10": [
+      {
+        "state": "HI",
+        "year_from": 2003,
+        "year_to": 2004,
+        "from_pct": 99.25,
+        "to_pct": 3.52,
+        "delta_pp": -95.73,
+        "fatalities_to": 142
+      },
+      {
+        "state": "MD",
+        "year_from": 2000,
+        "year_to": 2001,
+        "from_pct": 91.67,
+        "to_pct": 3.79,
+        "delta_pp": -87.87,
+        "fatalities_to": 659
+      },
+      {
+        "state": "TX",
+        "year_from": 2000,
+        "year_to": 2001,
+        "from_pct": 96.93,
+        "to_pct": 12.53,
+        "delta_pp": -84.4,
+        "fatalities_to": 3736
+      },
+      {
+        "state": "PA",
+        "year_from": 2016,
+        "year_to": 2017,
+        "from_pct": 97.14,
+        "to_pct": 13.28,
+        "delta_pp": -83.86,
+        "fatalities_to": 1137
+      },
+      {
+        "state": "CA",
+        "year_from": 2023,
+        "year_to": 2024,
+        "from_pct": 4.01,
+        "to_pct": 76.21,
+        "delta_pp": 72.21,
+        "fatalities_to": 3876
+      },
+      {
+        "state": "WI",
+        "year_from": 2023,
+        "year_to": 2024,
+        "from_pct": 0.17,
+        "to_pct": 69.92,
+        "delta_pp": 69.75,
+        "fatalities_to": 595
+      },
+      {
+        "state": "HI",
+        "year_from": 2001,
+        "year_to": 2002,
+        "from_pct": 17.14,
+        "to_pct": 81.51,
+        "delta_pp": 64.37,
+        "fatalities_to": 119
+      },
+      {
+        "state": "TX",
+        "year_from": 2006,
+        "year_to": 2007,
+        "from_pct": 17.22,
+        "to_pct": 80.64,
+        "delta_pp": 63.42,
+        "fatalities_to": 3466
+      },
+      {
+        "state": "TX",
+        "year_from": 2021,
+        "year_to": 2022,
+        "from_pct": 75.4,
+        "to_pct": 13.72,
+        "delta_pp": -61.68,
+        "fatalities_to": 4408
+      },
+      {
+        "state": "NY",
+        "year_from": 2004,
+        "year_to": 2005,
+        "from_pct": 97.26,
+        "to_pct": 46.23,
+        "delta_pp": -51.02,
+        "fatalities_to": 1434
+      }
+    ],
+    "threshold_counts": {
+      "cells_ge_100": 1164,
+      "ge_20pct": 82,
+      "ge_50pct": 31,
+      "ge_80pct": 14,
+      "states_with_any_ge_50pct": 12
+    }
+  }
+}

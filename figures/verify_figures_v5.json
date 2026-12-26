@@ -1,0 +1,1896 @@
+{
+  "generated_at": "2026-12-27",
+  "n_checks": 461,
+  "n_failed": 0,
+  "failed": [],
+  "image_info": [
+    {
+      "stem": "Figure1",
+      "size": [
+        3791,
+        1485
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "png_sha256": "d86940f33b931934bc9badb848f3dab3fda1be040d884d8140e43e22f1ca80b5",
+      "tif_sha256": "8bd1e4835b4185aaa5d8bb8be8260f14b5c8dec28bbd9a725931690985408d2b",
+      "png_bytes": 365800,
+      "tif_bytes": 440528,
+      "bbox": [
+        18,
+        18,
+        3773,
+        1455
+      ]
+    },
+    {
+      "stem": "Figure2",
+      "size": [
+        3708,
+        1917
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "png_sha256": "86476b9dee47df08c09f46d123181b8e37eab38f981569888ac86470ec71d313",
+      "tif_sha256": "d99527050db4f57a953baeced93611a9fd102b85d4d7eee2cc07e8f8275bdb1f",
+      "png_bytes": 258187,
+      "tif_bytes": 503356,
+      "bbox": [
+        22,
+        18,
+        3691,
+        1898
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "ok": true,
+      "msg": "Figure1: PNG and TIFF exist"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1.png mode RGB (got RGB)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1.tif mode RGB (got RGB)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1: PNG/TIFF same size (3791, 1485)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1.png 600 dpi (got (599.9988, 599.9988))"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1.tif 600 dpi (got (600.0, 600.0))"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1.tif LZW compression (got tiff_lzw)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1: sufficient pixels (3791, 1485)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1: non-white bbox 18,18-3773,1455 inside 3791x1485 with margin"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2: PNG and TIFF exist"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2.png mode RGB (got RGB)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2.tif mode RGB (got RGB)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2: PNG/TIFF same size (3708, 1917)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2.png 600 dpi (got (599.9988, 599.9988))"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2.tif 600 dpi (got (600.0, 600.0))"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2.tif LZW compression (got tiff_lzw)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2: sufficient pixels (3708, 1917)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2: non-white bbox 22,18-3691,1898 inside 3708x1917 with margin"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1_source.csv rows 25 (got 25)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 0 year 2000"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 0 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 0 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 0 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 0 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 0 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 0 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 0 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 0 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 0 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 1 year 2001"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 1 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 1 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 1 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 1 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 1 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 1 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 1 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 1 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 1 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 2 year 2002"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 2 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 2 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 2 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 2 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 2 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 2 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 2 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 2 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 2 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 3 year 2003"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 3 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 3 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 3 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 3 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 3 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 3 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 3 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 3 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 3 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 4 year 2004"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 4 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 4 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 4 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 4 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 4 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 4 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 4 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 4 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 4 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 5 year 2005"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 5 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 5 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 5 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 5 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 5 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 5 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 5 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 5 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 5 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 6 year 2006"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 6 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 6 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 6 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 6 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 6 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 6 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 6 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 6 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 6 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 7 year 2007"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 7 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 7 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 7 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 7 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 7 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 7 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 7 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 7 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 7 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 8 year 2008"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 8 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 8 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 8 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 8 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 8 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 8 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 8 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 8 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 8 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 9 year 2009"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 9 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 9 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 9 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 9 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 9 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 9 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 9 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 9 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 9 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 10 year 2010"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 10 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 10 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 10 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 10 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 10 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 10 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 10 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 10 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 10 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 11 year 2011"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 11 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 11 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 11 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 11 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 11 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 11 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 11 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 11 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 11 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 12 year 2012"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 12 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 12 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 12 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 12 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 12 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 12 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 12 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 12 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 12 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 13 year 2013"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 13 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 13 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 13 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 13 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 13 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 13 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 13 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 13 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 13 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 14 year 2014"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 14 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 14 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 14 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 14 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 14 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 14 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 14 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 14 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 14 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 15 year 2015"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 15 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 15 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 15 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 15 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 15 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 15 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 15 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 15 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 15 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 16 year 2016"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 16 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 16 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 16 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 16 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 16 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 16 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 16 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 16 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 16 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 17 year 2017"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 17 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 17 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 17 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 17 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 17 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 17 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 17 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 17 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 17 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 18 year 2018"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 18 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 18 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 18 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 18 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 18 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 18 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 18 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 18 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 18 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 19 year 2019"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 19 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 19 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 19 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 19 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 19 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 19 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 19 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 19 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 19 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 20 year 2020"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 20 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 20 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 20 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 20 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 20 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 20 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 20 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 20 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 20 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 21 year 2021"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 21 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 21 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 21 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 21 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 21 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 21 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 21 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 21 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 21 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 22 year 2022"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 22 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 22 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 22 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 22 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 22 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 22 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 22 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 22 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 22 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 23 year 2023"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 23 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 23 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 23 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 23 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 23 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 23 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 23 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 23 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 23 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 24 year 2024"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 24 all_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 24 wi1_persons"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 24 wi1_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 24 wi1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 24 unknown_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 24 redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 24 unknown_redacted_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 24 share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 24 unknown+redacted share recomputed from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 total wi1_persons 24102"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 total wi1_crashes 23025"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 total all_fatalities 965736"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 total wi1_persons matches results_stage2"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 total wi1_crashes matches results_stage2"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 endpoint deaths 1070 -> 857"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 endpoint crashes 1040 -> 810"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 peak 2005 = 1192"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 low 2009 = 677"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 share low 2.00 in 2009"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 share peak 2.84 in 2014"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 unknown+redacted 2000 = 17.02"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 unknown+redacted 2024 = 14.42"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 national unknown low 3.23 in 2017"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 redacted zero before 2020 and positive from 2020"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 2024 unknown share 13.51"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A rows 15 (got 15)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B rows 10 (got 10)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 C rows 4 (got 4)"
+    },
+    {
+      "ok": true,
+      "msg": "state aggregates have 51 jurisdictions (got 51)"
+    },
+    {
+      "ok": true,
+      "msg": "state totals all_fatalities 965736"
+    },
+    {
+      "ok": true,
+      "msg": "state totals wi9_unknown 80259"
+    },
+    {
+      "ok": true,
+      "msg": "state totals wi1_persons 24102"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A states are the top 15 sorted by share (got ['LA', 'TX', 'NY', 'VA', 'GA', 'PA', 'IN', 'MD', 'TN', 'HI', 'OK', 'MN', 'NM', 'CA', 'OH'])"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A LA counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A LA share 30.44 vs 30.44"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A LA share from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A TX counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A TX share 26.62 vs 26.62"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A TX share from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A NY counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A NY share 24.67 vs 24.67"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A NY share from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A VA counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A VA share 17.22 vs 17.22"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A VA share from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A GA counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A GA share 15.32 vs 15.32"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A GA share from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A PA counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A PA share 13.73 vs 13.73"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A PA share from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A IN counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A IN share 11.93 vs 11.93"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A IN share from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A MD counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A MD share 11.31 vs 11.31"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A MD share from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A TN counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A TN share 11.14 vs 11.14"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A TN share from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A HI counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A HI share 9.72 vs 9.72"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A HI share from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A OK counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A OK share 8.64 vs 8.64"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A OK share from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A MN counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A MN share 7.77 vs 7.77"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A MN share from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A NM counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A NM share 7.03 vs 7.03"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A NM share from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A CA counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A CA share 6.92 vs 6.92"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A CA share from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A OH counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A OH share 6.73 vs 6.73"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A OH share from counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A top five LA TX NY VA GA"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A LA 30.44"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A TX 26.62"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A NY 24.67"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A all-state median 2.28"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 A state share range 0.03 to 30.44"
+    },
+    {
+      "ok": true,
+      "msg": "recomputed jumps 56 (got 56)"
+    },
+    {
+      "ok": true,
+      "msg": "recomputed jump states 21 (got 21)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B jump order HI 2003-2004 vs HI 2003-2004"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B HI 2003 fatalities_to"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B HI 2003 from share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B HI 2003 to share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B HI 2003 delta"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B jump order MD 2000-2001 vs MD 2000-2001"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B MD 2000 fatalities_to"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B MD 2000 from share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B MD 2000 to share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B MD 2000 delta"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B jump order TX 2000-2001 vs TX 2000-2001"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B TX 2000 fatalities_to"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B TX 2000 from share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B TX 2000 to share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B TX 2000 delta"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B jump order PA 2016-2017 vs PA 2016-2017"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B PA 2016 fatalities_to"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B PA 2016 from share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B PA 2016 to share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B PA 2016 delta"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B jump order CA 2023-2024 vs CA 2023-2024"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B CA 2023 fatalities_to"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B CA 2023 from share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B CA 2023 to share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B CA 2023 delta"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B jump order WI 2023-2024 vs WI 2023-2024"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B WI 2023 fatalities_to"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B WI 2023 from share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B WI 2023 to share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B WI 2023 delta"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B jump order HI 2001-2002 vs HI 2001-2002"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B HI 2001 fatalities_to"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B HI 2001 from share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B HI 2001 to share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B HI 2001 delta"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B jump order TX 2006-2007 vs TX 2006-2007"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B TX 2006 fatalities_to"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B TX 2006 from share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B TX 2006 to share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B TX 2006 delta"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B jump order TX 2021-2022 vs TX 2021-2022"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B TX 2021 fatalities_to"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B TX 2021 from share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B TX 2021 to share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B TX 2021 delta"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B jump order NY 2004-2005 vs NY 2004-2005"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B NY 2004 fatalities_to"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B NY 2004 from share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B NY 2004 to share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B NY 2004 delta"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B top six jumps in expected order"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B displayed rounded deltas -95.7 and +72.2"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B TX 2021-22 displayed -61.7"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 B TX 2021-22 delta -61.68"
+    },
+    {
+      "ok": true,
+      "msg": "recomputed threshold counts 82/31/14/1164 (got {'ge_20': 82, 'ge_50': 31, 'ge_80': 14, 'cells_ge_100': 1164})"
+    },
+    {
+      "ok": true,
+      "msg": "recomputed 12 states with any cell at or above 50%"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 C source rows match recomputed thresholds (got {'ge_20': 82, 'ge_50': 31, 'ge_80': 14, 'cells_ge_100': 1164})"
+    },
+    {
+      "ok": true,
+      "msg": "manuscript has 2 Figure legend lines (got 2)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure 1 legend verbatim in figure_captions.md"
+    },
+    {
+      "ok": true,
+      "msg": "Figure 1 legend present in manuscript"
+    },
+    {
+      "ok": true,
+      "msg": "Figure 1 data-file line present"
+    },
+    {
+      "ok": true,
+      "msg": "Figure 2 legend verbatim in figure_captions.md"
+    },
+    {
+      "ok": true,
+      "msg": "Figure 2 legend present in manuscript"
+    },
+    {
+      "ok": true,
+      "msg": "Figure 2 data-file line present"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 1,070"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 857"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 1,040"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 810"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 2.00%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 2.84%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 17.02%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 14.42"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 3.23%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 8.31%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 0.18%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 8.49%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 30.44%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 26.62%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 24.67%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 17.22%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 15.32%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 99.25%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 3.52%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 91.67%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 3.79%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 96.93%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 12.53%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 97.14%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 13.28%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 4.01%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 76.21%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: +72.21"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 69.92%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 17.14%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 81.51%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 1,164"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 82 had unknown shares of at least 20%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 31 of at least 50%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 14 of at least 80%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 12 states"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 56 state-years"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 21 states"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 2,954"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 5,304"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 png sha256 in figure_sources.json"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 tif sha256 in figure_sources.json"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 source csv sha256 in figure_sources.json"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 png sha256 in figure_sources.json"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 tif sha256 in figure_sources.json"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 source csv sha256 in figure_sources.json"
+    },
+    {
+      "ok": true,
+      "msg": "results_stage2.json hash"
+    },
+    {
+      "ok": true,
+      "msg": "national_year_panel.csv hash"
+    },
+    {
+      "ok": true,
+      "msg": "state_year_panel.csv hash"
+    },
+    {
+      "ok": true,
+      "msg": "key_values cells_ge_100 1164"
+    },
+    {
+      "ok": true,
+      "msg": "key_values wi1_persons 24102"
+    }
+  ]
+}

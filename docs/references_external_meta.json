@@ -1,0 +1,561 @@
+{
+ "10.1016/j.aap.2016.02.004": {
+  "title": [
+   "Work-related fatal motor vehicle traffic crashes: Matching of 2010 data from the Census of Fatal Occupational Injuries and the Fatality Analysis Reporting System"
+  ],
+  "container": [
+   "Accident Analysis &amp; Prevention"
+  ],
+  "short": [
+   "Accident Analysis &amp; Prevention"
+  ],
+  "issued": [
+   [
+    2016,
+    7
+   ]
+  ],
+  "volume": "92",
+  "issue": null,
+  "page": "97-106",
+  "authors": [
+   {
+    "family": "Byler",
+    "given": "Christen"
+   },
+   {
+    "family": "Kesy",
+    "given": "Laura"
+   },
+   {
+    "family": "Richardson",
+    "given": "Scott"
+   },
+   {
+    "family": "Pratt",
+    "given": "Stephanie G."
+   },
+   {
+    "family": "Rodríguez-Acosta",
+    "given": "Rosa L."
+   }
+  ],
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.aap.2016.02.004"
+ },
+ "10.1016/j.jsr.2025.03.009": {
+  "title": [
+   "Fatal work-related motor vehicle crashes in the United States, 2011–2014: Analysis of matched data from the Census of Fatal Occupational Injuries and the Fatality Analysis Reporting System"
+  ],
+  "container": [
+   "Journal of Safety Research"
+  ],
+  "short": [
+   "Journal of Safety Research"
+  ],
+  "issued": [
+   [
+    2025,
+    7
+   ]
+  ],
+  "volume": "93",
+  "issue": null,
+  "page": "354-364",
+  "authors": [
+   {
+    "family": "Rodríguez-Acosta",
+    "given": "Rosa L."
+   },
+   {
+    "family": "Byler",
+    "given": "Christen G."
+   },
+   {
+    "family": "Pratt",
+    "given": "Stephanie G."
+   }
+  ],
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.jsr.2025.03.009"
+ },
+ "10.1371/journal.pone.0227388": {
+  "title": [
+   "Differences between occupational and non-occupational-related motor vehicle collisions in West Virginia: A cross-sectional and spatial analysis"
+  ],
+  "container": [
+   "PLOS ONE"
+  ],
+  "short": [
+   "PLoS ONE"
+  ],
+  "issued": [
+   [
+    2019,
+    12,
+    31
+   ]
+  ],
+  "volume": "14",
+  "issue": "12",
+  "page": "e0227388",
+  "authors": [
+   {
+    "family": "Rudisill",
+    "given": "Toni Marie"
+   },
+   {
+    "family": "Menon",
+    "given": "Sreyas"
+   },
+   {
+    "family": "Hendricks",
+    "given": "Brian"
+   },
+   {
+    "family": "Zhu",
+    "given": "Motao"
+   },
+   {
+    "family": "Smith",
+    "given": "Gordon S."
+   }
+  ],
+  "type": "journal-article",
+  "publisher": "Public Library of Science (PLoS)",
+  "doi": "10.1371/journal.pone.0227388"
+ },
+ "10.1080/15389588.2012.658480": {
+  "title": [
+   "Identifying Work-Related Motor Vehicle Crashes in Multiple Databases"
+  ],
+  "container": [
+   "Traffic Injury Prevention"
+  ],
+  "short": [
+   "Traffic Injury Prevention"
+  ],
+  "issued": [
+   [
+    2012,
+    7
+   ]
+  ],
+  "volume": "13",
+  "issue": "4",
+  "page": "348-354",
+  "authors": [
+   {
+    "family": "Thomas",
+    "given": "Andrea M."
+   },
+   {
+    "family": "Thygerson",
+    "given": "Steven M."
+   },
+   {
+    "family": "Merrill",
+    "given": "Ray M."
+   },
+   {
+    "family": "Cook",
+    "given": "Lawrence J."
+   }
+  ],
+  "type": "journal-article",
+  "publisher": "Informa UK Limited",
+  "doi": "10.1080/15389588.2012.658480"
+ },
+ "10.1016/j.socscimed.2021.113979": {
+  "title": [
+   "Death on the job: The Great Recession and work-related traffic fatalities"
+  ],
+  "container": [
+   "Social Science &amp; Medicine"
+  ],
+  "short": [
+   "Social Science &amp; Medicine"
+  ],
+  "issued": [
+   [
+    2021,
+    7
+   ]
+  ],
+  "volume": "280",
+  "issue": null,
+  "page": "113979",
+  "authors": [
+   {
+    "family": "French",
+    "given": "Michael T."
+   },
+   {
+    "family": "Gumus",
+    "given": "Gulcin"
+   }
+  ],
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.socscimed.2021.113979"
+ },
+ "10.1001/jama.305.23.2408": {
+  "title": [
+   "Occupational Highway Transportation Deaths—United States, 2003-2008"
+  ],
+  "container": [
+   "JAMA"
+  ],
+  "short": [
+   "JAMA"
+  ],
+  "issued": [
+   [
+    2011,
+    6,
+    15
+   ]
+  ],
+  "volume": "305",
+  "issue": "23",
+  "page": "2408",
+  "authors": [],
+  "type": "journal-article",
+  "publisher": "American Medical Association (AMA)",
+  "doi": "10.1001/jama.305.23.2408"
+ },
+ "10.1136/ip.2004.008094": {
+  "title": [
+   "Comparison of fatalities from work related motor vehicle traffic incidents in Australia, New Zealand, and the United States"
+  ],
+  "container": [
+   "Injury Prevention"
+  ],
+  "short": [
+   "Inj Prev"
+  ],
+  "issued": [
+   [
+    2005,
+    10
+   ]
+  ],
+  "volume": "11",
+  "issue": "5",
+  "page": "294-299",
+  "authors": [
+   {
+    "family": "Driscoll",
+    "given": "T"
+   },
+   {
+    "family": "Marsh",
+    "given": "S"
+   },
+   {
+    "family": "McNoe",
+    "given": "B"
+   },
+   {
+    "family": "Langley",
+    "given": "J"
+   },
+   {
+    "family": "Stout",
+    "given": "N"
+   },
+   {
+    "family": "Feyer",
+    "given": "A-M"
+   },
+   {
+    "family": "Williamson",
+    "given": "A"
+   }
+  ],
+  "type": "journal-article",
+  "publisher": "BMJ",
+  "doi": "10.1136/ip.2004.008094"
+ },
+ "10.3390/ijerph20206909": {
+  "title": [
+   "Applying a Health Equity Lens to Work-Related Motor Vehicle Safety in the United States"
+  ],
+  "container": [
+   "International Journal of Environmental Research and Public Health"
+  ],
+  "short": [
+   "IJERPH"
+  ],
+  "issued": [
+   [
+    2023,
+    10,
+    11
+   ]
+  ],
+  "volume": "20",
+  "issue": "20",
+  "page": "6909",
+  "authors": [
+   {
+    "family": "Pratt",
+    "given": "Stephanie"
+   },
+   {
+    "family": "Hagan-Haynes",
+    "given": "Kyla"
+   }
+  ],
+  "type": "journal-article",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/ijerph20206909"
+ },
+ "10.1002/ajim.22320": {
+  "title": [
+   "Occupational fatalities among driver/sales workers and truck drivers in the United States, 2003–2008"
+  ],
+  "container": [
+   "American Journal of Industrial Medicine"
+  ],
+  "short": [
+   "American J Industrial Med"
+  ],
+  "issued": [
+   [
+    2014,
+    5,
+    8
+   ]
+  ],
+  "volume": "57",
+  "issue": "7",
+  "page": "800-809",
+  "authors": [
+   {
+    "family": "Chen",
+    "given": "Guang X."
+   },
+   {
+    "family": "Amandus",
+    "given": "Harlan E."
+   },
+   {
+    "family": "Wu",
+    "given": "Nan"
+   }
+  ],
+  "type": "journal-article",
+  "publisher": "Wiley",
+  "doi": "10.1002/ajim.22320"
+ },
+ "10.26616/nioshpub2015111": {
+  "title": [
+   "Preventing work-related motor vehicle crashes."
+  ],
+  "container": [],
+  "short": [],
+  "issued": [
+   [
+    2015,
+    3,
+    1
+   ]
+  ],
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "authors": [],
+  "type": "report",
+  "publisher": "U.S. Department of Health and Human Services, Public Health Service, Centers for Disease Control and Prevention, National Institute for Occupational Safety and Health",
+  "doi": "10.26616/nioshpub2015111"
+ },
+ "10.1016/j.aap.2024.107749": {
+  "title": [
+   "Estimating occupation-related crashes in light and medium size vehicles in Kentucky: A text mining and data linkage approach"
+  ],
+  "container": [
+   "Accident Analysis &amp; Prevention"
+  ],
+  "short": [
+   "Accident Analysis &amp; Prevention"
+  ],
+  "issued": [
+   [
+    2024,
+    11
+   ]
+  ],
+  "volume": "207",
+  "issue": null,
+  "page": "107749",
+  "authors": [
+   {
+    "family": "Northcutt",
+    "given": "Caitlin A."
+   },
+   {
+    "family": "Stamatiadis",
+    "given": "Nikiforos"
+   },
+   {
+    "family": "Fields",
+    "given": "Michael A."
+   },
+   {
+    "family": "Souleyrette",
+    "given": "Reginald"
+   }
+  ],
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.aap.2024.107749"
+ },
+ "10.1002/ajim.23473": {
+  "title": [
+   "Examining injury trends in parcel delivery drivers in the United States: Challenges and opportunities"
+  ],
+  "container": [
+   "American Journal of Industrial Medicine"
+  ],
+  "short": [
+   "American J Industrial Med"
+  ],
+  "issued": [
+   [
+    2023,
+    4,
+    2
+   ]
+  ],
+  "volume": "66",
+  "issue": "6",
+  "page": "441-453",
+  "authors": [
+   {
+    "family": "Iacobucci",
+    "given": "Evan"
+   },
+   {
+    "family": "McDonald",
+    "given": "Noreen C."
+   },
+   {
+    "family": "Naumann",
+    "given": "Rebecca B."
+   },
+   {
+    "family": "Kucera",
+    "given": "Kristen L."
+   }
+  ],
+  "type": "journal-article",
+  "publisher": "Wiley",
+  "doi": "10.1002/ajim.23473"
+ },
+ "10.1016/s0001-4575(97)00013-4": {
+  "title": [
+   "Motor vehicle fatalities in the United States construction industry"
+  ],
+  "container": [
+   "Accident Analysis &amp; Prevention"
+  ],
+  "short": [
+   "Accident Analysis &amp; Prevention"
+  ],
+  "issued": [
+   [
+    1997,
+    9
+   ]
+  ],
+  "volume": "29",
+  "issue": "5",
+  "page": "613-626",
+  "authors": [
+   {
+    "family": "Ore",
+    "given": "Timothy"
+   },
+   {
+    "family": "Fosbroke",
+    "given": "David E"
+   }
+  ],
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/s0001-4575(97)00013-4"
+ },
+ "10.26616/nioshpub98142": {
+  "title": [
+   "NIOSH alert: preventing worker injuries and deaths from traffic-related motor vehicle crashes."
+  ],
+  "container": [],
+  "short": [],
+  "issued": [
+   [
+    1998,
+    7,
+    1
+   ]
+  ],
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "authors": [],
+  "type": "report",
+  "publisher": "U.S. Department of Health and Human Services, Public Health Service, Centers for Disease Control and Prevention, National Institute for Occupational Safety and Health",
+  "doi": "10.26616/nioshpub98142"
+ },
+ "10.1016/S0140-6736(07)61602-X": {
+  "title": [
+   "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies"
+  ],
+  "container": [
+   "The Lancet"
+  ],
+  "short": [
+   "The Lancet"
+  ],
+  "issued": [
+   [
+    2007,
+    10
+   ]
+  ],
+  "volume": "370",
+  "issue": "9596",
+  "page": "1453-1457",
+  "authors": [
+   {
+    "family": "von Elm",
+    "given": "Erik"
+   },
+   {
+    "family": "Altman",
+    "given": "Douglas G"
+   },
+   {
+    "family": "Egger",
+    "given": "Matthias"
+   },
+   {
+    "family": "Pocock",
+    "given": "Stuart J"
+   },
+   {
+    "family": "Gøtzsche",
+    "given": "Peter C"
+   },
+   {
+    "family": "Vandenbroucke",
+    "given": "Jan P"
+   }
+  ],
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/S0140-6736(07)61602-X"
+ }
+}

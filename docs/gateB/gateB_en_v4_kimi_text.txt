@@ -1,0 +1,44 @@
+## Answers to four gate questions
+
+1. **Contribution in one sentence:** The study delivers a 25-year national FARS census of work-related road fatalities (24,102 decedents), quantifies coding discontinuities via state-year jump audits and sensitivity analyses, and anchors counts against external matched studies. This contribution is fully supported by the data, tables, and calibration ratios actually shown.
+
+2. **Strength above benchmark:** It is far stronger than a simple annual table or press release. The manuscript adds Wilson CIs, six trend windows with both OLS log-linear and quasi-Poisson fits, a MAR-adjusted sensitivity series, slope-difference tests, a 1,275 state-year reporting audit, 15 prespecified sensitivity scenarios, and roadway-setting comparisons against other fatal crashes. The external CFOI-FARS calibration and the comparison with all traffic fatalities provide appropriate, non-trivial context.
+
+3. **Conclusions vs evidence:** The conclusions do not exceed the evidence. The observed decline is qualified by window dependence; the post-2010 observed trend is explicitly labeled not significant; the MAR series is framed as assuming non-informative missingness and not estimating true burden; the static scaling is presented only as an order-of-magnitude illustration under constant capture, not a corrected annual series. Competing explanations for the unknown-share rise are handled by noting that 56 state-year jumps are implausibly abrupt for real mortality change and by showing trend sensitivity to excluding high-unknown states.
+
+4. **Scope and journal fit:** Injury Prevention would send this for review. It fits the Aims & Scope (data-driven policy evidence, unintentional injury prevention across settings). It satisfies all verified requirements: main text ≤3,000 words (2,995), abstract ≤250 words (249), three Key messages headings, PPI statement, Data Availability Statement, ORCID, STROBE citation, avoidance of “accident” outside formal titles, Vancouver numbering, 29 references (<40), and 5 total tables/figures (≤6). Reviewers will likely demand the public repository URL replace the “upon acceptance” placeholder and may ask about the absence of the 2025 file.
+
+## Verification of v3 gate B items
+
+**Internal coherence and arithmetic:** Recomputed percentages, ratios, and products match the text, with one rounding wording issue noted in P1. Component sums reconcile exactly (965,736 total fatalities; 24,102 work-related; sex and age subgroups sum correctly). Chi-square and Cramér V are mutually consistent (e.g., 58.092 / 24,102 / 2 ≈ 0.0347²). Table 1 MAR and upper-bound columns are arithmetically correct. Table 2 and Appendix Table A1 point estimates, CIs, and p-values are internally consistent (CIs excluding the null correspond to p < 0.05). The 15 sensitivity rows in Appendix Table A1 match the eight-scenario description. All 29 references are cited in the text; 13 are *Injury Prevention*, of which 12 are 2021–2026. Word count, abstract length, keyword count, and figure/table counts meet journal limits. Wilson CIs cannot be fully recomputed manually but appear plausible for the stated sample sizes.
+
+- **P1-a:** FIXED. Methods: “compared with other fatal crashes (without a WORK_INJ=1 decedent)”; Results: “349,457 were other fatal crashes”; Discussion: “against 41.99% and 16.36% of other fatal crashes” (Discussion uses the shorter form but does not revert to the incorrect “non-work-related” label).
+- **P1-b:** FIXED. Appendix Table A1 presents all 15 prespecified estimates for the eight scenarios; Methods and Results explicitly cite it.
+- **P1-c:** FIXED. Methods: “50 states and the District of Columbia (51 jurisdictions)”.
+- **P1-d:** FIXED. Discussion reports 64.62% and 38.21% against 41.99% and 16.36% of other fatal crashes, matching Results.
+- **P1-e:** FIXED. Discussion adds: “The MAR series assumes non-informative missingness and is not an estimate of true burden.” The abstract labels MAR as a sensitivity series.
+- **P1-f:** FIXED. Methods: “code 7 is a manual-defined redacted value that appears only in Iowa records in the 2020–2024 files [29].”
+- **P1-g:** FIXED. Key messages: “with descriptive priority for rural and Interstate corridors.” Discussion: “Descriptively, prevention priorities include rural and highway corridors and social-structural inequalities.”
+- **P1-h:** FIXED. Results: “slope difference p=0.076, not significant.” Discussion: “slope difference p=0.076, not significant.”
+
+## Problems (P0 / P1 / P2)
+
+**No P0 remains.**
+
+**P1**
+- **Data Availability Statement:** The statement currently reads that materials “will be deposited in a public repository upon acceptance.” If *Injury Prevention* requires live availability at submission, this must be updated with a working repository URL and DOI before submission.
+- **External scaling wording:** The text calls 1.1485 and 1.3402 “exact inverse ratios,” but 1.1485 is a rounded decimal (24,102 × 1.1485 = 27,681.1, not the reported 27,681.5). The value 27,681.5 corresponds to the exact fraction 4,060/3,535. Rephrase to avoid claiming exactness for the rounded decimals (e.g., “published inverse ratios” or “exact ratios from the matched studies”).
+
+**P2**
+- **Discussion comparison-group consistency:** Discussion uses “other fatal crashes” without the parenthetical “(without a WORK_INJ=1 decedent)” used in Methods and Results; adding it would aid cross-sectional consistency.
+- **Terminology:** “Manual-defined” (code 7) is non-standard; “manually defined” or “user-defined” would read more naturally.
+
+## Verdict
+
+**Minor revision** (before submission). No P0 remains. The manuscript is internally coherent, arithmetically sound, and journal-compliant; the remaining issues are minor wording and repository-link updates.
+
+## Top 3 fixes
+
+1. **Create the public repository, deposit analysis scripts and derived panels, and update the Data Availability Statement with the permanent URL** (replacing “upon acceptance”).
+2. **Correct the external scaling description** from “exact inverse ratios 1.1485” to “published inverse ratios” or similar, so the reported product 27,681.5 is not undermined by the rounded multiplier.
+3. **Add the parenthetical “(without a WORK_INJ=1 decedent)”** to the Discussion sentence comparing rural/Interstate shares to maintain the corrected comparison-group wording used in Methods and Results.

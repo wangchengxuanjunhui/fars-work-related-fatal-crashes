@@ -1,0 +1,5930 @@
+{
+ "meta": {
+  "generated": "2026-12-27",
+  "script": "_src/round017_radar/analysis_stage2_workinj.py",
+  "inputs": [
+   "national_year_panel.csv",
+   "state_year_panel.csv",
+   "person_type_year_panel.csv",
+   "demographics_year_panel.csv",
+   "geography_2015_2024_panel.csv",
+   "external_validation.json",
+   "build_meta.json"
+  ],
+  "positioning": "25-year single-source FARS WORK_INJ series + reporting-code audit + person composition + matched-study anchor; descriptive only, no causal claim"
+ },
+ "data_integrity": {
+  "years": 25,
+  "year_min": 2000,
+  "year_max": 2024,
+  "all_crashes": 881056,
+  "all_fatalities": 965736,
+  "wi0_persons": 859604,
+  "wi1_persons": 24102,
+  "wi7_redacted": 1770,
+  "wi8_not_applicable": 1,
+  "wi9_unknown": 80259,
+  "known01_persons": 883706,
+  "wi1_crashes": 23025,
+  "person_rows": 2216286,
+  "wi1_share_all_pct": 2.5,
+  "unknown_share_pct": 8.31,
+  "unknown_redacted_share_pct": 8.49,
+  "state_year_rows": 1275,
+  "states_present": 51,
+  "person_panel_rows": 150,
+  "demographics_rows": 300,
+  "geo_rows": 240,
+  "input_files": 25,
+  "input_bytes": 486160019
+ },
+ "national_burden": {
+  "series_table": [
+   {
+    "year": 2000,
+    "all_crashes": 37526,
+    "all_fatalities": 41945,
+    "wi0_persons": 33735,
+    "wi1_persons": 1070,
+    "wi1_crashes": 1040,
+    "wi1_share_all_pct": 2.551,
+    "unknown_persons": 7140,
+    "unknown_share_pct": 17.0223,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 17.0223,
+    "known01_persons": 34805,
+    "mar_share_pct": 3.0743,
+    "mar_adjusted_count": 1289.5,
+    "lower_count": 1070,
+    "lower_share_pct": 2.551,
+    "upper_count": 8210,
+    "upper_share_pct": 19.5733
+   },
+   {
+    "year": 2001,
+    "all_crashes": 37862,
+    "all_fatalities": 42196,
+    "wi0_persons": 36477,
+    "wi1_persons": 1084,
+    "wi1_crashes": 1031,
+    "wi1_share_all_pct": 2.569,
+    "unknown_persons": 4635,
+    "unknown_share_pct": 10.9845,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 10.9845,
+    "known01_persons": 37561,
+    "mar_share_pct": 2.886,
+    "mar_adjusted_count": 1217.76,
+    "lower_count": 1084,
+    "lower_share_pct": 2.569,
+    "upper_count": 5719,
+    "upper_share_pct": 13.5534
+   },
+   {
+    "year": 2002,
+    "all_crashes": 38491,
+    "all_fatalities": 43005,
+    "wi0_persons": 38348,
+    "wi1_persons": 1134,
+    "wi1_crashes": 1075,
+    "wi1_share_all_pct": 2.6369,
+    "unknown_persons": 3522,
+    "unknown_share_pct": 8.1897,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 8.1897,
+    "known01_persons": 39482,
+    "mar_share_pct": 2.8722,
+    "mar_adjusted_count": 1235.19,
+    "lower_count": 1134,
+    "lower_share_pct": 2.6369,
+    "upper_count": 4656,
+    "upper_share_pct": 10.8266
+   },
+   {
+    "year": 2003,
+    "all_crashes": 38477,
+    "all_fatalities": 42884,
+    "wi0_persons": 38435,
+    "wi1_persons": 1085,
+    "wi1_crashes": 1025,
+    "wi1_share_all_pct": 2.5301,
+    "unknown_persons": 3364,
+    "unknown_share_pct": 7.8444,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 7.8444,
+    "known01_persons": 39520,
+    "mar_share_pct": 2.7454,
+    "mar_adjusted_count": 1177.36,
+    "lower_count": 1085,
+    "lower_share_pct": 2.5301,
+    "upper_count": 4449,
+    "upper_share_pct": 10.3745
+   },
+   {
+    "year": 2004,
+    "all_crashes": 38444,
+    "all_fatalities": 42836,
+    "wi0_persons": 37886,
+    "wi1_persons": 1049,
+    "wi1_crashes": 1009,
+    "wi1_share_all_pct": 2.4489,
+    "unknown_persons": 3901,
+    "unknown_share_pct": 9.1068,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 9.1068,
+    "known01_persons": 38935,
+    "mar_share_pct": 2.6942,
+    "mar_adjusted_count": 1154.1,
+    "lower_count": 1049,
+    "lower_share_pct": 2.4489,
+    "upper_count": 4950,
+    "upper_share_pct": 11.5557
+   },
+   {
+    "year": 2005,
+    "all_crashes": 39252,
+    "all_fatalities": 43510,
+    "wi0_persons": 38623,
+    "wi1_persons": 1192,
+    "wi1_crashes": 1133,
+    "wi1_share_all_pct": 2.7396,
+    "unknown_persons": 3695,
+    "unknown_share_pct": 8.4923,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 8.4923,
+    "known01_persons": 39815,
+    "mar_share_pct": 2.9938,
+    "mar_adjusted_count": 1302.62,
+    "lower_count": 1192,
+    "lower_share_pct": 2.7396,
+    "upper_count": 4887,
+    "upper_share_pct": 11.2319
+   },
+   {
+    "year": 2006,
+    "all_crashes": 38648,
+    "all_fatalities": 42708,
+    "wi0_persons": 37583,
+    "wi1_persons": 1150,
+    "wi1_crashes": 1109,
+    "wi1_share_all_pct": 2.6927,
+    "unknown_persons": 3975,
+    "unknown_share_pct": 9.3074,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 9.3074,
+    "known01_persons": 38733,
+    "mar_share_pct": 2.969,
+    "mar_adjusted_count": 1268.02,
+    "lower_count": 1150,
+    "lower_share_pct": 2.6927,
+    "upper_count": 5125,
+    "upper_share_pct": 12.0001
+   },
+   {
+    "year": 2007,
+    "all_crashes": 37435,
+    "all_fatalities": 41259,
+    "wi0_persons": 35033,
+    "wi1_persons": 1015,
+    "wi1_crashes": 983,
+    "wi1_share_all_pct": 2.4601,
+    "unknown_persons": 5211,
+    "unknown_share_pct": 12.63,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 12.63,
+    "known01_persons": 36048,
+    "mar_share_pct": 2.8157,
+    "mar_adjusted_count": 1161.73,
+    "lower_count": 1015,
+    "lower_share_pct": 2.4601,
+    "upper_count": 6226,
+    "upper_share_pct": 15.09
+   },
+   {
+    "year": 2008,
+    "all_crashes": 34172,
+    "all_fatalities": 37423,
+    "wi0_persons": 30964,
+    "wi1_persons": 891,
+    "wi1_crashes": 842,
+    "wi1_share_all_pct": 2.3809,
+    "unknown_persons": 5568,
+    "unknown_share_pct": 14.8786,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 14.8786,
+    "known01_persons": 31855,
+    "mar_share_pct": 2.797,
+    "mar_adjusted_count": 1046.74,
+    "lower_count": 891,
+    "lower_share_pct": 2.3809,
+    "upper_count": 6459,
+    "upper_share_pct": 17.2594
+   },
+   {
+    "year": 2009,
+    "all_crashes": 30862,
+    "all_fatalities": 33883,
+    "wi0_persons": 29876,
+    "wi1_persons": 677,
+    "wi1_crashes": 653,
+    "wi1_share_all_pct": 1.9981,
+    "unknown_persons": 3330,
+    "unknown_share_pct": 9.8279,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 9.8279,
+    "known01_persons": 30553,
+    "mar_share_pct": 2.2158,
+    "mar_adjusted_count": 750.79,
+    "lower_count": 677,
+    "lower_share_pct": 1.9981,
+    "upper_count": 4007,
+    "upper_share_pct": 11.826
+   },
+   {
+    "year": 2010,
+    "all_crashes": 30296,
+    "all_fatalities": 32999,
+    "wi0_persons": 30743,
+    "wi1_persons": 779,
+    "wi1_crashes": 754,
+    "wi1_share_all_pct": 2.3607,
+    "unknown_persons": 1477,
+    "unknown_share_pct": 4.4759,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 4.4759,
+    "known01_persons": 31522,
+    "mar_share_pct": 2.4713,
+    "mar_adjusted_count": 815.5,
+    "lower_count": 779,
+    "lower_share_pct": 2.3607,
+    "upper_count": 2256,
+    "upper_share_pct": 6.8366
+   },
+   {
+    "year": 2011,
+    "all_crashes": 29867,
+    "all_fatalities": 32479,
+    "wi0_persons": 29700,
+    "wi1_persons": 851,
+    "wi1_crashes": 815,
+    "wi1_share_all_pct": 2.6202,
+    "unknown_persons": 1928,
+    "unknown_share_pct": 5.9361,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 5.9361,
+    "known01_persons": 30551,
+    "mar_share_pct": 2.7855,
+    "mar_adjusted_count": 904.7,
+    "lower_count": 851,
+    "lower_share_pct": 2.6202,
+    "upper_count": 2779,
+    "upper_share_pct": 8.5563
+   },
+   {
+    "year": 2012,
+    "all_crashes": 31006,
+    "all_fatalities": 33782,
+    "wi0_persons": 30694,
+    "wi1_persons": 905,
+    "wi1_crashes": 866,
+    "wi1_share_all_pct": 2.6789,
+    "unknown_persons": 2183,
+    "unknown_share_pct": 6.462,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 6.462,
+    "known01_persons": 31599,
+    "mar_share_pct": 2.864,
+    "mar_adjusted_count": 967.52,
+    "lower_count": 905,
+    "lower_share_pct": 2.6789,
+    "upper_count": 3088,
+    "upper_share_pct": 9.141
+   },
+   {
+    "year": 2013,
+    "all_crashes": 30202,
+    "all_fatalities": 32893,
+    "wi0_persons": 29972,
+    "wi1_persons": 848,
+    "wi1_crashes": 807,
+    "wi1_share_all_pct": 2.5781,
+    "unknown_persons": 2073,
+    "unknown_share_pct": 6.3023,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 6.3023,
+    "known01_persons": 30820,
+    "mar_share_pct": 2.7515,
+    "mar_adjusted_count": 905.04,
+    "lower_count": 848,
+    "lower_share_pct": 2.5781,
+    "upper_count": 2921,
+    "upper_share_pct": 8.8803
+   },
+   {
+    "year": 2014,
+    "all_crashes": 30056,
+    "all_fatalities": 32744,
+    "wi0_persons": 30022,
+    "wi1_persons": 931,
+    "wi1_crashes": 880,
+    "wi1_share_all_pct": 2.8433,
+    "unknown_persons": 1791,
+    "unknown_share_pct": 5.4697,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 5.4697,
+    "known01_persons": 30953,
+    "mar_share_pct": 3.0078,
+    "mar_adjusted_count": 984.87,
+    "lower_count": 931,
+    "lower_share_pct": 2.8433,
+    "upper_count": 2722,
+    "upper_share_pct": 8.313
+   },
+   {
+    "year": 2015,
+    "all_crashes": 32538,
+    "all_fatalities": 35484,
+    "wi0_persons": 32339,
+    "wi1_persons": 867,
+    "wi1_crashes": 836,
+    "wi1_share_all_pct": 2.4434,
+    "unknown_persons": 2278,
+    "unknown_share_pct": 6.4198,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 6.4198,
+    "known01_persons": 33206,
+    "mar_share_pct": 2.611,
+    "mar_adjusted_count": 926.48,
+    "lower_count": 867,
+    "lower_share_pct": 2.4434,
+    "upper_count": 3145,
+    "upper_share_pct": 8.8631
+   },
+   {
+    "year": 2016,
+    "all_crashes": 34748,
+    "all_fatalities": 37806,
+    "wi0_persons": 34278,
+    "wi1_persons": 1024,
+    "wi1_crashes": 987,
+    "wi1_share_all_pct": 2.7086,
+    "unknown_persons": 2504,
+    "unknown_share_pct": 6.6233,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 6.6233,
+    "known01_persons": 35302,
+    "mar_share_pct": 2.9007,
+    "mar_adjusted_count": 1096.63,
+    "lower_count": 1024,
+    "lower_share_pct": 2.7086,
+    "upper_count": 3528,
+    "upper_share_pct": 9.3319
+   },
+   {
+    "year": 2017,
+    "all_crashes": 34560,
+    "all_fatalities": 37473,
+    "wi0_persons": 35249,
+    "wi1_persons": 1013,
+    "wi1_crashes": 966,
+    "wi1_share_all_pct": 2.7033,
+    "unknown_persons": 1211,
+    "unknown_share_pct": 3.2317,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 3.2317,
+    "known01_persons": 36262,
+    "mar_share_pct": 2.7936,
+    "mar_adjusted_count": 1046.83,
+    "lower_count": 1013,
+    "lower_share_pct": 2.7033,
+    "upper_count": 2224,
+    "upper_share_pct": 5.9349
+   },
+   {
+    "year": 2018,
+    "all_crashes": 33919,
+    "all_fatalities": 36835,
+    "wi0_persons": 34416,
+    "wi1_persons": 990,
+    "wi1_crashes": 942,
+    "wi1_share_all_pct": 2.6877,
+    "unknown_persons": 1429,
+    "unknown_share_pct": 3.8795,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 3.8795,
+    "known01_persons": 35406,
+    "mar_share_pct": 2.7961,
+    "mar_adjusted_count": 1029.96,
+    "lower_count": 990,
+    "lower_share_pct": 2.6877,
+    "upper_count": 2419,
+    "upper_share_pct": 6.5671
+   },
+   {
+    "year": 2019,
+    "all_crashes": 33487,
+    "all_fatalities": 36355,
+    "wi0_persons": 32956,
+    "wi1_persons": 1005,
+    "wi1_crashes": 945,
+    "wi1_share_all_pct": 2.7644,
+    "unknown_persons": 2394,
+    "unknown_share_pct": 6.5851,
+    "redacted_persons": 0,
+    "redacted_share_pct": 0.0,
+    "unknown_redacted_share_pct": 6.5851,
+    "known01_persons": 33961,
+    "mar_share_pct": 2.9593,
+    "mar_adjusted_count": 1075.85,
+    "lower_count": 1005,
+    "lower_share_pct": 2.7644,
+    "upper_count": 3399,
+    "upper_share_pct": 9.3495
+   },
+   {
+    "year": 2020,
+    "all_crashes": 35935,
+    "all_fatalities": 39007,
+    "wi0_persons": 34323,
+    "wi1_persons": 837,
+    "wi1_crashes": 801,
+    "wi1_share_all_pct": 2.1458,
+    "unknown_persons": 3504,
+    "unknown_share_pct": 8.983,
+    "redacted_persons": 343,
+    "redacted_share_pct": 0.8793,
+    "unknown_redacted_share_pct": 9.8623,
+    "known01_persons": 35160,
+    "mar_share_pct": 2.3805,
+    "mar_adjusted_count": 928.58,
+    "lower_count": 837,
+    "lower_share_pct": 2.1458,
+    "upper_count": 4684,
+    "upper_share_pct": 12.0081
+   },
+   {
+    "year": 2021,
+    "all_crashes": 39785,
+    "all_fatalities": 43230,
+    "wi0_persons": 37385,
+    "wi1_persons": 873,
+    "wi1_crashes": 843,
+    "wi1_share_all_pct": 2.0194,
+    "unknown_persons": 4616,
+    "unknown_share_pct": 10.6778,
+    "redacted_persons": 356,
+    "redacted_share_pct": 0.8235,
+    "unknown_redacted_share_pct": 11.5013,
+    "known01_persons": 38258,
+    "mar_share_pct": 2.2819,
+    "mar_adjusted_count": 986.45,
+    "lower_count": 873,
+    "lower_share_pct": 2.0194,
+    "upper_count": 5845,
+    "upper_share_pct": 13.5207
+   },
+   {
+    "year": 2022,
+    "all_crashes": 39422,
+    "all_fatalities": 42721,
+    "wi0_persons": 39485,
+    "wi1_persons": 1041,
+    "wi1_crashes": 980,
+    "wi1_share_all_pct": 2.4367,
+    "unknown_persons": 1859,
+    "unknown_share_pct": 4.3515,
+    "redacted_persons": 336,
+    "redacted_share_pct": 0.7865,
+    "unknown_redacted_share_pct": 5.138,
+    "known01_persons": 40526,
+    "mar_share_pct": 2.5687,
+    "mar_adjusted_count": 1097.38,
+    "lower_count": 1041,
+    "lower_share_pct": 2.4367,
+    "upper_count": 3236,
+    "upper_share_pct": 7.5747
+   },
+   {
+    "year": 2023,
+    "all_crashes": 37769,
+    "all_fatalities": 41025,
+    "wi0_persons": 38345,
+    "wi1_persons": 934,
+    "wi1_crashes": 893,
+    "wi1_share_all_pct": 2.2767,
+    "unknown_persons": 1367,
+    "unknown_share_pct": 3.3321,
+    "redacted_persons": 379,
+    "redacted_share_pct": 0.9238,
+    "unknown_redacted_share_pct": 4.2559,
+    "known01_persons": 39279,
+    "mar_share_pct": 2.3779,
+    "mar_adjusted_count": 975.52,
+    "lower_count": 934,
+    "lower_share_pct": 2.2767,
+    "upper_count": 2680,
+    "upper_share_pct": 6.5326
+   },
+   {
+    "year": 2024,
+    "all_crashes": 36297,
+    "all_fatalities": 39254,
+    "wi0_persons": 32737,
+    "wi1_persons": 857,
+    "wi1_crashes": 810,
+    "wi1_share_all_pct": 2.1832,
+    "unknown_persons": 5304,
+    "unknown_share_pct": 13.512,
+    "redacted_persons": 356,
+    "redacted_share_pct": 0.9069,
+    "unknown_redacted_share_pct": 14.4189,
+    "known01_persons": 33594,
+    "mar_share_pct": 2.5511,
+    "mar_adjusted_count": 1001.39,
+    "lower_count": 857,
+    "lower_share_pct": 2.1832,
+    "upper_count": 6517,
+    "upper_share_pct": 16.6021
+   }
+  ],
+  "changes": {
+   "2000_2024": {
+    "wi1_persons": {
+     "start": 1070,
+     "end": 857,
+     "pct": -19.91
+    },
+    "wi1_crashes": {
+     "start": 1040,
+     "end": 810,
+     "pct": -22.12
+    },
+    "all_fatalities": {
+     "start": 41945,
+     "end": 39254,
+     "pct": -6.42
+    },
+    "all_crashes": {
+     "start": 37526,
+     "end": 36297,
+     "pct": -3.28
+    }
+   },
+   "2000_2019": {
+    "wi1_persons": {
+     "start": 1070,
+     "end": 1005,
+     "pct": -6.07
+    },
+    "wi1_crashes": {
+     "start": 1040,
+     "end": 945,
+     "pct": -9.13
+    },
+    "all_fatalities": {
+     "start": 41945,
+     "end": 36355,
+     "pct": -13.33
+    },
+    "all_crashes": {
+     "start": 37526,
+     "end": 33487,
+     "pct": -10.76
+    }
+   },
+   "2010_2024": {
+    "wi1_persons": {
+     "start": 779,
+     "end": 857,
+     "pct": 10.01
+    },
+    "wi1_crashes": {
+     "start": 754,
+     "end": 810,
+     "pct": 7.43
+    },
+    "all_fatalities": {
+     "start": 32999,
+     "end": 39254,
+     "pct": 18.96
+    },
+    "all_crashes": {
+     "start": 30296,
+     "end": 36297,
+     "pct": 19.81
+    }
+   },
+   "2020_2024": {
+    "wi1_persons": {
+     "start": 837,
+     "end": 857,
+     "pct": 2.39
+    },
+    "wi1_crashes": {
+     "start": 801,
+     "end": 810,
+     "pct": 1.12
+    },
+    "all_fatalities": {
+     "start": 39007,
+     "end": 39254,
+     "pct": 0.63
+    },
+    "all_crashes": {
+     "start": 35935,
+     "end": 36297,
+     "pct": 1.01
+    }
+   }
+  },
+  "peaks": {
+   "wi1_peak": {
+    "year": 2005,
+    "value": 1192
+   },
+   "wi1_low": {
+    "year": 2009,
+    "value": 677
+   },
+   "all_fatalities_peak": {
+    "year": 2005,
+    "value": 43510
+   },
+   "all_fatalities_low": {
+    "year": 2011,
+    "value": 32479
+   },
+   "wi1_share_peak": {
+    "year": 2014,
+    "value": 2.8433
+   },
+   "wi1_share_low": {
+    "year": 2009,
+    "value": 1.9981
+   }
+  },
+  "trends_loglin": {
+   "wi1_persons": {
+    "2000_2024": {
+     "window": [
+      2000,
+      2024
+     ],
+     "n": 25,
+     "annual_pct": -0.718,
+     "ci_low": -1.209,
+     "ci_high": -0.225,
+     "beta": -0.00721,
+     "se": 0.00253,
+     "r2": 0.1559,
+     "p": 0.00438
+    },
+    "2000_2019": {
+     "window": [
+      2000,
+      2019
+     ],
+     "n": 20,
+     "annual_pct": -0.913,
+     "ci_low": -1.613,
+     "ci_high": -0.209,
+     "beta": -0.00917,
+     "se": 0.00361,
+     "r2": 0.1458,
+     "p": 0.01115
+    },
+    "2010_2024": {
+     "window": [
+      2010,
+      2024
+     ],
+     "n": 15,
+     "annual_pct": 0.711,
+     "ci_low": -0.301,
+     "ci_high": 1.734,
+     "beta": 0.00709,
+     "se": 0.00515,
+     "r2": 0.1282,
+     "p": 0.16906
+    },
+    "2020_2024": {
+     "window": [
+      2020,
+      2024
+     ],
+     "n": 5,
+     "annual_pct": 1.154,
+     "ci_low": -3.702,
+     "ci_high": 6.255,
+     "beta": 0.01148,
+     "se": 0.0251,
+     "r2": 0.0425,
+     "p": 0.64749
+    },
+    "2000_2009": {
+     "window": [
+      2000,
+      2009
+     ],
+     "n": 10,
+     "annual_pct": -3.421,
+     "ci_low": -6.755,
+     "ci_high": 0.031,
+     "beta": -0.03481,
+     "se": 0.01792,
+     "r2": 0.4053,
+     "p": 0.05208
+    },
+    "2010_2019": {
+     "window": [
+      2010,
+      2019
+     ],
+     "n": 10,
+     "annual_pct": 2.709,
+     "ci_low": 1.835,
+     "ci_high": 3.59,
+     "beta": 0.02673,
+     "se": 0.00436,
+     "r2": 0.7536,
+     "p": 0.0
+    }
+   },
+   "wi1_crashes": {
+    "2000_2024": {
+     "window": [
+      2000,
+      2024
+     ],
+     "n": 25,
+     "annual_pct": -0.749,
+     "ci_low": -1.22,
+     "ci_high": -0.275,
+     "beta": -0.00752,
+     "se": 0.00243,
+     "r2": 0.1741,
+     "p": 0.00198
+    },
+    "2000_2019": {
+     "window": [
+      2000,
+      2019
+     ],
+     "n": 20,
+     "annual_pct": -0.943,
+     "ci_low": -1.615,
+     "ci_high": -0.267,
+     "beta": -0.00948,
+     "se": 0.00347,
+     "r2": 0.1596,
+     "p": 0.00634
+    },
+    "2010_2024": {
+     "window": [
+      2010,
+      2024
+     ],
+     "n": 15,
+     "annual_pct": 0.63,
+     "ci_low": -0.343,
+     "ci_high": 1.613,
+     "beta": 0.00628,
+     "se": 0.00496,
+     "r2": 0.1107,
+     "p": 0.20496
+    },
+    "2020_2024": {
+     "window": [
+      2020,
+      2024
+     ],
+     "n": 5,
+     "annual_pct": 0.803,
+     "ci_low": -4.161,
+     "ci_high": 6.024,
+     "beta": 0.008,
+     "se": 0.02576,
+     "r2": 0.0233,
+     "p": 0.75627
+    },
+    "2000_2009": {
+     "window": [
+      2000,
+      2009
+     ],
+     "n": 10,
+     "annual_pct": -3.396,
+     "ci_low": -6.629,
+     "ci_high": -0.051,
+     "beta": -0.03455,
+     "se": 0.01737,
+     "r2": 0.4075,
+     "p": 0.04665
+    },
+    "2010_2019": {
+     "window": [
+      2010,
+      2019
+     ],
+     "n": 10,
+     "annual_pct": 2.544,
+     "ci_low": 1.655,
+     "ci_high": 3.441,
+     "beta": 0.02512,
+     "se": 0.00444,
+     "r2": 0.7273,
+     "p": 0.0
+    }
+   },
+   "mar_adjusted_count": {
+    "2000_2024": {
+     "window": [
+      2000,
+      2024
+     ],
+     "n": 25,
+     "annual_pct": -0.911,
+     "ci_low": -1.398,
+     "ci_high": -0.422,
+     "beta": -0.00915,
+     "se": 0.00251,
+     "r2": 0.2257,
+     "p": 0.00027
+    },
+    "2000_2019": {
+     "window": [
+      2000,
+      2019
+     ],
+     "n": 20,
+     "annual_pct": -1.363,
+     "ci_low": -2.078,
+     "ci_high": -0.643,
+     "beta": -0.01373,
+     "se": 0.00371,
+     "r2": 0.2759,
+     "p": 0.00022
+    },
+    "2010_2024": {
+     "window": [
+      2010,
+      2024
+     ],
+     "n": 15,
+     "annual_pct": 1.05,
+     "ci_low": 0.223,
+     "ci_high": 1.883,
+     "beta": 0.01044,
+     "se": 0.00419,
+     "r2": 0.3239,
+     "p": 0.01273
+    },
+    "2020_2024": {
+     "window": [
+      2020,
+      2024
+     ],
+     "n": 5,
+     "annual_pct": 1.408,
+     "ci_low": -1.197,
+     "ci_high": 4.082,
+     "beta": 0.01398,
+     "se": 0.01328,
+     "r2": 0.1316,
+     "p": 0.29222
+    },
+    "2000_2009": {
+     "window": [
+      2000,
+      2009
+     ],
+     "n": 10,
+     "annual_pct": -3.507,
+     "ci_low": -6.736,
+     "ci_high": -0.166,
+     "beta": -0.0357,
+     "se": 0.01737,
+     "r2": 0.442,
+     "p": 0.03984
+    },
+    "2010_2019": {
+     "window": [
+      2010,
+      2019
+     ],
+     "n": 10,
+     "annual_pct": 2.647,
+     "ci_low": 1.658,
+     "ci_high": 3.645,
+     "beta": 0.02612,
+     "se": 0.00494,
+     "r2": 0.7286,
+     "p": 0.0
+    }
+   },
+   "all_fatalities": {
+    "2000_2024": {
+     "window": [
+      2000,
+      2024
+     ],
+     "n": 25,
+     "annual_pct": -0.33,
+     "ci_low": -0.806,
+     "ci_high": 0.148,
+     "beta": -0.00331,
+     "se": 0.00244,
+     "r2": 0.0544,
+     "p": 0.17592
+    },
+    "2000_2019": {
+     "window": [
+      2000,
+      2019
+     ],
+     "n": 20,
+     "annual_pct": -1.243,
+     "ci_low": -1.735,
+     "ci_high": -0.749,
+     "beta": -0.01251,
+     "se": 0.00255,
+     "r2": 0.4608,
+     "p": 0.0
+    },
+    "2010_2024": {
+     "window": [
+      2010,
+      2024
+     ],
+     "n": 15,
+     "annual_pct": 1.959,
+     "ci_low": 1.4,
+     "ci_high": 2.52,
+     "beta": 0.0194,
+     "se": 0.0028,
+     "r2": 0.8033,
+     "p": 0.0
+    },
+    "2020_2024": {
+     "window": [
+      2020,
+      2024
+     ],
+     "n": 5,
+     "annual_pct": -0.396,
+     "ci_low": -3.983,
+     "ci_high": 3.324,
+     "beta": -0.00397,
+     "se": 0.01871,
+     "r2": 0.0178,
+     "p": 0.83186
+    },
+    "2000_2009": {
+     "window": [
+      2000,
+      2009
+     ],
+     "n": 10,
+     "annual_pct": -1.781,
+     "ci_low": -3.365,
+     "ci_high": -0.171,
+     "beta": -0.01797,
+     "se": 0.0083,
+     "r2": 0.4637,
+     "p": 0.0303
+    },
+    "2010_2019": {
+     "window": [
+      2010,
+      2019
+     ],
+     "n": 10,
+     "annual_pct": 1.692,
+     "ci_low": 1.091,
+     "ci_high": 2.297,
+     "beta": 0.01678,
+     "se": 0.00302,
+     "r2": 0.6997,
+     "p": 0.0
+    }
+   },
+   "upper_count": {
+    "2000_2024": {
+     "window": [
+      2000,
+      2024
+     ],
+     "n": 25,
+     "annual_pct": -2.104,
+     "ci_low": -4.105,
+     "ci_high": -0.061,
+     "beta": -0.02127,
+     "se": 0.01054,
+     "r2": 0.1763,
+     "p": 0.04357
+    },
+    "2000_2019": {
+     "window": [
+      2000,
+      2019
+     ],
+     "n": 20,
+     "annual_pct": -4.862,
+     "ci_low": -6.398,
+     "ci_high": -3.3,
+     "beta": -0.04984,
+     "se": 0.00831,
+     "r2": 0.6104,
+     "p": 0.0
+    },
+    "2010_2024": {
+     "window": [
+      2010,
+      2024
+     ],
+     "n": 15,
+     "annual_pct": 4.238,
+     "ci_low": 0.712,
+     "ci_high": 7.888,
+     "beta": 0.04151,
+     "se": 0.01756,
+     "r2": 0.3342,
+     "p": 0.01808
+    },
+    "2020_2024": {
+     "window": [
+      2020,
+      2024
+     ],
+     "n": 5,
+     "annual_pct": -1.185,
+     "ci_low": -23.765,
+     "ci_high": 28.083,
+     "beta": -0.01192,
+     "se": 0.13236,
+     "r2": 0.0025,
+     "p": 0.92822
+    },
+    "2000_2009": {
+     "window": [
+      2000,
+      2009
+     ],
+     "n": 10,
+     "annual_pct": -2.241,
+     "ci_low": -7.511,
+     "ci_high": 3.33,
+     "beta": -0.02266,
+     "se": 0.02827,
+     "r2": 0.1061,
+     "p": 0.4228
+    },
+    "2010_2019": {
+     "window": [
+      2010,
+      2019
+     ],
+     "n": 10,
+     "annual_pct": 1.089,
+     "ci_low": -2.706,
+     "ci_high": 5.033,
+     "beta": 0.01083,
+     "se": 0.01952,
+     "r2": 0.0408,
+     "p": 0.57895
+    }
+   },
+   "wi1_share_all_pct": {
+    "linear": {
+     "2000_2024": {
+      "window": [
+       2000,
+       2024
+      ],
+      "n": 25,
+      "slope_pp_per_year": -0.009,
+      "ci_low": -0.0194,
+      "ci_high": 0.0014,
+      "r2": 0.0822,
+      "p": 0.08923
+     },
+     "2010_2024": {
+      "window": [
+       2010,
+       2024
+      ],
+      "n": 15,
+      "slope_pp_per_year": -0.0294,
+      "ci_low": -0.0538,
+      "ci_high": -0.0049,
+      "r2": 0.2701,
+      "p": 0.01846
+     }
+    },
+    "log": {
+     "2000_2024": {
+      "window": [
+       2000,
+       2024
+      ],
+      "n": 25,
+      "annual_pct": -0.39,
+      "ci_low": -0.819,
+      "ci_high": 0.041,
+      "beta": -0.0039,
+      "se": 0.0022,
+      "r2": 0.0886,
+      "p": 0.07639
+     },
+     "2010_2024": {
+      "window": [
+       2010,
+       2024
+      ],
+      "n": 15,
+      "annual_pct": -1.223,
+      "ci_low": -2.206,
+      "ci_high": -0.23,
+      "beta": -0.01231,
+      "se": 0.0051,
+      "r2": 0.2786,
+      "p": 0.01588
+     }
+    }
+   },
+   "unknown_share_pct": {
+    "linear": {
+     "2000_2024": {
+      "window": [
+       2000,
+       2024
+      ],
+      "n": 25,
+      "slope_pp_per_year": -0.2107,
+      "ci_low": -0.4348,
+      "ci_high": 0.0133,
+      "r2": 0.1845,
+      "p": 0.06524
+     },
+     "2010_2024": {
+      "window": [
+       2010,
+       2024
+      ],
+      "n": 15,
+      "slope_pp_per_year": 0.2239,
+      "ci_low": -0.1709,
+      "ci_high": 0.6188,
+      "r2": 0.1272,
+      "p": 0.26628
+     }
+    },
+    "log": {
+     "2000_2024": {
+      "window": [
+       2000,
+       2024
+      ],
+      "n": 25,
+      "annual_pct": -2.84,
+      "ci_low": -5.353,
+      "ci_high": -0.26,
+      "beta": -0.02881,
+      "se": 0.01337,
+      "r2": 0.2215,
+      "p": 0.03121
+     },
+     "2010_2024": {
+      "window": [
+       2010,
+       2024
+      ],
+      "n": 15,
+      "annual_pct": 1.949,
+      "ci_low": -3.477,
+      "ci_high": 7.681,
+      "beta": 0.01931,
+      "se": 0.0279,
+      "r2": 0.0454,
+      "p": 0.48903
+     }
+    }
+   },
+   "unknown_redacted_share_pct": {
+    "linear": {
+     "2000_2024": {
+      "window": [
+       2000,
+       2024
+      ],
+      "n": 25,
+      "slope_pp_per_year": -0.1774,
+      "ci_low": -0.409,
+      "ci_high": 0.0542,
+      "r2": 0.1294,
+      "p": 0.13321
+     },
+     "2010_2024": {
+      "window": [
+       2010,
+       2024
+      ],
+      "n": 15,
+      "slope_pp_per_year": 0.3016,
+      "ci_low": -0.095,
+      "ci_high": 0.6983,
+      "r2": 0.1984,
+      "p": 0.13609
+     }
+    },
+    "log": {
+     "2000_2024": {
+      "window": [
+       2000,
+       2024
+      ],
+      "n": 25,
+      "annual_pct": -2.349,
+      "ci_low": -4.803,
+      "ci_high": 0.168,
+      "beta": -0.02377,
+      "se": 0.01299,
+      "r2": 0.1613,
+      "p": 0.06716
+     },
+     "2010_2024": {
+      "window": [
+       2010,
+       2024
+      ],
+      "n": 15,
+      "annual_pct": 3.169,
+      "ci_low": -1.72,
+      "ci_high": 8.302,
+      "beta": 0.0312,
+      "se": 0.02477,
+      "r2": 0.1203,
+      "p": 0.20778
+     }
+    }
+   }
+  },
+  "trends_qpoisson": {
+   "wi1_persons": {
+    "2000_2024": {
+     "window": [
+      2000,
+      2024
+     ],
+     "n": 25,
+     "irr": 0.9924,
+     "ci_low": 0.986,
+     "ci_high": 0.9988,
+     "p": 0.02002,
+     "pearson_dispersion": 13.628
+    },
+    "2010_2024": {
+     "window": [
+      2010,
+      2024
+     ],
+     "n": 15,
+     "irr": 1.007,
+     "ci_low": 0.9969,
+     "ci_high": 1.0172,
+     "p": 0.17653,
+     "pearson_dispersion": 6.785
+    }
+   },
+   "mar_adjusted_count": {
+    "2000_2024": {
+     "window": [
+      2000,
+      2024
+     ],
+     "n": 25,
+     "irr": 0.9902,
+     "ci_low": 0.9838,
+     "ci_high": 0.9966,
+     "p": 0.00273,
+     "pearson_dispersion": 14.907
+    },
+    "2010_2024": {
+     "window": [
+      2010,
+      2024
+     ],
+     "n": 15,
+     "irr": 1.0101,
+     "ci_low": 1.0018,
+     "ci_high": 1.0184,
+     "p": 0.01651,
+     "pearson_dispersion": 4.829
+    }
+   },
+   "all_fatalities": {
+    "2000_2024": {
+     "window": [
+      2000,
+      2024
+     ],
+     "n": 25,
+     "irr": 0.9965,
+     "ci_low": 0.9911,
+     "ci_high": 1.002,
+     "p": 0.21822,
+     "pearson_dispersion": 395.543
+    },
+    "2010_2024": {
+     "window": [
+      2010,
+      2024
+     ],
+     "n": 15,
+     "irr": 1.0196,
+     "ci_low": 1.0142,
+     "ci_high": 1.0251,
+     "p": 0.0,
+     "pearson_dispersion": 77.079
+    }
+   }
+  },
+  "slope_differences": {
+   "2000_2024": {
+    "wi1_vs_all_fatalities": {
+     "window": [
+      2000,
+      2024
+     ],
+     "diff_log_units_per_year": 0.0039,
+     "se": 0.00352,
+     "z": 1.11,
+     "p": 0.26713,
+     "meaning": "log-slope of all_fatalities minus log-slope of wi1_persons"
+    },
+    "mar_adjusted_vs_all_fatalities": {
+     "window": [
+      2000,
+      2024
+     ],
+     "diff_log_units_per_year": 0.00585,
+     "se": 0.0035,
+     "z": 1.669,
+     "p": 0.09515,
+     "meaning": "log-slope of all_fatalities minus log-slope of mar_adjusted_count"
+    },
+    "upper_bound_vs_all_fatalities": {
+     "window": [
+      2000,
+      2024
+     ],
+     "diff_log_units_per_year": 0.01796,
+     "se": 0.01082,
+     "z": 1.66,
+     "p": 0.09684,
+     "meaning": "log-slope of all_fatalities minus log-slope of upper_count"
+    }
+   },
+   "2010_2024": {
+    "wi1_vs_all_fatalities": {
+     "window": [
+      2010,
+      2024
+     ],
+     "diff_log_units_per_year": 0.01231,
+     "se": 0.00587,
+     "z": 2.098,
+     "p": 0.03591,
+     "meaning": "log-slope of all_fatalities minus log-slope of wi1_persons"
+    },
+    "mar_adjusted_vs_all_fatalities": {
+     "window": [
+      2010,
+      2024
+     ],
+     "diff_log_units_per_year": 0.00896,
+     "se": 0.00504,
+     "z": 1.777,
+     "p": 0.07565,
+     "meaning": "log-slope of all_fatalities minus log-slope of mar_adjusted_count"
+    },
+    "upper_bound_vs_all_fatalities": {
+     "window": [
+      2010,
+      2024
+     ],
+     "diff_log_units_per_year": -0.02211,
+     "se": 0.01778,
+     "z": -1.244,
+     "p": 0.21361,
+     "meaning": "log-slope of all_fatalities minus log-slope of upper_count"
+    }
+   }
+  }
+ },
+ "coding_audit": {
+  "national_unknown_series": [
+   {
+    "year": 2000,
+    "unknown_persons": 7140,
+    "unknown_share_pct": 17.0223,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 17.0223
+   },
+   {
+    "year": 2001,
+    "unknown_persons": 4635,
+    "unknown_share_pct": 10.9845,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 10.9845
+   },
+   {
+    "year": 2002,
+    "unknown_persons": 3522,
+    "unknown_share_pct": 8.1897,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 8.1897
+   },
+   {
+    "year": 2003,
+    "unknown_persons": 3364,
+    "unknown_share_pct": 7.8444,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 7.8444
+   },
+   {
+    "year": 2004,
+    "unknown_persons": 3901,
+    "unknown_share_pct": 9.1068,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 9.1068
+   },
+   {
+    "year": 2005,
+    "unknown_persons": 3695,
+    "unknown_share_pct": 8.4923,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 8.4923
+   },
+   {
+    "year": 2006,
+    "unknown_persons": 3975,
+    "unknown_share_pct": 9.3074,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 9.3074
+   },
+   {
+    "year": 2007,
+    "unknown_persons": 5211,
+    "unknown_share_pct": 12.63,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 12.63
+   },
+   {
+    "year": 2008,
+    "unknown_persons": 5568,
+    "unknown_share_pct": 14.8786,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 14.8786
+   },
+   {
+    "year": 2009,
+    "unknown_persons": 3330,
+    "unknown_share_pct": 9.8279,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 9.8279
+   },
+   {
+    "year": 2010,
+    "unknown_persons": 1477,
+    "unknown_share_pct": 4.4759,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 4.4759
+   },
+   {
+    "year": 2011,
+    "unknown_persons": 1928,
+    "unknown_share_pct": 5.9361,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 5.9361
+   },
+   {
+    "year": 2012,
+    "unknown_persons": 2183,
+    "unknown_share_pct": 6.462,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 6.462
+   },
+   {
+    "year": 2013,
+    "unknown_persons": 2073,
+    "unknown_share_pct": 6.3023,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 6.3023
+   },
+   {
+    "year": 2014,
+    "unknown_persons": 1791,
+    "unknown_share_pct": 5.4697,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 5.4697
+   },
+   {
+    "year": 2015,
+    "unknown_persons": 2278,
+    "unknown_share_pct": 6.4198,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 6.4198
+   },
+   {
+    "year": 2016,
+    "unknown_persons": 2504,
+    "unknown_share_pct": 6.6233,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 6.6233
+   },
+   {
+    "year": 2017,
+    "unknown_persons": 1211,
+    "unknown_share_pct": 3.2317,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 3.2317
+   },
+   {
+    "year": 2018,
+    "unknown_persons": 1429,
+    "unknown_share_pct": 3.8795,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 3.8795
+   },
+   {
+    "year": 2019,
+    "unknown_persons": 2394,
+    "unknown_share_pct": 6.5851,
+    "redacted_persons": 0,
+    "unknown_redacted_share_pct": 6.5851
+   },
+   {
+    "year": 2020,
+    "unknown_persons": 3504,
+    "unknown_share_pct": 8.983,
+    "redacted_persons": 343,
+    "unknown_redacted_share_pct": 9.8623
+   },
+   {
+    "year": 2021,
+    "unknown_persons": 4616,
+    "unknown_share_pct": 10.6778,
+    "redacted_persons": 356,
+    "unknown_redacted_share_pct": 11.5013
+   },
+   {
+    "year": 2022,
+    "unknown_persons": 1859,
+    "unknown_share_pct": 4.3515,
+    "redacted_persons": 336,
+    "unknown_redacted_share_pct": 5.138
+   },
+   {
+    "year": 2023,
+    "unknown_persons": 1367,
+    "unknown_share_pct": 3.3321,
+    "redacted_persons": 379,
+    "unknown_redacted_share_pct": 4.2559
+   },
+   {
+    "year": 2024,
+    "unknown_persons": 5304,
+    "unknown_share_pct": 13.512,
+    "redacted_persons": 356,
+    "unknown_redacted_share_pct": 14.4189
+   }
+  ],
+  "state_jump_rule": "consecutive years, both years at least 100 fatalities, absolute change in state unknown share >= 20 percentage points",
+  "jumps_ge_20pp": {
+   "n_state_years": 56,
+   "n_states": 21,
+   "states": [
+    "AL",
+    "CA",
+    "GA",
+    "HI",
+    "IN",
+    "LA",
+    "MA",
+    "MD",
+    "MI",
+    "MN",
+    "NC",
+    "NM",
+    "NV",
+    "NY",
+    "OH",
+    "OK",
+    "PA",
+    "TX",
+    "VA",
+    "WI",
+    "WY"
+   ],
+   "jumps": [
+    {
+     "state_abbr": "HI",
+     "year_from": 2003,
+     "year_to": 2004,
+     "unknown_share_from_pct": 99.25,
+     "unknown_share_to_pct": 3.52,
+     "delta_pp": -95.73,
+     "fatalities_to": 142
+    },
+    {
+     "state_abbr": "MD",
+     "year_from": 2000,
+     "year_to": 2001,
+     "unknown_share_from_pct": 91.67,
+     "unknown_share_to_pct": 3.79,
+     "delta_pp": -87.87,
+     "fatalities_to": 659
+    },
+    {
+     "state_abbr": "TX",
+     "year_from": 2000,
+     "year_to": 2001,
+     "unknown_share_from_pct": 96.93,
+     "unknown_share_to_pct": 12.53,
+     "delta_pp": -84.4,
+     "fatalities_to": 3736
+    },
+    {
+     "state_abbr": "PA",
+     "year_from": 2016,
+     "year_to": 2017,
+     "unknown_share_from_pct": 97.14,
+     "unknown_share_to_pct": 13.28,
+     "delta_pp": -83.86,
+     "fatalities_to": 1137
+    },
+    {
+     "state_abbr": "CA",
+     "year_from": 2023,
+     "year_to": 2024,
+     "unknown_share_from_pct": 4.01,
+     "unknown_share_to_pct": 76.21,
+     "delta_pp": 72.21,
+     "fatalities_to": 3876
+    },
+    {
+     "state_abbr": "WI",
+     "year_from": 2023,
+     "year_to": 2024,
+     "unknown_share_from_pct": 0.17,
+     "unknown_share_to_pct": 69.92,
+     "delta_pp": 69.75,
+     "fatalities_to": 595
+    },
+    {
+     "state_abbr": "HI",
+     "year_from": 2001,
+     "year_to": 2002,
+     "unknown_share_from_pct": 17.14,
+     "unknown_share_to_pct": 81.51,
+     "delta_pp": 64.37,
+     "fatalities_to": 119
+    },
+    {
+     "state_abbr": "TX",
+     "year_from": 2006,
+     "year_to": 2007,
+     "unknown_share_from_pct": 17.22,
+     "unknown_share_to_pct": 80.64,
+     "delta_pp": 63.42,
+     "fatalities_to": 3466
+    },
+    {
+     "state_abbr": "TX",
+     "year_from": 2021,
+     "year_to": 2022,
+     "unknown_share_from_pct": 75.4,
+     "unknown_share_to_pct": 13.72,
+     "delta_pp": -61.68,
+     "fatalities_to": 4408
+    },
+    {
+     "state_abbr": "NY",
+     "year_from": 2004,
+     "year_to": 2005,
+     "unknown_share_from_pct": 97.26,
+     "unknown_share_to_pct": 46.23,
+     "delta_pp": -51.02,
+     "fatalities_to": 1434
+    },
+    {
+     "state_abbr": "AL",
+     "year_from": 2001,
+     "year_to": 2002,
+     "unknown_share_from_pct": 57.21,
+     "unknown_share_to_pct": 6.74,
+     "delta_pp": -50.47,
+     "fatalities_to": 1038
+    },
+    {
+     "state_abbr": "IN",
+     "year_from": 2000,
+     "year_to": 2001,
+     "unknown_share_from_pct": 23.25,
+     "unknown_share_to_pct": 73.27,
+     "delta_pp": 50.02,
+     "fatalities_to": 909
+    },
+    {
+     "state_abbr": "TX",
+     "year_from": 2009,
+     "year_to": 2010,
+     "unknown_share_from_pct": 50.23,
+     "unknown_share_to_pct": 1.46,
+     "delta_pp": -48.77,
+     "fatalities_to": 3023
+    },
+    {
+     "state_abbr": "NY",
+     "year_from": 2003,
+     "year_to": 2004,
+     "unknown_share_from_pct": 48.56,
+     "unknown_share_to_pct": 97.26,
+     "delta_pp": 48.7,
+     "fatalities_to": 1495
+    },
+    {
+     "state_abbr": "VA",
+     "year_from": 2002,
+     "year_to": 2003,
+     "unknown_share_from_pct": 66.08,
+     "unknown_share_to_pct": 18.98,
+     "delta_pp": -47.1,
+     "fatalities_to": 943
+    },
+    {
+     "state_abbr": "NM",
+     "year_from": 2023,
+     "year_to": 2024,
+     "unknown_share_from_pct": 0.0,
+     "unknown_share_to_pct": 45.97,
+     "delta_pp": 45.97,
+     "fatalities_to": 409
+    },
+    {
+     "state_abbr": "TX",
+     "year_from": 2008,
+     "year_to": 2009,
+     "unknown_share_from_pct": 95.45,
+     "unknown_share_to_pct": 50.23,
+     "delta_pp": -45.23,
+     "fatalities_to": 3104
+    },
+    {
+     "state_abbr": "NY",
+     "year_from": 2019,
+     "year_to": 2020,
+     "unknown_share_from_pct": 48.07,
+     "unknown_share_to_pct": 2.87,
+     "delta_pp": -45.2,
+     "fatalities_to": 1045
+    },
+    {
+     "state_abbr": "GA",
+     "year_from": 2013,
+     "year_to": 2014,
+     "unknown_share_from_pct": 65.76,
+     "unknown_share_to_pct": 21.91,
+     "delta_pp": -43.86,
+     "fatalities_to": 1164
+    },
+    {
+     "state_abbr": "LA",
+     "year_from": 2003,
+     "year_to": 2004,
+     "unknown_share_from_pct": 13.62,
+     "unknown_share_to_pct": 57.17,
+     "delta_pp": 43.56,
+     "fatalities_to": 927
+    },
+    {
+     "state_abbr": "PA",
+     "year_from": 2015,
+     "year_to": 2016,
+     "unknown_share_from_pct": 56.0,
+     "unknown_share_to_pct": 97.14,
+     "delta_pp": 41.14,
+     "fatalities_to": 1188
+    },
+    {
+     "state_abbr": "VA",
+     "year_from": 2000,
+     "year_to": 2001,
+     "unknown_share_from_pct": 61.03,
+     "unknown_share_to_pct": 98.29,
+     "delta_pp": 37.26,
+     "fatalities_to": 935
+    },
+    {
+     "state_abbr": "NM",
+     "year_from": 2001,
+     "year_to": 2002,
+     "unknown_share_from_pct": 37.07,
+     "unknown_share_to_pct": 0.45,
+     "delta_pp": -36.62,
+     "fatalities_to": 449
+    },
+    {
+     "state_abbr": "TX",
+     "year_from": 2019,
+     "year_to": 2020,
+     "unknown_share_from_pct": 15.14,
+     "unknown_share_to_pct": 50.28,
+     "delta_pp": 35.14,
+     "fatalities_to": 3876
+    },
+    {
+     "state_abbr": "NY",
+     "year_from": 2018,
+     "year_to": 2019,
+     "unknown_share_from_pct": 13.17,
+     "unknown_share_to_pct": 48.07,
+     "delta_pp": 34.9,
+     "fatalities_to": 934
+    },
+    {
+     "state_abbr": "IN",
+     "year_from": 2008,
+     "year_to": 2009,
+     "unknown_share_from_pct": 0.0,
+     "unknown_share_to_pct": 33.91,
+     "delta_pp": 33.91,
+     "fatalities_to": 693
+    },
+    {
+     "state_abbr": "IN",
+     "year_from": 2009,
+     "year_to": 2010,
+     "unknown_share_from_pct": 33.91,
+     "unknown_share_to_pct": 0.0,
+     "delta_pp": -33.91,
+     "fatalities_to": 754
+    },
+    {
+     "state_abbr": "MN",
+     "year_from": 2005,
+     "year_to": 2006,
+     "unknown_share_from_pct": 39.71,
+     "unknown_share_to_pct": 6.07,
+     "delta_pp": -33.64,
+     "fatalities_to": 494
+    },
+    {
+     "state_abbr": "WY",
+     "year_from": 2005,
+     "year_to": 2006,
+     "unknown_share_from_pct": 32.35,
+     "unknown_share_to_pct": 0.0,
+     "delta_pp": -32.35,
+     "fatalities_to": 195
+    },
+    {
+     "state_abbr": "VA",
+     "year_from": 2001,
+     "year_to": 2002,
+     "unknown_share_from_pct": 98.29,
+     "unknown_share_to_pct": 66.08,
+     "delta_pp": -32.21,
+     "fatalities_to": 914
+    },
+    {
+     "state_abbr": "WY",
+     "year_from": 2004,
+     "year_to": 2005,
+     "unknown_share_from_pct": 0.61,
+     "unknown_share_to_pct": 32.35,
+     "delta_pp": 31.74,
+     "fatalities_to": 170
+    },
+    {
+     "state_abbr": "NV",
+     "year_from": 2004,
+     "year_to": 2005,
+     "unknown_share_from_pct": 30.89,
+     "unknown_share_to_pct": 0.23,
+     "delta_pp": -30.65,
+     "fatalities_to": 427
+    },
+    {
+     "state_abbr": "GA",
+     "year_from": 2009,
+     "year_to": 2010,
+     "unknown_share_from_pct": 5.73,
+     "unknown_share_to_pct": 35.2,
+     "delta_pp": 29.48,
+     "fatalities_to": 1247
+    },
+    {
+     "state_abbr": "LA",
+     "year_from": 2009,
+     "year_to": 2010,
+     "unknown_share_from_pct": 81.8,
+     "unknown_share_to_pct": 53.26,
+     "delta_pp": -28.54,
+     "fatalities_to": 721
+    },
+    {
+     "state_abbr": "PA",
+     "year_from": 2022,
+     "year_to": 2023,
+     "unknown_share_from_pct": 38.68,
+     "unknown_share_to_pct": 10.98,
+     "delta_pp": -27.69,
+     "fatalities_to": 1211
+    },
+    {
+     "state_abbr": "IN",
+     "year_from": 2002,
+     "year_to": 2003,
+     "unknown_share_from_pct": 49.12,
+     "unknown_share_to_pct": 21.73,
+     "delta_pp": -27.39,
+     "fatalities_to": 833
+    },
+    {
+     "state_abbr": "NC",
+     "year_from": 2019,
+     "year_to": 2020,
+     "unknown_share_from_pct": 0.34,
+     "unknown_share_to_pct": 27.57,
+     "delta_pp": 27.23,
+     "fatalities_to": 1538
+    },
+    {
+     "state_abbr": "LA",
+     "year_from": 2013,
+     "year_to": 2014,
+     "unknown_share_from_pct": 28.02,
+     "unknown_share_to_pct": 0.81,
+     "delta_pp": -27.21,
+     "fatalities_to": 740
+    },
+    {
+     "state_abbr": "NC",
+     "year_from": 2020,
+     "year_to": 2021,
+     "unknown_share_from_pct": 27.57,
+     "unknown_share_to_pct": 2.24,
+     "delta_pp": -25.32,
+     "fatalities_to": 1693
+    },
+    {
+     "state_abbr": "PA",
+     "year_from": 2014,
+     "year_to": 2015,
+     "unknown_share_from_pct": 30.71,
+     "unknown_share_to_pct": 56.0,
+     "delta_pp": 25.29,
+     "fatalities_to": 1200
+    },
+    {
+     "state_abbr": "TX",
+     "year_from": 2020,
+     "year_to": 2021,
+     "unknown_share_from_pct": 50.28,
+     "unknown_share_to_pct": 75.4,
+     "delta_pp": 25.12,
+     "fatalities_to": 4500
+    },
+    {
+     "state_abbr": "NV",
+     "year_from": 2003,
+     "year_to": 2004,
+     "unknown_share_from_pct": 6.25,
+     "unknown_share_to_pct": 30.89,
+     "delta_pp": 24.64,
+     "fatalities_to": 395
+    },
+    {
+     "state_abbr": "MA",
+     "year_from": 2009,
+     "year_to": 2010,
+     "unknown_share_from_pct": 35.0,
+     "unknown_share_to_pct": 10.37,
+     "delta_pp": -24.63,
+     "fatalities_to": 347
+    },
+    {
+     "state_abbr": "LA",
+     "year_from": 2004,
+     "year_to": 2005,
+     "unknown_share_from_pct": 57.17,
+     "unknown_share_to_pct": 81.62,
+     "delta_pp": 24.45,
+     "fatalities_to": 963
+    },
+    {
+     "state_abbr": "MI",
+     "year_from": 2012,
+     "year_to": 2013,
+     "unknown_share_from_pct": 30.53,
+     "unknown_share_to_pct": 6.12,
+     "delta_pp": -24.41,
+     "fatalities_to": 947
+    },
+    {
+     "state_abbr": "IN",
+     "year_from": 2001,
+     "year_to": 2002,
+     "unknown_share_from_pct": 73.27,
+     "unknown_share_to_pct": 49.12,
+     "delta_pp": -24.15,
+     "fatalities_to": 792
+    },
+    {
+     "state_abbr": "IN",
+     "year_from": 2013,
+     "year_to": 2014,
+     "unknown_share_from_pct": 1.4,
+     "unknown_share_to_pct": 25.5,
+     "delta_pp": 24.1,
+     "fatalities_to": 745
+    },
+    {
+     "state_abbr": "OK",
+     "year_from": 2023,
+     "year_to": 2024,
+     "unknown_share_from_pct": 0.7,
+     "unknown_share_to_pct": 24.5,
+     "delta_pp": 23.79,
+     "fatalities_to": 645
+    },
+    {
+     "state_abbr": "AL",
+     "year_from": 2000,
+     "year_to": 2001,
+     "unknown_share_from_pct": 33.43,
+     "unknown_share_to_pct": 57.21,
+     "delta_pp": 23.78,
+     "fatalities_to": 991
+    },
+    {
+     "state_abbr": "MD",
+     "year_from": 2002,
+     "year_to": 2003,
+     "unknown_share_from_pct": 0.0,
+     "unknown_share_to_pct": 23.08,
+     "delta_pp": 23.08,
+     "fatalities_to": 650
+    },
+    {
+     "state_abbr": "LA",
+     "year_from": 2011,
+     "year_to": 2012,
+     "unknown_share_from_pct": 63.68,
+     "unknown_share_to_pct": 40.8,
+     "delta_pp": -22.87,
+     "fatalities_to": 723
+    },
+    {
+     "state_abbr": "PA",
+     "year_from": 2020,
+     "year_to": 2021,
+     "unknown_share_from_pct": 10.36,
+     "unknown_share_to_pct": 32.93,
+     "delta_pp": 22.56,
+     "fatalities_to": 1230
+    },
+    {
+     "state_abbr": "IN",
+     "year_from": 2014,
+     "year_to": 2015,
+     "unknown_share_from_pct": 25.5,
+     "unknown_share_to_pct": 3.55,
+     "delta_pp": -21.95,
+     "fatalities_to": 817
+    },
+    {
+     "state_abbr": "OH",
+     "year_from": 2006,
+     "year_to": 2007,
+     "unknown_share_from_pct": 21.81,
+     "unknown_share_to_pct": 0.0,
+     "delta_pp": -21.81,
+     "fatalities_to": 1255
+    },
+    {
+     "state_abbr": "GA",
+     "year_from": 2010,
+     "year_to": 2011,
+     "unknown_share_from_pct": 35.2,
+     "unknown_share_to_pct": 56.69,
+     "delta_pp": 21.48,
+     "fatalities_to": 1226
+    },
+    {
+     "state_abbr": "MA",
+     "year_from": 2008,
+     "year_to": 2009,
+     "unknown_share_from_pct": 14.01,
+     "unknown_share_to_pct": 35.0,
+     "delta_pp": 20.99,
+     "fatalities_to": 340
+    }
+   ]
+  },
+  "jumps_unknown_redacted_ge_20pp": {
+   "n_state_years": 57,
+   "n_states": 22,
+   "states": [
+    "AL",
+    "CA",
+    "GA",
+    "HI",
+    "IA",
+    "IN",
+    "LA",
+    "MA",
+    "MD",
+    "MI",
+    "MN",
+    "NC",
+    "NM",
+    "NV",
+    "NY",
+    "OH",
+    "OK",
+    "PA",
+    "TX",
+    "VA",
+    "WI",
+    "WY"
+   ]
+  },
+  "high_unknown_cells": {
+   "definition": "state-year cells with at least 100 fatalities",
+   "cells_ge_100": 1164,
+   "unknown_ge_20pct": 82,
+   "unknown_ge_50pct": 31,
+   "unknown_ge_80pct": 14,
+   "states_with_any_ge_50pct": 12
+  },
+  "state_25y_unknown": {
+   "top15": [
+    {
+     "state_abbr": "LA",
+     "fatalities": 20959,
+     "wi1_persons": 547,
+     "unknown_persons": 6379,
+     "unknown_share_pct": 30.44
+    },
+    {
+     "state_abbr": "TX",
+     "fatalities": 91997,
+     "wi1_persons": 2096,
+     "unknown_persons": 24490,
+     "unknown_share_pct": 26.62
+    },
+    {
+     "state_abbr": "NY",
+     "fatalities": 30635,
+     "wi1_persons": 457,
+     "unknown_persons": 7557,
+     "unknown_share_pct": 24.67
+    },
+    {
+     "state_abbr": "VA",
+     "fatalities": 21549,
+     "wi1_persons": 582,
+     "unknown_persons": 3711,
+     "unknown_share_pct": 17.22
+    },
+    {
+     "state_abbr": "GA",
+     "fatalities": 37609,
+     "wi1_persons": 1158,
+     "unknown_persons": 5761,
+     "unknown_share_pct": 15.32
+    },
+    {
+     "state_abbr": "PA",
+     "fatalities": 33064,
+     "wi1_persons": 669,
+     "unknown_persons": 4541,
+     "unknown_share_pct": 13.73
+    },
+    {
+     "state_abbr": "IN",
+     "fatalities": 21206,
+     "wi1_persons": 737,
+     "unknown_persons": 2529,
+     "unknown_share_pct": 11.93
+    },
+    {
+     "state_abbr": "MD",
+     "fatalities": 14168,
+     "wi1_persons": 249,
+     "unknown_persons": 1602,
+     "unknown_share_pct": 11.31
+    },
+    {
+     "state_abbr": "TN",
+     "fatalities": 28579,
+     "wi1_persons": 636,
+     "unknown_persons": 3185,
+     "unknown_share_pct": 11.14
+    },
+    {
+     "state_abbr": "HI",
+     "fatalities": 2891,
+     "wi1_persons": 40,
+     "unknown_persons": 281,
+     "unknown_share_pct": 9.72
+    },
+    {
+     "state_abbr": "OK",
+     "fatalities": 17522,
+     "wi1_persons": 745,
+     "unknown_persons": 1514,
+     "unknown_share_pct": 8.64
+    },
+    {
+     "state_abbr": "MN",
+     "fatalities": 11544,
+     "wi1_persons": 304,
+     "unknown_persons": 897,
+     "unknown_share_pct": 7.77
+    },
+    {
+     "state_abbr": "NM",
+     "fatalities": 10275,
+     "wi1_persons": 438,
+     "unknown_persons": 722,
+     "unknown_share_pct": 7.03
+    },
+    {
+     "state_abbr": "CA",
+     "fatalities": 93646,
+     "wi1_persons": 1735,
+     "unknown_persons": 6480,
+     "unknown_share_pct": 6.92
+    },
+    {
+     "state_abbr": "OH",
+     "fatalities": 29861,
+     "wi1_persons": 761,
+     "unknown_persons": 2010,
+     "unknown_share_pct": 6.73
+    }
+   ],
+   "min_pct": 0.03,
+   "median_pct": 2.28,
+   "max_pct": 30.44,
+   "top5_states": [
+    "LA",
+    "TX",
+    "NY",
+    "VA",
+    "GA"
+   ]
+  },
+  "state_2024_top_unknown": [
+   {
+    "state_abbr": "CA",
+    "all_fatalities": 3876,
+    "wi1_persons": 6,
+    "unknown_persons": 2954,
+    "unknown_share_pct": 76.2126
+   },
+   {
+    "state_abbr": "TX",
+    "all_fatalities": 4160,
+    "wi1_persons": 95,
+    "unknown_persons": 796,
+    "unknown_share_pct": 19.1346
+   },
+   {
+    "state_abbr": "WI",
+    "all_fatalities": 595,
+    "wi1_persons": 5,
+    "unknown_persons": 416,
+    "unknown_share_pct": 69.916
+   },
+   {
+    "state_abbr": "NM",
+    "all_fatalities": 409,
+    "wi1_persons": 9,
+    "unknown_persons": 188,
+    "unknown_share_pct": 45.9658
+   },
+   {
+    "state_abbr": "MD",
+    "all_fatalities": 578,
+    "wi1_persons": 16,
+    "unknown_persons": 164,
+    "unknown_share_pct": 28.3737
+   },
+   {
+    "state_abbr": "OK",
+    "all_fatalities": 645,
+    "wi1_persons": 16,
+    "unknown_persons": 158,
+    "unknown_share_pct": 24.4961
+   },
+   {
+    "state_abbr": "PA",
+    "all_fatalities": 1127,
+    "wi1_persons": 26,
+    "unknown_persons": 148,
+    "unknown_share_pct": 13.1322
+   },
+   {
+    "state_abbr": "LA",
+    "all_fatalities": 752,
+    "wi1_persons": 20,
+    "unknown_persons": 82,
+    "unknown_share_pct": 10.9043
+   },
+   {
+    "state_abbr": "VA",
+    "all_fatalities": 917,
+    "wi1_persons": 10,
+    "unknown_persons": 71,
+    "unknown_share_pct": 7.7426
+   },
+   {
+    "state_abbr": "IL",
+    "all_fatalities": 1177,
+    "wi1_persons": 26,
+    "unknown_persons": 49,
+    "unknown_share_pct": 4.1631
+   }
+  ],
+  "unstable_states_definition": "states with at least one qualifying unknown-share jump (>=20pp, both years >=100 fatalities)",
+  "unstable_states": [
+   "AL",
+   "CA",
+   "GA",
+   "HI",
+   "IN",
+   "LA",
+   "MA",
+   "MD",
+   "MI",
+   "MN",
+   "NC",
+   "NM",
+   "NV",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "TX",
+   "VA",
+   "WI",
+   "WY"
+  ],
+  "anomaly_2002_fl": {
+   "note": "one fatal record with WORK_INJ=8 (Not Applicable (Not A Fatality)) in Florida 2002, kept as separate category and excluded from codes 0/1/7/9",
+   "record": {
+    "year": 2002,
+    "STATE": "22",
+    "ST_CASE": "220114",
+    "PER_NO": "2",
+    "PER_TYP": "2",
+    "INJ_SEV": "4",
+    "WORK_INJ": "8"
+   }
+  }
+ },
+ "composition": {
+  "overall_25y": [
+   {
+    "group": "driver",
+    "deaths": 19185,
+    "share_pct": 79.6,
+    "wilson_low_pct": 79.09,
+    "wilson_high_pct": 80.1
+   },
+   {
+    "group": "passenger",
+    "deaths": 2025,
+    "share_pct": 8.4,
+    "wilson_low_pct": 8.06,
+    "wilson_high_pct": 8.76
+   },
+   {
+    "group": "pedestrian",
+    "deaths": 2669,
+    "share_pct": 11.07,
+    "wilson_low_pct": 10.68,
+    "wilson_high_pct": 11.48
+   },
+   {
+    "group": "bicyclist",
+    "deaths": 42,
+    "share_pct": 0.17,
+    "wilson_low_pct": 0.13,
+    "wilson_high_pct": 0.24
+   },
+   {
+    "group": "other_nonmotorist",
+    "deaths": 25,
+    "share_pct": 0.1,
+    "wilson_low_pct": 0.07,
+    "wilson_high_pct": 0.15
+   },
+   {
+    "group": "other_unknown",
+    "deaths": 156,
+    "share_pct": 0.65,
+    "wilson_low_pct": 0.55,
+    "wilson_high_pct": 0.76
+   }
+  ],
+  "year_2024": [
+   {
+    "group": "driver",
+    "deaths": 653,
+    "share_pct": 76.2,
+    "wilson_low_pct": 73.23,
+    "wilson_high_pct": 78.93
+   },
+   {
+    "group": "passenger",
+    "deaths": 68,
+    "share_pct": 7.93,
+    "wilson_low_pct": 6.31,
+    "wilson_high_pct": 9.94
+   },
+   {
+    "group": "pedestrian",
+    "deaths": 125,
+    "share_pct": 14.59,
+    "wilson_low_pct": 12.38,
+    "wilson_high_pct": 17.11
+   },
+   {
+    "group": "bicyclist",
+    "deaths": 1,
+    "share_pct": 0.12,
+    "wilson_low_pct": 0.02,
+    "wilson_high_pct": 0.66
+   },
+   {
+    "group": "other_nonmotorist",
+    "deaths": 0,
+    "share_pct": 0.0,
+    "wilson_low_pct": 0.0,
+    "wilson_high_pct": 0.45
+   },
+   {
+    "group": "other_unknown",
+    "deaths": 10,
+    "share_pct": 1.17,
+    "wilson_low_pct": 0.64,
+    "wilson_high_pct": 2.13
+   }
+  ],
+  "periods": {
+   "2000_2009": {
+    "total": 10347,
+    "counts": {
+     "driver": 8245,
+     "passenger": 983,
+     "pedestrian": 1024,
+     "bicyclist": 17,
+     "other_nonmotorist": 14,
+     "other_unknown": 64
+    },
+    "shares_pct": {
+     "driver": 79.68,
+     "passenger": 9.5,
+     "pedestrian": 9.9,
+     "bicyclist": 0.16,
+     "other_nonmotorist": 0.14,
+     "other_unknown": 0.62
+    }
+   },
+   "2010_2019": {
+    "total": 9213,
+    "counts": {
+     "driver": 7336,
+     "passenger": 705,
+     "pedestrian": 1080,
+     "bicyclist": 21,
+     "other_nonmotorist": 10,
+     "other_unknown": 61
+    },
+    "shares_pct": {
+     "driver": 79.63,
+     "passenger": 7.65,
+     "pedestrian": 11.72,
+     "bicyclist": 0.23,
+     "other_nonmotorist": 0.11,
+     "other_unknown": 0.66
+    }
+   },
+   "2020_2024": {
+    "total": 4542,
+    "counts": {
+     "driver": 3604,
+     "passenger": 337,
+     "pedestrian": 565,
+     "bicyclist": 4,
+     "other_nonmotorist": 1,
+     "other_unknown": 31
+    },
+    "shares_pct": {
+     "driver": 79.35,
+     "passenger": 7.42,
+     "pedestrian": 12.44,
+     "bicyclist": 0.09,
+     "other_nonmotorist": 0.02,
+     "other_unknown": 0.68
+    }
+   }
+  },
+  "period_chi_square": {
+   "three_by_six": {
+    "chi2": 58.092,
+    "df": 10,
+    "p": 8.306257251198732e-09,
+    "cramers_v": 0.0347,
+    "min_expected": 4.71,
+    "cells_expected_lt5": 1
+   },
+   "three_by_four_collapsed": {
+    "chi2": 51.789,
+    "df": 6,
+    "p": 2.0561512546115027e-09,
+    "cramers_v": 0.0328,
+    "min_expected": 42.02,
+    "cells_expected_lt5": 0
+   }
+  },
+  "pedestrian_trends": {
+   "loglin_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 25,
+    "annual_pct": 0.457,
+    "ci_low": -0.316,
+    "ci_high": 1.237,
+    "beta": 0.00456,
+    "se": 0.00394,
+    "r2": 0.0384,
+    "p": 0.24704
+   },
+   "loglin_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 1.38,
+    "ci_low": -0.557,
+    "ci_high": 3.356,
+    "beta": 0.01371,
+    "se": 0.00985,
+    "r2": 0.1519,
+    "p": 0.16383
+   },
+   "qpoisson_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 25,
+    "irr": 1.0043,
+    "ci_low": 0.9952,
+    "ci_high": 1.0135,
+    "p": 0.35201,
+    "pearson_dispersion": 2.984
+   },
+   "qpoisson_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "irr": 1.0124,
+    "ci_low": 0.995,
+    "ci_high": 1.0301,
+    "p": 0.16435,
+    "pearson_dispersion": 2.405
+   }
+  },
+  "driver_share_trend": {
+   "linear_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 25,
+    "slope_pp_per_year": -0.0279,
+    "ci_low": -0.1267,
+    "ci_high": 0.0709,
+    "r2": 0.0134,
+    "p": 0.58002
+   },
+   "linear_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "slope_pp_per_year": -0.1487,
+    "ci_low": -0.3464,
+    "ci_high": 0.049,
+    "r2": 0.1638,
+    "p": 0.14036
+   }
+  },
+  "sex_25y": {
+   "female": {
+    "deaths": 1838,
+    "share_pct": 7.63
+   },
+   "male": {
+    "deaths": 22251,
+    "share_pct": 92.32
+   },
+   "unknown": {
+    "deaths": 13,
+    "share_pct": 0.05
+   }
+  },
+  "age_25y": {
+   "0-15": {
+    "deaths": 60,
+    "share_pct": 0.25
+   },
+   "16-24": {
+    "deaths": 1840,
+    "share_pct": 7.63
+   },
+   "25-34": {
+    "deaths": 3990,
+    "share_pct": 16.55
+   },
+   "35-44": {
+    "deaths": 5074,
+    "share_pct": 21.05
+   },
+   "45-54": {
+    "deaths": 5705,
+    "share_pct": 23.67
+   },
+   "55-64": {
+    "deaths": 4881,
+    "share_pct": 20.25
+   },
+   "65-74": {
+    "deaths": 1900,
+    "share_pct": 7.88
+   },
+   "75+": {
+    "deaths": 641,
+    "share_pct": 2.66
+   },
+   "unknown": {
+    "deaths": 11,
+    "share_pct": 0.05
+   }
+  },
+  "sex_2024": {
+   "male": {
+    "deaths": 784,
+    "share_pct": 91.48
+   },
+   "female": {
+    "deaths": 72,
+    "share_pct": 8.4
+   },
+   "unknown": {
+    "deaths": 1,
+    "share_pct": 0.12
+   }
+  },
+  "age_2024": {
+   "0-15": {
+    "deaths": 1,
+    "share_pct": 0.12
+   },
+   "16-24": {
+    "deaths": 56,
+    "share_pct": 6.53
+   },
+   "25-34": {
+    "deaths": 136,
+    "share_pct": 15.87
+   },
+   "35-44": {
+    "deaths": 166,
+    "share_pct": 19.37
+   },
+   "45-54": {
+    "deaths": 156,
+    "share_pct": 18.2
+   },
+   "55-64": {
+    "deaths": 200,
+    "share_pct": 23.34
+   },
+   "65-74": {
+    "deaths": 105,
+    "share_pct": 12.25
+   },
+   "75+": {
+    "deaths": 35,
+    "share_pct": 4.08
+   },
+   "unknown": {
+    "deaths": 2,
+    "share_pct": 0.23
+   }
+  }
+ },
+ "geography_2015_2024": {
+  "func_sys": {
+   "total_wi1_crashes": 9003,
+   "total_all_crashes": 358460,
+   "by_code_2015_2024": [
+    {
+     "code": "1",
+     "label": "Interstate",
+     "wi1_crashes": 2998,
+     "wi1_share_pct": 33.3,
+     "wi1_wilson_low_pct": 32.33,
+     "wi1_wilson_high_pct": 34.28,
+     "all_crashes": 44809,
+     "all_share_pct": 12.5
+    },
+    {
+     "code": "2",
+     "label": "Other Freeways and Expressways",
+     "wi1_crashes": 442,
+     "wi1_share_pct": 4.91,
+     "wi1_wilson_low_pct": 4.48,
+     "wi1_wilson_high_pct": 5.38,
+     "all_crashes": 15797,
+     "all_share_pct": 4.41
+    },
+    {
+     "code": "3",
+     "label": "Other Principal Arterial",
+     "wi1_crashes": 2024,
+     "wi1_share_pct": 22.48,
+     "wi1_wilson_low_pct": 21.63,
+     "wi1_wilson_high_pct": 23.36,
+     "all_crashes": 106218,
+     "all_share_pct": 29.63
+    },
+    {
+     "code": "4",
+     "label": "Minor Arterial",
+     "wi1_crashes": 1312,
+     "wi1_share_pct": 14.57,
+     "wi1_wilson_low_pct": 13.86,
+     "wi1_wilson_high_pct": 15.32,
+     "all_crashes": 78624,
+     "all_share_pct": 21.93
+    },
+    {
+     "code": "5",
+     "label": "Major Collector",
+     "wi1_crashes": 1200,
+     "wi1_share_pct": 13.33,
+     "wi1_wilson_low_pct": 12.64,
+     "wi1_wilson_high_pct": 14.05,
+     "all_crashes": 55313,
+     "all_share_pct": 15.43
+    },
+    {
+     "code": "6",
+     "label": "Minor Collector",
+     "wi1_crashes": 247,
+     "wi1_share_pct": 2.74,
+     "wi1_wilson_low_pct": 2.43,
+     "wi1_wilson_high_pct": 3.1,
+     "all_crashes": 12241,
+     "all_share_pct": 3.41
+    },
+    {
+     "code": "7",
+     "label": "Local",
+     "wi1_crashes": 732,
+     "wi1_share_pct": 8.13,
+     "wi1_wilson_low_pct": 7.58,
+     "wi1_wilson_high_pct": 8.71,
+     "all_crashes": 43490,
+     "all_share_pct": 12.13
+    },
+    {
+     "code": "96",
+     "label": "Trafficway Not in State Inventory",
+     "wi1_crashes": 29,
+     "wi1_share_pct": 0.32,
+     "wi1_wilson_low_pct": 0.22,
+     "wi1_wilson_high_pct": 0.46,
+     "all_crashes": 953,
+     "all_share_pct": 0.27
+    },
+    {
+     "code": "98",
+     "label": "Not Reported",
+     "wi1_crashes": 16,
+     "wi1_share_pct": 0.18,
+     "wi1_wilson_low_pct": 0.11,
+     "wi1_wilson_high_pct": 0.29,
+     "all_crashes": 630,
+     "all_share_pct": 0.18
+    },
+    {
+     "code": "99",
+     "label": "Unknown",
+     "wi1_crashes": 3,
+     "wi1_share_pct": 0.03,
+     "wi1_wilson_low_pct": 0.01,
+     "wi1_wilson_high_pct": 0.1,
+     "all_crashes": 385,
+     "all_share_pct": 0.11
+    }
+   ],
+   "chi_square_wi1_vs_all": {
+    "chi2": 3455.985,
+    "df": 9,
+    "p": 0.0,
+    "cramers_v": 0.097,
+    "min_expected": 9.51,
+    "cells_expected_lt5": 0
+   },
+   "year_2024": {
+    "total_wi1_crashes": 810,
+    "total_all_crashes": 36297,
+    "by_code": [
+     {
+      "code": "1",
+      "label": "Interstate",
+      "wi1_crashes": 253,
+      "wi1_share_pct": 31.23,
+      "all_crashes": 4395,
+      "all_share_pct": 12.11
+     },
+     {
+      "code": "2",
+      "label": "Other Freeways and Expressways",
+      "wi1_crashes": 35,
+      "wi1_share_pct": 4.32,
+      "all_crashes": 1442,
+      "all_share_pct": 3.97
+     },
+     {
+      "code": "3",
+      "label": "Other Principal Arterial",
+      "wi1_crashes": 183,
+      "wi1_share_pct": 22.59,
+      "all_crashes": 10893,
+      "all_share_pct": 30.01
+     },
+     {
+      "code": "4",
+      "label": "Minor Arterial",
+      "wi1_crashes": 129,
+      "wi1_share_pct": 15.93,
+      "all_crashes": 8427,
+      "all_share_pct": 23.22
+     },
+     {
+      "code": "5",
+      "label": "Major Collector",
+      "wi1_crashes": 112,
+      "wi1_share_pct": 13.83,
+      "all_crashes": 5821,
+      "all_share_pct": 16.04
+     },
+     {
+      "code": "6",
+      "label": "Minor Collector",
+      "wi1_crashes": 29,
+      "wi1_share_pct": 3.58,
+      "all_crashes": 1199,
+      "all_share_pct": 3.3
+     },
+     {
+      "code": "7",
+      "label": "Local",
+      "wi1_crashes": 60,
+      "wi1_share_pct": 7.41,
+      "all_crashes": 3764,
+      "all_share_pct": 10.37
+     },
+     {
+      "code": "96",
+      "label": "Trafficway Not in State Inventory",
+      "wi1_crashes": 4,
+      "wi1_share_pct": 0.49,
+      "all_crashes": 127,
+      "all_share_pct": 0.35
+     },
+     {
+      "code": "98",
+      "label": "Not Reported",
+      "wi1_crashes": 5,
+      "wi1_share_pct": 0.62,
+      "all_crashes": 213,
+      "all_share_pct": 0.59
+     },
+     {
+      "code": "99",
+      "label": "Unknown",
+      "wi1_crashes": 0,
+      "wi1_share_pct": 0.0,
+      "all_crashes": 16,
+      "all_share_pct": 0.04
+     }
+    ]
+   }
+  },
+  "rur_urb": {
+   "total_wi1_crashes": 9003,
+   "total_all_crashes": 358460,
+   "by_code_2015_2024": [
+    {
+     "code": "1",
+     "label": "Rural",
+     "wi1_crashes": 5818,
+     "wi1_share_pct": 64.62,
+     "wi1_wilson_low_pct": 63.63,
+     "wi1_wilson_high_pct": 65.6,
+     "all_crashes": 152547,
+     "all_share_pct": 42.56
+    },
+    {
+     "code": "2",
+     "label": "Urban",
+     "wi1_crashes": 3149,
+     "wi1_share_pct": 34.98,
+     "wi1_wilson_low_pct": 34.0,
+     "wi1_wilson_high_pct": 35.97,
+     "all_crashes": 204387,
+     "all_share_pct": 57.02
+    },
+    {
+     "code": "6",
+     "label": "Trafficway Not in State Inventory",
+     "wi1_crashes": 29,
+     "wi1_share_pct": 0.32,
+     "wi1_wilson_low_pct": 0.22,
+     "wi1_wilson_high_pct": 0.46,
+     "all_crashes": 953,
+     "all_share_pct": 0.27
+    },
+    {
+     "code": "8",
+     "label": "Not Reported",
+     "wi1_crashes": 5,
+     "wi1_share_pct": 0.06,
+     "wi1_wilson_low_pct": 0.02,
+     "wi1_wilson_high_pct": 0.13,
+     "all_crashes": 250,
+     "all_share_pct": 0.07
+    },
+    {
+     "code": "9",
+     "label": "Unknown",
+     "wi1_crashes": 2,
+     "wi1_share_pct": 0.02,
+     "wi1_wilson_low_pct": 0.01,
+     "wi1_wilson_high_pct": 0.08,
+     "all_crashes": 323,
+     "all_share_pct": 0.09
+    }
+   ],
+   "chi_square_wi1_vs_all": {
+    "chi2": 1753.597,
+    "df": 4,
+    "p": 0.0,
+    "cramers_v": 0.0691,
+    "min_expected": 6.25,
+    "cells_expected_lt5": 0
+   },
+   "year_2024": {
+    "total_wi1_crashes": 810,
+    "total_all_crashes": 36297,
+    "by_code": [
+     {
+      "code": "1",
+      "label": "Rural",
+      "wi1_crashes": 517,
+      "wi1_share_pct": 63.83,
+      "all_crashes": 14442,
+      "all_share_pct": 39.79
+     },
+     {
+      "code": "2",
+      "label": "Urban",
+      "wi1_crashes": 285,
+      "wi1_share_pct": 35.19,
+      "all_crashes": 21527,
+      "all_share_pct": 59.31
+     },
+     {
+      "code": "6",
+      "label": "Trafficway Not in State Inventory",
+      "wi1_crashes": 4,
+      "wi1_share_pct": 0.49,
+      "all_crashes": 127,
+      "all_share_pct": 0.35
+     },
+     {
+      "code": "8",
+      "label": "Not Reported",
+      "wi1_crashes": 3,
+      "wi1_share_pct": 0.37,
+      "all_crashes": 148,
+      "all_share_pct": 0.41
+     },
+     {
+      "code": "9",
+      "label": "Unknown",
+      "wi1_crashes": 1,
+      "wi1_share_pct": 0.12,
+      "all_crashes": 53,
+      "all_share_pct": 0.15
+     }
+    ]
+   }
+  },
+  "light_cond": {
+   "total_wi1_crashes": 9003,
+   "total_all_crashes": 358460,
+   "by_code_2015_2024": [
+    {
+     "code": "1",
+     "label": "Daylight",
+     "wi1_crashes": 5658,
+     "wi1_share_pct": 62.85,
+     "wi1_wilson_low_pct": 61.84,
+     "wi1_wilson_high_pct": 63.84,
+     "all_crashes": 165405,
+     "all_share_pct": 46.14
+    },
+    {
+     "code": "2",
+     "label": "Dark - Not Lighted",
+     "wi1_crashes": 2130,
+     "wi1_share_pct": 23.66,
+     "wi1_wilson_low_pct": 22.79,
+     "wi1_wilson_high_pct": 24.55,
+     "all_crashes": 97851,
+     "all_share_pct": 27.3
+    },
+    {
+     "code": "3",
+     "label": "Dark - Lighted",
+     "wi1_crashes": 738,
+     "wi1_share_pct": 8.2,
+     "wi1_wilson_low_pct": 7.65,
+     "wi1_wilson_high_pct": 8.78,
+     "all_crashes": 74236,
+     "all_share_pct": 20.71
+    },
+    {
+     "code": "4",
+     "label": "Dawn",
+     "wi1_crashes": 287,
+     "wi1_share_pct": 3.19,
+     "wi1_wilson_low_pct": 2.84,
+     "wi1_wilson_high_pct": 3.57,
+     "all_crashes": 6715,
+     "all_share_pct": 1.87
+    },
+    {
+     "code": "5",
+     "label": "Dusk",
+     "wi1_crashes": 132,
+     "wi1_share_pct": 1.47,
+     "wi1_wilson_low_pct": 1.24,
+     "wi1_wilson_high_pct": 1.74,
+     "all_crashes": 8717,
+     "all_share_pct": 2.43
+    },
+    {
+     "code": "6",
+     "label": "Dark - Unknown Lighting",
+     "wi1_crashes": 35,
+     "wi1_share_pct": 0.39,
+     "wi1_wilson_low_pct": 0.28,
+     "wi1_wilson_high_pct": 0.54,
+     "all_crashes": 3254,
+     "all_share_pct": 0.91
+    },
+    {
+     "code": "7",
+     "label": "Other",
+     "wi1_crashes": 1,
+     "wi1_share_pct": 0.01,
+     "wi1_wilson_low_pct": 0.0,
+     "wi1_wilson_high_pct": 0.06,
+     "all_crashes": 166,
+     "all_share_pct": 0.05
+    },
+    {
+     "code": "8",
+     "label": "Not Reported",
+     "wi1_crashes": 4,
+     "wi1_share_pct": 0.04,
+     "wi1_wilson_low_pct": 0.02,
+     "wi1_wilson_high_pct": 0.11,
+     "all_crashes": 564,
+     "all_share_pct": 0.16
+    },
+    {
+     "code": "9",
+     "label": "Reported as Unknown",
+     "wi1_crashes": 18,
+     "wi1_share_pct": 0.2,
+     "wi1_wilson_low_pct": 0.13,
+     "wi1_wilson_high_pct": 0.32,
+     "all_crashes": 1552,
+     "all_share_pct": 0.43
+    }
+   ],
+   "chi_square_wi1_vs_all": {
+    "chi2": 1403.83,
+    "df": 8,
+    "p": 8.409918878831982e-298,
+    "cramers_v": 0.0618,
+    "min_expected": 4.09,
+    "cells_expected_lt5": 1
+   },
+   "year_2024": {
+    "total_wi1_crashes": 810,
+    "total_all_crashes": 36297,
+    "by_code": [
+     {
+      "code": "1",
+      "label": "Daylight",
+      "wi1_crashes": 524,
+      "wi1_share_pct": 64.69,
+      "all_crashes": 16386,
+      "all_share_pct": 45.14
+     },
+     {
+      "code": "2",
+      "label": "Dark - Not Lighted",
+      "wi1_crashes": 186,
+      "wi1_share_pct": 22.96,
+      "all_crashes": 9623,
+      "all_share_pct": 26.51
+     },
+     {
+      "code": "3",
+      "label": "Dark - Lighted",
+      "wi1_crashes": 59,
+      "wi1_share_pct": 7.28,
+      "all_crashes": 7990,
+      "all_share_pct": 22.01
+     },
+     {
+      "code": "4",
+      "label": "Dawn",
+      "wi1_crashes": 19,
+      "wi1_share_pct": 2.35,
+      "all_crashes": 649,
+      "all_share_pct": 1.79
+     },
+     {
+      "code": "5",
+      "label": "Dusk",
+      "wi1_crashes": 15,
+      "wi1_share_pct": 1.85,
+      "all_crashes": 941,
+      "all_share_pct": 2.59
+     },
+     {
+      "code": "6",
+      "label": "Dark - Unknown Lighting",
+      "wi1_crashes": 3,
+      "wi1_share_pct": 0.37,
+      "all_crashes": 453,
+      "all_share_pct": 1.25
+     },
+     {
+      "code": "7",
+      "label": "Other",
+      "wi1_crashes": 0,
+      "wi1_share_pct": 0.0,
+      "all_crashes": 15,
+      "all_share_pct": 0.04
+     },
+     {
+      "code": "8",
+      "label": "Not Reported",
+      "wi1_crashes": 0,
+      "wi1_share_pct": 0.0,
+      "all_crashes": 95,
+      "all_share_pct": 0.26
+     },
+     {
+      "code": "9",
+      "label": "Reported as Unknown",
+      "wi1_crashes": 4,
+      "wi1_share_pct": 0.49,
+      "all_crashes": 145,
+      "all_share_pct": 0.4
+     }
+    ]
+   }
+  }
+ },
+ "sensitivity": {
+  "exclude_2020_2021": {
+   "label": "exclude 2020-2021",
+   "note": "drop pandemic years",
+   "years_used": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2022,
+    2023,
+    2024
+   ],
+   "loglin_full_period": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 23,
+    "annual_pct": -0.639,
+    "ci_low": -1.153,
+    "ci_high": -0.122,
+    "beta": -0.00641,
+    "se": 0.00265,
+    "r2": 0.116,
+    "p": 0.0154
+   },
+   "loglin_mar_full_period": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 23,
+    "annual_pct": -0.9,
+    "ci_low": -1.424,
+    "ci_high": -0.373,
+    "beta": -0.00904,
+    "se": 0.0027,
+    "r2": 0.201,
+    "p": 0.00083
+   },
+   "loglin_since_2010": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 13,
+    "annual_pct": 1.001,
+    "ci_low": -0.231,
+    "ci_high": 2.247,
+    "beta": 0.00996,
+    "se": 0.00626,
+    "r2": 0.2525,
+    "p": 0.11165
+   },
+   "loglin_mar_since_2010": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 13,
+    "annual_pct": 1.235,
+    "ci_low": 0.268,
+    "ci_high": 2.211,
+    "beta": 0.01227,
+    "se": 0.0049,
+    "r2": 0.4151,
+    "p": 0.01221
+   },
+   "loglin_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 23,
+    "annual_pct": -0.639,
+    "ci_low": -1.153,
+    "ci_high": -0.122,
+    "beta": -0.00641,
+    "se": 0.00265,
+    "r2": 0.116,
+    "p": 0.0154
+   },
+   "loglin_mar_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 23,
+    "annual_pct": -0.9,
+    "ci_low": -1.424,
+    "ci_high": -0.373,
+    "beta": -0.00904,
+    "se": 0.0027,
+    "r2": 0.201,
+    "p": 0.00083
+   },
+   "loglin_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 13,
+    "annual_pct": 1.001,
+    "ci_low": -0.231,
+    "ci_high": 2.247,
+    "beta": 0.00996,
+    "se": 0.00626,
+    "r2": 0.2525,
+    "p": 0.11165
+   },
+   "loglin_mar_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 13,
+    "annual_pct": 1.235,
+    "ci_low": 0.268,
+    "ci_high": 2.211,
+    "beta": 0.01227,
+    "se": 0.0049,
+    "r2": 0.4151,
+    "p": 0.01221
+   }
+  },
+  "exclude_2024": {
+   "label": "exclude 2024",
+   "note": "drop latest year with high unknown share",
+   "years_used": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "loglin_full_period": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 24,
+    "annual_pct": -0.694,
+    "ci_low": -1.233,
+    "ci_high": -0.151,
+    "beta": -0.00696,
+    "se": 0.00278,
+    "r2": 0.1325,
+    "p": 0.01225
+   },
+   "loglin_mar_full_period": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 24,
+    "annual_pct": -0.985,
+    "ci_low": -1.507,
+    "ci_high": -0.46,
+    "beta": -0.0099,
+    "se": 0.0027,
+    "r2": 0.2343,
+    "p": 0.00024
+   },
+   "loglin_since_2010": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 14,
+    "annual_pct": 1.089,
+    "ci_low": 0.093,
+    "ci_high": 2.096,
+    "beta": 0.01084,
+    "se": 0.00505,
+    "r2": 0.2535,
+    "p": 0.03202
+   },
+   "loglin_mar_since_2010": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 14,
+    "annual_pct": 1.221,
+    "ci_low": 0.257,
+    "ci_high": 2.194,
+    "beta": 0.01213,
+    "se": 0.00488,
+    "r2": 0.3573,
+    "p": 0.01293
+   },
+   "loglin_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 24,
+    "annual_pct": -0.694,
+    "ci_low": -1.233,
+    "ci_high": -0.151,
+    "beta": -0.00696,
+    "se": 0.00278,
+    "r2": 0.1325,
+    "p": 0.01225
+   },
+   "loglin_mar_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 24,
+    "annual_pct": -0.985,
+    "ci_low": -1.507,
+    "ci_high": -0.46,
+    "beta": -0.0099,
+    "se": 0.0027,
+    "r2": 0.2343,
+    "p": 0.00024
+   },
+   "loglin_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 14,
+    "annual_pct": 1.089,
+    "ci_low": 0.093,
+    "ci_high": 2.096,
+    "beta": 0.01084,
+    "se": 0.00505,
+    "r2": 0.2535,
+    "p": 0.03202
+   },
+   "loglin_mar_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 14,
+    "annual_pct": 1.221,
+    "ci_low": 0.257,
+    "ci_high": 2.194,
+    "beta": 0.01213,
+    "se": 0.00488,
+    "r2": 0.3573,
+    "p": 0.01293
+   }
+  },
+  "exclude_2020_2021_2024": {
+   "label": "exclude 2020-2021 and 2024",
+   "note": "drop pandemic years and latest year",
+   "years_used": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2022,
+    2023
+   ],
+   "loglin_full_period": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 22,
+    "annual_pct": -0.589,
+    "ci_low": -1.159,
+    "ci_high": -0.015,
+    "beta": -0.0059,
+    "se": 0.00294,
+    "r2": 0.0868,
+    "p": 0.04438
+   },
+   "loglin_mar_full_period": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 22,
+    "annual_pct": -0.989,
+    "ci_low": -1.586,
+    "ci_high": -0.39,
+    "beta": -0.00994,
+    "se": 0.00308,
+    "r2": 0.2082,
+    "p": 0.00125
+   },
+   "loglin_since_2010": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 12,
+    "annual_pct": 1.652,
+    "ci_low": 0.549,
+    "ci_high": 2.767,
+    "beta": 0.01639,
+    "se": 0.00557,
+    "r2": 0.5496,
+    "p": 0.00324
+   },
+   "loglin_mar_since_2010": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 12,
+    "annual_pct": 1.559,
+    "ci_low": 0.363,
+    "ci_high": 2.769,
+    "beta": 0.01547,
+    "se": 0.00604,
+    "r2": 0.5001,
+    "p": 0.01048
+   },
+   "loglin_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 22,
+    "annual_pct": -0.589,
+    "ci_low": -1.159,
+    "ci_high": -0.015,
+    "beta": -0.0059,
+    "se": 0.00294,
+    "r2": 0.0868,
+    "p": 0.04438
+   },
+   "loglin_mar_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 22,
+    "annual_pct": -0.989,
+    "ci_low": -1.586,
+    "ci_high": -0.39,
+    "beta": -0.00994,
+    "se": 0.00308,
+    "r2": 0.2082,
+    "p": 0.00125
+   },
+   "loglin_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 12,
+    "annual_pct": 1.652,
+    "ci_low": 0.549,
+    "ci_high": 2.767,
+    "beta": 0.01639,
+    "se": 0.00557,
+    "r2": 0.5496,
+    "p": 0.00324
+   },
+   "loglin_mar_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 12,
+    "annual_pct": 1.559,
+    "ci_low": 0.363,
+    "ci_high": 2.769,
+    "beta": 0.01547,
+    "se": 0.00604,
+    "r2": 0.5001,
+    "p": 0.01048
+   }
+  },
+  "exclude_2000": {
+   "label": "exclude 2000",
+   "note": "drop year with highest unknown share 17.02%",
+   "years_used": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "loglin_full_period": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 24,
+    "annual_pct": -0.69,
+    "ci_low": -1.266,
+    "ci_high": -0.111,
+    "beta": -0.00692,
+    "se": 0.00296,
+    "r2": 0.1313,
+    "p": 0.01952
+   },
+   "loglin_mar_full_period": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 24,
+    "annual_pct": -0.802,
+    "ci_low": -1.348,
+    "ci_high": -0.252,
+    "beta": -0.00805,
+    "se": 0.00282,
+    "r2": 0.171,
+    "p": 0.00428
+   },
+   "loglin_since_2010": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 0.711,
+    "ci_low": -0.301,
+    "ci_high": 1.734,
+    "beta": 0.00709,
+    "se": 0.00515,
+    "r2": 0.1282,
+    "p": 0.16906
+   },
+   "loglin_mar_since_2010": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 1.05,
+    "ci_low": 0.223,
+    "ci_high": 1.883,
+    "beta": 0.01044,
+    "se": 0.00419,
+    "r2": 0.3239,
+    "p": 0.01273
+   },
+   "loglin_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 24,
+    "annual_pct": -0.69,
+    "ci_low": -1.266,
+    "ci_high": -0.111,
+    "beta": -0.00692,
+    "se": 0.00296,
+    "r2": 0.1313,
+    "p": 0.01952
+   },
+   "loglin_mar_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 24,
+    "annual_pct": -0.802,
+    "ci_low": -1.348,
+    "ci_high": -0.252,
+    "beta": -0.00805,
+    "se": 0.00282,
+    "r2": 0.171,
+    "p": 0.00428
+   },
+   "loglin_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 0.711,
+    "ci_low": -0.301,
+    "ci_high": 1.734,
+    "beta": 0.00709,
+    "se": 0.00515,
+    "r2": 0.1282,
+    "p": 0.16906
+   },
+   "loglin_mar_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 1.05,
+    "ci_low": 0.223,
+    "ci_high": 1.883,
+    "beta": 0.01044,
+    "se": 0.00419,
+    "r2": 0.3239,
+    "p": 0.01273
+   }
+  },
+  "window_2010_2019": {
+   "label": "2010-2019 only",
+   "note": "pre-pandemic window",
+   "years_used": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+   ],
+   "loglin_full_period": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 10,
+    "annual_pct": 2.709,
+    "ci_low": 1.835,
+    "ci_high": 3.59,
+    "beta": 0.02673,
+    "se": 0.00436,
+    "r2": 0.7536,
+    "p": 0.0
+   },
+   "loglin_mar_full_period": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 10,
+    "annual_pct": 2.647,
+    "ci_low": 1.658,
+    "ci_high": 3.645,
+    "beta": 0.02612,
+    "se": 0.00494,
+    "r2": 0.7286,
+    "p": 0.0
+   },
+   "loglin_since_2010": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 10,
+    "annual_pct": 2.709,
+    "ci_low": 1.835,
+    "ci_high": 3.59,
+    "beta": 0.02673,
+    "se": 0.00436,
+    "r2": 0.7536,
+    "p": 0.0
+   },
+   "loglin_mar_since_2010": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 10,
+    "annual_pct": 2.647,
+    "ci_low": 1.658,
+    "ci_high": 3.645,
+    "beta": 0.02612,
+    "se": 0.00494,
+    "r2": 0.7286,
+    "p": 0.0
+   },
+   "loglin_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 10,
+    "annual_pct": 2.709,
+    "ci_low": 1.835,
+    "ci_high": 3.59,
+    "beta": 0.02673,
+    "se": 0.00436,
+    "r2": 0.7536,
+    "p": 0.0
+   },
+   "loglin_mar_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 10,
+    "annual_pct": 2.647,
+    "ci_low": 1.658,
+    "ci_high": 3.645,
+    "beta": 0.02612,
+    "se": 0.00494,
+    "r2": 0.7286,
+    "p": 0.0
+   },
+   "loglin_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 10,
+    "annual_pct": 2.709,
+    "ci_low": 1.835,
+    "ci_high": 3.59,
+    "beta": 0.02673,
+    "se": 0.00436,
+    "r2": 0.7536,
+    "p": 0.0
+   },
+   "loglin_mar_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 10,
+    "annual_pct": 2.647,
+    "ci_low": 1.658,
+    "ci_high": 3.645,
+    "beta": 0.02612,
+    "se": 0.00494,
+    "r2": 0.7286,
+    "p": 0.0
+   }
+  },
+  "drop_unknown_redacted_ge_20_state_years": {
+   "label": "drop state-years with unknown+redacted >= 20%",
+   "note": "state-year cells with unclassified share >=20% removed; remaining state-years aggregated; totals are not national totals",
+   "years_used": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "loglin_full_period": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 25,
+    "annual_pct": -0.368,
+    "ci_low": -0.952,
+    "ci_high": 0.22,
+    "beta": -0.00368,
+    "se": 0.003,
+    "r2": 0.0362,
+    "p": 0.21978
+   },
+   "loglin_mar_full_period": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 25,
+    "annual_pct": -0.393,
+    "ci_low": -1.002,
+    "ci_high": 0.219,
+    "beta": -0.00394,
+    "se": 0.00313,
+    "r2": 0.0374,
+    "p": 0.20782
+   },
+   "loglin_since_2010": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 1.019,
+    "ci_low": -0.176,
+    "ci_high": 2.227,
+    "beta": 0.01013,
+    "se": 0.00607,
+    "r2": 0.1378,
+    "p": 0.09491
+   },
+   "loglin_mar_since_2010": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 1.157,
+    "ci_low": -0.072,
+    "ci_high": 2.402,
+    "beta": 0.01151,
+    "se": 0.00624,
+    "r2": 0.1581,
+    "p": 0.06511
+   },
+   "loglin_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 25,
+    "annual_pct": -0.368,
+    "ci_low": -0.952,
+    "ci_high": 0.22,
+    "beta": -0.00368,
+    "se": 0.003,
+    "r2": 0.0362,
+    "p": 0.21978
+   },
+   "loglin_mar_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 25,
+    "annual_pct": -0.393,
+    "ci_low": -1.002,
+    "ci_high": 0.219,
+    "beta": -0.00394,
+    "se": 0.00313,
+    "r2": 0.0374,
+    "p": 0.20782
+   },
+   "loglin_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 1.019,
+    "ci_low": -0.176,
+    "ci_high": 2.227,
+    "beta": 0.01013,
+    "se": 0.00607,
+    "r2": 0.1378,
+    "p": 0.09491
+   },
+   "loglin_mar_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 1.157,
+    "ci_low": -0.072,
+    "ci_high": 2.402,
+    "beta": 0.01151,
+    "se": 0.00624,
+    "r2": 0.1581,
+    "p": 0.06511
+   }
+  },
+  "drop_unstable_states": {
+   "label": "drop 21 states with >=20pp unknown-share jump",
+   "note": "drop states ever showing a qualifying unknown-share jump; remaining 30 states aggregated",
+   "years_used": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "loglin_full_period": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 25,
+    "annual_pct": -0.794,
+    "ci_low": -1.365,
+    "ci_high": -0.22,
+    "beta": -0.00797,
+    "se": 0.00294,
+    "r2": 0.1653,
+    "p": 0.00677
+   },
+   "loglin_mar_full_period": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 25,
+    "annual_pct": -0.858,
+    "ci_low": -1.443,
+    "ci_high": -0.27,
+    "beta": -0.00862,
+    "se": 0.00302,
+    "r2": 0.1834,
+    "p": 0.00432
+   },
+   "loglin_since_2010": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 1.433,
+    "ci_low": 0.876,
+    "ci_high": 1.992,
+    "beta": 0.01423,
+    "se": 0.00281,
+    "r2": 0.4333,
+    "p": 0.0
+   },
+   "loglin_mar_since_2010": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 1.47,
+    "ci_low": 0.908,
+    "ci_high": 2.034,
+    "beta": 0.01459,
+    "se": 0.00283,
+    "r2": 0.4515,
+    "p": 0.0
+   },
+   "loglin_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 25,
+    "annual_pct": -0.794,
+    "ci_low": -1.365,
+    "ci_high": -0.22,
+    "beta": -0.00797,
+    "se": 0.00294,
+    "r2": 0.1653,
+    "p": 0.00677
+   },
+   "loglin_mar_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 25,
+    "annual_pct": -0.858,
+    "ci_low": -1.443,
+    "ci_high": -0.27,
+    "beta": -0.00862,
+    "se": 0.00302,
+    "r2": 0.1834,
+    "p": 0.00432
+   },
+   "loglin_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 1.433,
+    "ci_low": 0.876,
+    "ci_high": 1.992,
+    "beta": 0.01423,
+    "se": 0.00281,
+    "r2": 0.4333,
+    "p": 0.0
+   },
+   "loglin_mar_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 1.47,
+    "ci_low": 0.908,
+    "ci_high": 2.034,
+    "beta": 0.01459,
+    "se": 0.00283,
+    "r2": 0.4515,
+    "p": 0.0
+   }
+  },
+  "drop_top5_unknown_states": {
+   "label": "drop top-5 unknown-share states (LA, TX, NY, VA, GA)",
+   "note": "drop five states with highest 25-year unknown share; remaining 46 states aggregated",
+   "years_used": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "loglin_full_period": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 25,
+    "annual_pct": -0.998,
+    "ci_low": -1.501,
+    "ci_high": -0.491,
+    "beta": -0.01003,
+    "se": 0.0026,
+    "r2": 0.2335,
+    "p": 0.00012
+   },
+   "loglin_mar_full_period": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 25,
+    "annual_pct": -1.187,
+    "ci_low": -1.755,
+    "ci_high": -0.616,
+    "beta": -0.01194,
+    "se": 0.00294,
+    "r2": 0.2713,
+    "p": 5e-05
+   },
+   "loglin_since_2010": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 0.978,
+    "ci_low": -0.01,
+    "ci_high": 1.976,
+    "beta": 0.00973,
+    "se": 0.00502,
+    "r2": 0.1989,
+    "p": 0.05237
+   },
+   "loglin_mar_since_2010": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 1.222,
+    "ci_low": 0.291,
+    "ci_high": 2.162,
+    "beta": 0.01215,
+    "se": 0.00471,
+    "r2": 0.3061,
+    "p": 0.00999
+   },
+   "loglin_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 25,
+    "annual_pct": -0.998,
+    "ci_low": -1.501,
+    "ci_high": -0.491,
+    "beta": -0.01003,
+    "se": 0.0026,
+    "r2": 0.2335,
+    "p": 0.00012
+   },
+   "loglin_mar_2000_2024": {
+    "window": [
+     2000,
+     2024
+    ],
+    "n": 25,
+    "annual_pct": -1.187,
+    "ci_low": -1.755,
+    "ci_high": -0.616,
+    "beta": -0.01194,
+    "se": 0.00294,
+    "r2": 0.2713,
+    "p": 5e-05
+   },
+   "loglin_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 0.978,
+    "ci_low": -0.01,
+    "ci_high": 1.976,
+    "beta": 0.00973,
+    "se": 0.00502,
+    "r2": 0.1989,
+    "p": 0.05237
+   },
+   "loglin_mar_2010_2024": {
+    "window": [
+     2010,
+     2024
+    ],
+    "n": 15,
+    "annual_pct": 1.222,
+    "ci_low": 0.291,
+    "ci_high": 2.162,
+    "beta": 0.01215,
+    "se": 0.00471,
+    "r2": 0.3061,
+    "p": 0.00999
+   }
+  }
+ },
+ "external_anchoring": {
+  "byler_2016_2010": {
+   "fars_2010_wi1_persons": 779,
+   "fars_2010_wi1_crashes": 754,
+   "cfoi_highway_transport_cases": 1044,
+   "matched_to_fars": 953,
+   "matched_share_of_cfoi_pct": 91.28,
+   "single_source_coverage_pct": 81.74,
+   "undercount_factor_exact": 1.2234,
+   "undercount_factor_rounded": 1.223,
+   "corrected_25y_exact": 29485.5,
+   "corrected_25y_using_rounded_factor": 29476.7
+  },
+  "rodriguez_acosta_2025_2011_2014": {
+   "fars_2011_2014_wi1_persons": 3535,
+   "fars_2011_2014_wi1_crashes": 3368,
+   "matched_workers": 4060,
+   "matched_crashes": 3822,
+   "matched_drivers": 3581,
+   "single_source_coverage_workers_pct": 87.07,
+   "single_source_coverage_crashes_pct": 88.12,
+   "undercount_factor_workers_exact": 1.1485,
+   "undercount_factor_crashes_exact": 1.1348,
+   "undercount_factor_workers_rounded": 1.149,
+   "corrected_25y_workers_exact": 27681.5,
+   "corrected_25y_workers_using_rounded_factor": 27693.2,
+   "fars_2011_2014_drivers": 2822,
+   "fars_2011_2014_driver_share_pct": 79.83,
+   "matched_driver_share_pct": 88.2
+  },
+  "corrected_25y_range_exact": [
+   27681.5,
+   29485.5
+  ],
+  "corrected_25y_range_rounded_factor": [
+   27693.2,
+   29476.7
+  ],
+  "note": "Anchor numbers are abstract-level from published matched CFOI-FARS studies; single-source capture ratios assume constant capture over 2000-2024 and serve only as order-of-magnitude calibration."
+ },
+ "assertions": [
+  {
+   "name": "years_25",
+   "expected": 25,
+   "actual": 25,
+   "pass": true
+  },
+  {
+   "name": "year_min_2000",
+   "expected": 2000,
+   "actual": 2000,
+   "pass": true
+  },
+  {
+   "name": "year_max_2024",
+   "expected": 2024,
+   "actual": 2024,
+   "pass": true
+  },
+  {
+   "name": "all_crashes_881056",
+   "expected": 881056,
+   "actual": 881056,
+   "pass": true
+  },
+  {
+   "name": "all_fatalities_965736",
+   "expected": 965736,
+   "actual": 965736,
+   "pass": true
+  },
+  {
+   "name": "wi1_persons_24102",
+   "expected": 24102,
+   "actual": 24102,
+   "pass": true
+  },
+  {
+   "name": "wi1_crashes_23025",
+   "expected": 23025,
+   "actual": 23025,
+   "pass": true
+  },
+  {
+   "name": "wi0_persons_859604",
+   "expected": 859604,
+   "actual": 859604,
+   "pass": true
+  },
+  {
+   "name": "wi7_redacted_1770",
+   "expected": 1770,
+   "actual": 1770,
+   "pass": true
+  },
+  {
+   "name": "wi8_not_applicable_1",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "name": "wi9_unknown_80259",
+   "expected": 80259,
+   "actual": 80259,
+   "pass": true
+  },
+  {
+   "name": "person_rows_2216286",
+   "expected": 2216286,
+   "actual": 2216286,
+   "pass": true
+  },
+  {
+   "name": "wi1_share_2.50",
+   "expected": 2.5,
+   "actual": 2.5,
+   "pass": true
+  },
+  {
+   "name": "unknown_share_8.31",
+   "expected": 8.31,
+   "actual": 8.31,
+   "pass": true
+  },
+  {
+   "name": "state_year_rows_1275",
+   "expected": 1275,
+   "actual": 1275,
+   "pass": true
+  },
+  {
+   "name": "states_51",
+   "expected": 51,
+   "actual": 51,
+   "pass": true
+  },
+  {
+   "name": "person_panel_rows_150",
+   "expected": 150,
+   "actual": 150,
+   "pass": true
+  },
+  {
+   "name": "demographics_rows_300",
+   "expected": 300,
+   "actual": 300,
+   "pass": true
+  },
+  {
+   "name": "geo_rows_240",
+   "expected": 240,
+   "actual": 240,
+   "pass": true
+  },
+  {
+   "name": "input_files_25",
+   "expected": 25,
+   "actual": 25,
+   "pass": true
+  },
+  {
+   "name": "state_panel_fatalities_sum",
+   "expected": 965736,
+   "actual": 965736,
+   "pass": true
+  },
+  {
+   "name": "state_panel_wi1_sum",
+   "expected": 24102,
+   "actual": 24102,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum",
+   "expected": 24102,
+   "actual": 24102,
+   "pass": true
+  },
+  {
+   "name": "demo_sex_sum",
+   "expected": 24102,
+   "actual": 24102,
+   "pass": true
+  },
+  {
+   "name": "demo_age_sum",
+   "expected": 24102,
+   "actual": 24102,
+   "pass": true
+  },
+  {
+   "name": "geo_wi1_crashes_9003",
+   "expected": 9003,
+   "actual": 9003,
+   "pass": true
+  },
+  {
+   "name": "geo_all_crashes_358460",
+   "expected": 358460,
+   "actual": 358460,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2000",
+   "expected": 41945,
+   "actual": 41945,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2000",
+   "expected": 1070,
+   "actual": 1070,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2001",
+   "expected": 42196,
+   "actual": 42196,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2001",
+   "expected": 1084,
+   "actual": 1084,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2002",
+   "expected": 43005,
+   "actual": 43005,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2002",
+   "expected": 1134,
+   "actual": 1134,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2003",
+   "expected": 42884,
+   "actual": 42884,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2003",
+   "expected": 1085,
+   "actual": 1085,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2004",
+   "expected": 42836,
+   "actual": 42836,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2004",
+   "expected": 1049,
+   "actual": 1049,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2005",
+   "expected": 43510,
+   "actual": 43510,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2005",
+   "expected": 1192,
+   "actual": 1192,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2006",
+   "expected": 42708,
+   "actual": 42708,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2006",
+   "expected": 1150,
+   "actual": 1150,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2007",
+   "expected": 41259,
+   "actual": 41259,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2007",
+   "expected": 1015,
+   "actual": 1015,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2008",
+   "expected": 37423,
+   "actual": 37423,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2008",
+   "expected": 891,
+   "actual": 891,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2009",
+   "expected": 33883,
+   "actual": 33883,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2009",
+   "expected": 677,
+   "actual": 677,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2010",
+   "expected": 32999,
+   "actual": 32999,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2010",
+   "expected": 779,
+   "actual": 779,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2011",
+   "expected": 32479,
+   "actual": 32479,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2011",
+   "expected": 851,
+   "actual": 851,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2012",
+   "expected": 33782,
+   "actual": 33782,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2012",
+   "expected": 905,
+   "actual": 905,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2013",
+   "expected": 32893,
+   "actual": 32893,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2013",
+   "expected": 848,
+   "actual": 848,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2014",
+   "expected": 32744,
+   "actual": 32744,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2014",
+   "expected": 931,
+   "actual": 931,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2015",
+   "expected": 35484,
+   "actual": 35484,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2015",
+   "expected": 867,
+   "actual": 867,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2016",
+   "expected": 37806,
+   "actual": 37806,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2016",
+   "expected": 1024,
+   "actual": 1024,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2017",
+   "expected": 37473,
+   "actual": 37473,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2017",
+   "expected": 1013,
+   "actual": 1013,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2018",
+   "expected": 36835,
+   "actual": 36835,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2018",
+   "expected": 990,
+   "actual": 990,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2019",
+   "expected": 36355,
+   "actual": 36355,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2019",
+   "expected": 1005,
+   "actual": 1005,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2020",
+   "expected": 39007,
+   "actual": 39007,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2020",
+   "expected": 837,
+   "actual": 837,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2021",
+   "expected": 43230,
+   "actual": 43230,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2021",
+   "expected": 873,
+   "actual": 873,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2022",
+   "expected": 42721,
+   "actual": 42721,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2022",
+   "expected": 1041,
+   "actual": 1041,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2023",
+   "expected": 41025,
+   "actual": 41025,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2023",
+   "expected": 934,
+   "actual": 934,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_fatal_2024",
+   "expected": 39254,
+   "actual": 39254,
+   "pass": true
+  },
+  {
+   "name": "state_year_sum_wi1_2024",
+   "expected": 857,
+   "actual": 857,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2000",
+   "expected": 1070,
+   "actual": 1070,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2001",
+   "expected": 1084,
+   "actual": 1084,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2002",
+   "expected": 1134,
+   "actual": 1134,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2003",
+   "expected": 1085,
+   "actual": 1085,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2004",
+   "expected": 1049,
+   "actual": 1049,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2005",
+   "expected": 1192,
+   "actual": 1192,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2006",
+   "expected": 1150,
+   "actual": 1150,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2007",
+   "expected": 1015,
+   "actual": 1015,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2008",
+   "expected": 891,
+   "actual": 891,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2009",
+   "expected": 677,
+   "actual": 677,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2010",
+   "expected": 779,
+   "actual": 779,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2011",
+   "expected": 851,
+   "actual": 851,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2012",
+   "expected": 905,
+   "actual": 905,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2013",
+   "expected": 848,
+   "actual": 848,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2014",
+   "expected": 931,
+   "actual": 931,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2015",
+   "expected": 867,
+   "actual": 867,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2016",
+   "expected": 1024,
+   "actual": 1024,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2017",
+   "expected": 1013,
+   "actual": 1013,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2018",
+   "expected": 990,
+   "actual": 990,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2019",
+   "expected": 1005,
+   "actual": 1005,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2020",
+   "expected": 837,
+   "actual": 837,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2021",
+   "expected": 873,
+   "actual": 873,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2022",
+   "expected": 1041,
+   "actual": 1041,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2023",
+   "expected": 934,
+   "actual": 934,
+   "pass": true
+  },
+  {
+   "name": "person_panel_sum_2024",
+   "expected": 857,
+   "actual": 857,
+   "pass": true
+  },
+  {
+   "name": "anomalies_count_1",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "name": "anomaly_2002_FL_STATE",
+   "expected": "22",
+   "actual": "22",
+   "pass": true
+  },
+  {
+   "name": "anomaly_2002_FL_STCASE",
+   "expected": "220114",
+   "actual": "220114",
+   "pass": true
+  },
+  {
+   "name": "anomaly_2002_FL_PERNO",
+   "expected": "2",
+   "actual": "2",
+   "pass": true
+  },
+  {
+   "name": "redacted_years_2020_2024",
+   "expected": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "actual": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "pass": true
+  },
+  {
+   "name": "redacted_values",
+   "expected": [
+    343,
+    356,
+    336,
+    379,
+    356
+   ],
+   "actual": [
+    343,
+    356,
+    336,
+    379,
+    356
+   ],
+   "pass": true
+  },
+  {
+   "name": "wi1_peak_2005_1192",
+   "expected": 2005,
+   "actual": 2005,
+   "pass": true
+  },
+  {
+   "name": "wi1_peak_value_1192",
+   "expected": 1192,
+   "actual": 1192,
+   "pass": true
+  },
+  {
+   "name": "wi1_low_2009_677",
+   "expected": 2009,
+   "actual": 2009,
+   "pass": true
+  },
+  {
+   "name": "wi1_low_value_677",
+   "expected": 677,
+   "actual": 677,
+   "pass": true
+  },
+  {
+   "name": "all_fatal_peak_2005_43510",
+   "expected": 43510,
+   "actual": 43510,
+   "pass": true
+  },
+  {
+   "name": "all_fatal_low_2011_32479",
+   "expected": 32479,
+   "actual": 32479,
+   "pass": true
+  },
+  {
+   "name": "wi1_share_peak_2014",
+   "expected": 2014,
+   "actual": 2014,
+   "pass": true
+  },
+  {
+   "name": "wi1_share_peak_2.8433",
+   "expected": 2.8433,
+   "actual": 2.8433,
+   "pass": true
+  },
+  {
+   "name": "wi1_share_low_2009",
+   "expected": 2009,
+   "actual": 2009,
+   "pass": true
+  },
+  {
+   "name": "wi1_share_low_1.9981",
+   "expected": 1.9981,
+   "actual": 1.9981,
+   "pass": true
+  },
+  {
+   "name": "change_2000_2024_wi1_-19.91",
+   "expected": -19.91,
+   "actual": -19.91,
+   "pass": true
+  },
+  {
+   "name": "change_2010_2024_wi1_+10.01",
+   "expected": 10.01,
+   "actual": 10.01,
+   "pass": true
+  },
+  {
+   "name": "change_2000_2024_all_-6.41",
+   "expected": -6.41,
+   "actual": -6.42,
+   "pass": true
+  },
+  {
+   "name": "change_2010_2024_all_+18.96",
+   "expected": 18.96,
+   "actual": 18.96,
+   "pass": true
+  },
+  {
+   "name": "apc_2000_2024_wi1_-0.718",
+   "expected": -0.718,
+   "actual": -0.718,
+   "pass": true
+  },
+  {
+   "name": "apc_2000_2024_wi1_ci_low_-1.209",
+   "expected": -1.209,
+   "actual": -1.209,
+   "pass": true
+  },
+  {
+   "name": "apc_2000_2024_wi1_ci_high_-0.225",
+   "expected": -0.225,
+   "actual": -0.225,
+   "pass": true
+  },
+  {
+   "name": "apc_2000_2024_wi1_p_0.004",
+   "expected": 0.004,
+   "actual": 0.00438,
+   "pass": true
+  },
+  {
+   "name": "apc_2000_2024_mar_-0.911",
+   "expected": -0.911,
+   "actual": -0.911,
+   "pass": true
+  },
+  {
+   "name": "apc_2000_2024_mar_p_<0.001",
+   "expected": 0.0,
+   "actual": 0.00027,
+   "pass": true
+  },
+  {
+   "name": "apc_2000_2024_all_-0.330",
+   "expected": -0.33,
+   "actual": -0.33,
+   "pass": true
+  },
+  {
+   "name": "apc_2000_2024_all_p_0.176",
+   "expected": 0.176,
+   "actual": 0.17592,
+   "pass": true
+  },
+  {
+   "name": "apc_2010_2024_wi1_+0.711",
+   "expected": 0.711,
+   "actual": 0.711,
+   "pass": true
+  },
+  {
+   "name": "apc_2010_2024_wi1_p_0.169",
+   "expected": 0.169,
+   "actual": 0.16906,
+   "pass": true
+  },
+  {
+   "name": "apc_2010_2024_mar_+1.050",
+   "expected": 1.05,
+   "actual": 1.05,
+   "pass": true
+  },
+  {
+   "name": "apc_2010_2024_mar_p_0.013",
+   "expected": 0.013,
+   "actual": 0.01273,
+   "pass": true
+  },
+  {
+   "name": "apc_2010_2024_all_+1.959",
+   "expected": 1.959,
+   "actual": 1.959,
+   "pass": true
+  },
+  {
+   "name": "apc_2000_2009_wi1_-3.421",
+   "expected": -3.421,
+   "actual": -3.421,
+   "pass": true
+  },
+  {
+   "name": "apc_2000_2009_mar_-3.507",
+   "expected": -3.507,
+   "actual": -3.507,
+   "pass": true
+  },
+  {
+   "name": "apc_2010_2019_wi1_+2.709",
+   "expected": 2.709,
+   "actual": 2.709,
+   "pass": true
+  },
+  {
+   "name": "apc_2020_2024_wi1_+1.154",
+   "expected": 1.154,
+   "actual": 1.154,
+   "pass": true
+  },
+  {
+   "name": "share_slope_2010_2024_-0.0294",
+   "expected": -0.0294,
+   "actual": -0.0294,
+   "pass": true
+  },
+  {
+   "name": "share_slope_2000_2024_p_0.089",
+   "expected": 0.089,
+   "actual": 0.08923,
+   "pass": true
+  },
+  {
+   "name": "qpois_2010_2024_wi1_irr_1.007",
+   "expected": 1.007,
+   "actual": 1.007,
+   "pass": true
+  },
+  {
+   "name": "qpois_2000_2024_wi1_irr_0.9924",
+   "expected": 0.9924,
+   "actual": 0.9924,
+   "pass": true
+  },
+  {
+   "name": "jumps_56",
+   "expected": 56,
+   "actual": 56,
+   "pass": true
+  },
+  {
+   "name": "jumps_states_21",
+   "expected": 21,
+   "actual": 21,
+   "pass": true
+  },
+  {
+   "name": "jumps_unknown_redacted_57",
+   "expected": 57,
+   "actual": 57,
+   "pass": true
+  },
+  {
+   "name": "jumps_unknown_redacted_states_22",
+   "expected": 22,
+   "actual": 22,
+   "pass": true
+  },
+  {
+   "name": "jump_top_state_HI_2004",
+   "expected": "HI",
+   "actual": "HI",
+   "pass": true
+  },
+  {
+   "name": "jump_top_delta_-95.73",
+   "expected": -95.73,
+   "actual": -95.73,
+   "pass": true
+  },
+  {
+   "name": "jump_max_increase_CA_2024",
+   "expected": "CA",
+   "actual": "CA",
+   "pass": true
+  },
+  {
+   "name": "jump_max_increase_72.21",
+   "expected": 72.21,
+   "actual": 72.21,
+   "pass": true
+  },
+  {
+   "name": "high_unknown_cells_82",
+   "expected": 82,
+   "actual": 82,
+   "pass": true
+  },
+  {
+   "name": "high_unknown_cells_31",
+   "expected": 31,
+   "actual": 31,
+   "pass": true
+  },
+  {
+   "name": "high_unknown_cells_14",
+   "expected": 14,
+   "actual": 14,
+   "pass": true
+  },
+  {
+   "name": "high_unknown_states_12",
+   "expected": 12,
+   "actual": 12,
+   "pass": true
+  },
+  {
+   "name": "state_top_LA_30.44",
+   "expected": 30.44,
+   "actual": 30.44,
+   "pass": true
+  },
+  {
+   "name": "state_top_TX_26.62",
+   "expected": "TX",
+   "actual": "TX",
+   "pass": true
+  },
+  {
+   "name": "state_top_NY_24.67",
+   "expected": "NY",
+   "actual": "NY",
+   "pass": true
+  },
+  {
+   "name": "state_median_2.28",
+   "expected": 2.28,
+   "actual": 2.28,
+   "pass": true
+  },
+  {
+   "name": "state2024_CA_76.21",
+   "expected": 76.21,
+   "actual": 76.2126,
+   "pass": true
+  },
+  {
+   "name": "state2024_CA_unknown_2954",
+   "expected": 2954,
+   "actual": 2954,
+   "pass": true
+  },
+  {
+   "name": "state2024_WI_69.92",
+   "expected": 69.92,
+   "actual": 69.916,
+   "pass": true
+  },
+  {
+   "name": "comp_driver_19185",
+   "expected": 19185,
+   "actual": 19185,
+   "pass": true
+  },
+  {
+   "name": "comp_driver_79.60",
+   "expected": 79.6,
+   "actual": 79.6,
+   "pass": true
+  },
+  {
+   "name": "comp_pedestrian_2669",
+   "expected": 2669,
+   "actual": 2669,
+   "pass": true
+  },
+  {
+   "name": "comp_pedestrian_11.07",
+   "expected": 11.07,
+   "actual": 11.07,
+   "pass": true
+  },
+  {
+   "name": "comp_passenger_2025",
+   "expected": 2025,
+   "actual": 2025,
+   "pass": true
+  },
+  {
+   "name": "comp_passenger_8.40",
+   "expected": 8.4,
+   "actual": 8.4,
+   "pass": true
+  },
+  {
+   "name": "comp_bicyclist_42",
+   "expected": 42,
+   "actual": 42,
+   "pass": true
+  },
+  {
+   "name": "comp_other_nonmotorist_25",
+   "expected": 25,
+   "actual": 25,
+   "pass": true
+  },
+  {
+   "name": "comp_other_unknown_156",
+   "expected": 156,
+   "actual": 156,
+   "pass": true
+  },
+  {
+   "name": "comp_2024_driver_653",
+   "expected": 653,
+   "actual": 653,
+   "pass": true
+  },
+  {
+   "name": "comp_2024_pedestrian_125",
+   "expected": 125,
+   "actual": 125,
+   "pass": true
+  },
+  {
+   "name": "comp_2024_passenger_68",
+   "expected": 68,
+   "actual": 68,
+   "pass": true
+  },
+  {
+   "name": "period_ped_2000_2009_9.90",
+   "expected": 9.9,
+   "actual": 9.9,
+   "pass": true
+  },
+  {
+   "name": "period_ped_2010_2019_11.72",
+   "expected": 11.72,
+   "actual": 11.72,
+   "pass": true
+  },
+  {
+   "name": "period_ped_2020_2024_12.44",
+   "expected": 12.44,
+   "actual": 12.44,
+   "pass": true
+  },
+  {
+   "name": "period_pass_2000_2009_9.50",
+   "expected": 9.5,
+   "actual": 9.5,
+   "pass": true
+  },
+  {
+   "name": "period_pass_2020_2024_7.42",
+   "expected": 7.42,
+   "actual": 7.42,
+   "pass": true
+  },
+  {
+   "name": "period_chi6_df_10",
+   "expected": 10,
+   "actual": 10,
+   "pass": true
+  },
+  {
+   "name": "period_chi6_chi2_58.092",
+   "expected": 58.092,
+   "actual": 58.092,
+   "pass": true
+  },
+  {
+   "name": "period_chi6_v_0.0347",
+   "expected": 0.0347,
+   "actual": 0.0347,
+   "pass": true
+  },
+  {
+   "name": "period_chi4_df_6",
+   "expected": 6,
+   "actual": 6,
+   "pass": true
+  },
+  {
+   "name": "period_chi4_chi2_51.789",
+   "expected": 51.789,
+   "actual": 51.789,
+   "pass": true
+  },
+  {
+   "name": "period_chi4_v_0.0328",
+   "expected": 0.0328,
+   "actual": 0.0328,
+   "pass": true
+  },
+  {
+   "name": "ped_trend_2000_2024_0.457",
+   "expected": 0.457,
+   "actual": 0.457,
+   "pass": true
+  },
+  {
+   "name": "ped_trend_2000_2024_p_0.247",
+   "expected": 0.247,
+   "actual": 0.24704,
+   "pass": true
+  },
+  {
+   "name": "ped_trend_2010_2024_1.380",
+   "expected": 1.38,
+   "actual": 1.38,
+   "pass": true
+  },
+  {
+   "name": "driver_share_trend_2000_-0.0279",
+   "expected": -0.0279,
+   "actual": -0.0279,
+   "pass": true
+  },
+  {
+   "name": "driver_share_trend_2010_-0.1487",
+   "expected": -0.1487,
+   "actual": -0.1487,
+   "pass": true
+  },
+  {
+   "name": "sex_male_22251",
+   "expected": 22251,
+   "actual": 22251,
+   "pass": true
+  },
+  {
+   "name": "sex_male_92.32",
+   "expected": 92.32,
+   "actual": 92.32,
+   "pass": true
+  },
+  {
+   "name": "sex_female_1838",
+   "expected": 1838,
+   "actual": 1838,
+   "pass": true
+  },
+  {
+   "name": "age_35_64_sum_15660",
+   "expected": 15660,
+   "actual": 15660,
+   "pass": true
+  },
+  {
+   "name": "age_45_54_5705",
+   "expected": 5705,
+   "actual": 5705,
+   "pass": true
+  },
+  {
+   "name": "age_unknown_11",
+   "expected": 11,
+   "actual": 11,
+   "pass": true
+  },
+  {
+   "name": "geo_rural_5818",
+   "expected": 5818,
+   "actual": 5818,
+   "pass": true
+  },
+  {
+   "name": "geo_rural_64.62",
+   "expected": 64.62,
+   "actual": 64.62,
+   "pass": true
+  },
+  {
+   "name": "geo_urban_3149",
+   "expected": 3149,
+   "actual": 3149,
+   "pass": true
+  },
+  {
+   "name": "geo_urban_34.98",
+   "expected": 34.98,
+   "actual": 34.98,
+   "pass": true
+  },
+  {
+   "name": "geo_all_rural_42.56",
+   "expected": 42.56,
+   "actual": 42.56,
+   "pass": true
+  },
+  {
+   "name": "geo_all_urban_57.02",
+   "expected": 57.02,
+   "actual": 57.02,
+   "pass": true
+  },
+  {
+   "name": "geo_interstate_2998",
+   "expected": 2998,
+   "actual": 2998,
+   "pass": true
+  },
+  {
+   "name": "geo_interstate_33.30",
+   "expected": 33.3,
+   "actual": 33.3,
+   "pass": true
+  },
+  {
+   "name": "geo_all_interstate_12.50",
+   "expected": 12.5,
+   "actual": 12.5,
+   "pass": true
+  },
+  {
+   "name": "geo_2024_rural_517",
+   "expected": 517,
+   "actual": 517,
+   "pass": true
+  },
+  {
+   "name": "geo_2024_rural_63.83",
+   "expected": 63.83,
+   "actual": 63.83,
+   "pass": true
+  },
+  {
+   "name": "geo_2024_urban_285",
+   "expected": 285,
+   "actual": 285,
+   "pass": true
+  },
+  {
+   "name": "geo_2024_interstate_253",
+   "expected": 253,
+   "actual": 253,
+   "pass": true
+  },
+  {
+   "name": "geo_2024_interstate_31.23",
+   "expected": 31.23,
+   "actual": 31.23,
+   "pass": true
+  },
+  {
+   "name": "geo_chi_func_3455.985",
+   "expected": 3455.985,
+   "actual": 3455.985,
+   "pass": true
+  },
+  {
+   "name": "geo_chi_rur_1753.597",
+   "expected": 1753.597,
+   "actual": 1753.597,
+   "pass": true
+  },
+  {
+   "name": "geo_chi_light_1403.830",
+   "expected": 1403.83,
+   "actual": 1403.83,
+   "pass": true
+  },
+  {
+   "name": "geo_v_func_0.0970",
+   "expected": 0.097,
+   "actual": 0.097,
+   "pass": true
+  },
+  {
+   "name": "geo_v_rur_0.0691",
+   "expected": 0.0691,
+   "actual": 0.0691,
+   "pass": true
+  },
+  {
+   "name": "sens_exclude_2020_2021_n_23",
+   "expected": 23,
+   "actual": 23,
+   "pass": true
+  },
+  {
+   "name": "sens_exclude_2024_n_24",
+   "expected": 24,
+   "actual": 24,
+   "pass": true
+  },
+  {
+   "name": "sens_exclude_2000_n_24",
+   "expected": 24,
+   "actual": 24,
+   "pass": true
+  },
+  {
+   "name": "sens_2010_2019_n_10",
+   "expected": 10,
+   "actual": 10,
+   "pass": true
+  },
+  {
+   "name": "sens_drop_unstable_states_30",
+   "expected": 30,
+   "actual": 30,
+   "pass": true
+  },
+  {
+   "name": "sens_drop_top5_states_46",
+   "expected": 46,
+   "actual": 46,
+   "pass": true
+  },
+  {
+   "name": "sens_exclude_2020_2021_-0.639",
+   "expected": -0.639,
+   "actual": -0.639,
+   "pass": true
+  },
+  {
+   "name": "sens_exclude_2020_2021_p_0.015",
+   "expected": 0.015,
+   "actual": 0.0154,
+   "pass": true
+  },
+  {
+   "name": "sens_exclude_2024_-0.694",
+   "expected": -0.694,
+   "actual": -0.694,
+   "pass": true
+  },
+  {
+   "name": "sens_exclude_2024_2010_1.089",
+   "expected": 1.089,
+   "actual": 1.089,
+   "pass": true
+  },
+  {
+   "name": "sens_exclude_2000_-0.690",
+   "expected": -0.69,
+   "actual": -0.69,
+   "pass": true
+  },
+  {
+   "name": "sens_drop_high_cells_-0.368",
+   "expected": -0.368,
+   "actual": -0.368,
+   "pass": true
+  },
+  {
+   "name": "sens_drop_high_cells_p_0.220",
+   "expected": 0.22,
+   "actual": 0.21978,
+   "pass": true
+  },
+  {
+   "name": "sens_drop_unstable_states_-0.794",
+   "expected": -0.794,
+   "actual": -0.794,
+   "pass": true
+  },
+  {
+   "name": "sens_drop_top5_-0.998",
+   "expected": -0.998,
+   "actual": -0.998,
+   "pass": true
+  },
+  {
+   "name": "slope_diff_2010_wi1_all_0.01231",
+   "expected": 0.01231,
+   "actual": 0.01231,
+   "pass": true
+  },
+  {
+   "name": "slope_diff_2010_wi1_all_p_0.036",
+   "expected": 0.036,
+   "actual": 0.03591,
+   "pass": true
+  },
+  {
+   "name": "slope_diff_2000_wi1_all_p_0.267",
+   "expected": 0.267,
+   "actual": 0.26713,
+   "pass": true
+  },
+  {
+   "name": "anchor_2010_wi1_779",
+   "expected": 779,
+   "actual": 779,
+   "pass": true
+  },
+  {
+   "name": "anchor_2010_coverage_81.74",
+   "expected": 81.74,
+   "actual": 81.74,
+   "pass": true
+  },
+  {
+   "name": "anchor_2010_factor_1.2234",
+   "expected": 1.2234,
+   "actual": 1.2234,
+   "pass": true
+  },
+  {
+   "name": "anchor_1114_persons_3535",
+   "expected": 3535,
+   "actual": 3535,
+   "pass": true
+  },
+  {
+   "name": "anchor_1114_crashes_3368",
+   "expected": 3368,
+   "actual": 3368,
+   "pass": true
+  },
+  {
+   "name": "anchor_1114_coverage_workers_87.07",
+   "expected": 87.07,
+   "actual": 87.07,
+   "pass": true
+  },
+  {
+   "name": "anchor_1114_coverage_crashes_88.12",
+   "expected": 88.12,
+   "actual": 88.12,
+   "pass": true
+  },
+  {
+   "name": "anchor_1114_drivers_2822",
+   "expected": 2822,
+   "actual": 2822,
+   "pass": true
+  },
+  {
+   "name": "anchor_1114_driver_share_79.83",
+   "expected": 79.83,
+   "actual": 79.83,
+   "pass": true
+  },
+  {
+   "name": "anchor_matched_driver_share_88.20",
+   "expected": 88.2,
+   "actual": 88.2,
+   "pass": true
+  },
+  {
+   "name": "anchor_corrected_exact_high_29485.5",
+   "expected": 29485.5,
+   "actual": 29485.5,
+   "pass": true
+  },
+  {
+   "name": "anchor_corrected_exact_low_27681.5",
+   "expected": 27681.5,
+   "actual": 27681.5,
+   "pass": true
+  }
+ ],
+ "assertion_summary": {
+  "total": 245,
+  "passed": 245,
+  "failed": 0
+ }
+}

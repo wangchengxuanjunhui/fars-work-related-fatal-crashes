@@ -1,0 +1,21 @@
+{
+ "retrieved": "2026-12-27",
+ "note": "Anchor values are abstract-level numbers from two published CFOI-FARS matched studies, verified in stage 1; full texts were paywalled.",
+ "byler_2016_2010": {
+  "citation": "Byler et al. 2016, Accident Analysis & Prevention",
+  "doi": "10.1016/j.aap.2016.02.004",
+  "pmid": "27054483",
+  "cfoi_highway_transport_cases": 1044,
+  "matched_to_fars": 953,
+  "matched_pct": 91.28
+ },
+ "rodriguez_acosta_2025_2011_2014": {
+  "citation": "Rodriguez-Acosta et al. 2025, Journal of Safety Research",
+  "doi": "10.1016/j.jsr.2025.03.009",
+  "pmid": "40483073",
+  "matched_workers": 4060,
+  "matched_crashes": 3822,
+  "matched_drivers": 3581,
+  "driver_share_matched_pct": 88.2
+ }
+}

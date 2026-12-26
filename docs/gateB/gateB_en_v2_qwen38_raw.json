@@ -1,0 +1,11 @@
+{
+  "provider": "siliconflow",
+  "model": "Qwen/Qwen3.8-27B",
+  "prompt_file": "gateB_en_v2_prompt_qwen.txt",
+  "prompt_chars": 51006,
+  "prompt_sha256": "3a70b7560ef112ee8eda241da044bd37eeb3964ba9aa69e098db057ac98bd850",
+  "requested_at": "2026-12-27T03:35:06",
+  "ok": false,
+  "elapsed_sec": 811.5,
+  "error": "HTTP 503 {\"code\":50508,\"message\":\"System is too busy now. Please try again later.\",\"data\":null}"
+}

@@ -1,0 +1,36 @@
+## Answers to four gate questions
+
+1. **Contribution in one sentence:**  
+   The manuscript provides a 25-year FARS-based series of work-related fatalities, quantifies the impact of missing/redacted codes, identifies state-year coding discontinuities, and calibrates the true burden using external matched studies—delivering new evidence on trends and data quality limitations, though it does not establish causality or refine estimates beyond order-of-magnitude calibration.
+
+2. **Strength vs benchmark and analysis adequacy:**  
+   The manuscript exceeds the simplest benchmark (raw WORK_INJ=1 counts by year) by adjusting for missing data (MAR and upper bound series), comparing trends against all traffic fatalities (slope difference p=0.036), auditing state-year jumps, and calibrating to external studies. The calibration (27,700–29,500 deaths) and jump analysis (56 state-years with ≥20-pp change) add substantial methodological rigor. However, the slope difference analysis (2010–2024: work-related +0.711% vs all fatalities +1.959%) is under-supported by narrative, and the MAR-adjusted series is not directly compared to the upper bound in the main findings. The comparison is appropriate but could better highlight how these elements reveal reporting instability.
+
+3. **Conclusions vs evidence:**  
+   The conclusion that "the series declined overall and observed deaths grew more slowly than all traffic deaths after 2010" is supported by the data and sensitivity analyses. However, statements like "its direction depends on state-year coding practice" (Discussion) and "capture ratios calibrate an order of 27,700–29,500 deaths" (abstract, conclusions) overreach: the direction shift after 2010 is statistically supported only in the MAR series (p=0.013), and the calibration assumes constant capture despite documented variation (e.g., 81.74% in 2010, 87.07% in 2011–2014). Competing explanations for rising unknown shares (e.g., changes in death-certificate practice, FARS data quality) are acknowledged but not tested against alternatives (e.g., state-level coding audits). Causal or policy claims (e.g., targeting rural roads) are unsupported by this descriptive study.
+
+4. **Fit for Injury Prevention and remaining pre-submission needs:**  
+   The manuscript fits Injury Prevention’s scope (occupational road deaths, data-driven public health) and meets word/formatting limits (2,977 words; 2 tables/2 figures; 28 references). STROBE is 97.1% complete (minor gap: item 6b N/A). ORCID is present, "accident" is avoided, and references adhere to Vancouver style. However, the data availability statement promises future repository deposition but lacks a DOI or URL placeholder; the PPI statement is formulaic; and the abstract omits key methodological details (e.g., sensitivity scenarios). Reviewers will demand clearer justification for the 2010–2024 trend interpretation and explicit linkage to public health actions.
+
+## Problems (P0 / P1 / P2)
+
+- **P1**: The claim "slower than all traffic fatalities" relies on a slope difference p=0.036 (observed) and p=0.076 (MAR-adjusted), but the manuscript does not emphasize that the observed 2010–2024 trend is non-significant (p=0.169) and only becomes significant after adjustment. This risks misleading interpretation.  
+- **P1**: The calibration arithmetic is correct (24,102 × 1.2234 = 29,486; ×1.1485 = 27,681), but the text states "an order of magnitude 27,700–29,500" without clarifying this is a static extrapolation, not an annual estimate. This could mislead readers about precision.  
+- **P1**: Table 1 reports "share of all fatalities" as 2.55% in 2000, but 1,070/41,945 = 2.55% (correct); however, the text says "2.50% of all traffic fatalities" (24,102/965,736 = 2.50%), creating ambiguity between numerator bases. This inconsistency must be resolved.  
+- **P2**: The pedestrian share increase (9.90% → 12.44%) is noted, but the non-significant trend (p=0.164 for 2010–2024) is buried in text; it should be highlighted in key messages or Table 2.  
+- **P2**: The "21 unstable states" list omits New Jersey (high-unknown state-year cells) and includes Georgia (listed in high-unknown states), but the manuscript does not explain why these states are "unstable" beyond unknown-share jumps.  
+- **P2**: The external calibration references Byler et al (2016) and Rodríguez-Acosta et al (2025), but the latter is a preprint (cited as "in press"); Injury Prevention may require a published reference.  
+
+No P0 (fatal flaws) exist, as data are internally consistent and methods are transparent.
+
+## Verdict
+**Major revision**  
+The manuscript is methodologically sound and addresses key gaps in occupational road-death surveillance but requires substantial revision to clarify trend interpretations, resolve data inconsistencies, and strengthen the link to public health action. Sensitivity and calibration are robust, but narrative framing of ambiguous findings (e.g., 2010–2024 direction shift) needs refinement. Journal standards are mostly met, but data availability and PPI statements need polish.
+
+## Top 3 fixes
+1. **Resolve the share discrepancy**: Explicitly distinguish in text and tables between "2.50% of all fatalities" (24,102/965,736) and "2.55% in 2000" (1,070/41,945), adding a footnote to Table 1 clarifying the denominators.  
+2. **Clarify the 2010–2024 trend**: Revise the abstract and results to emphasize that the observed trend is non-significant (p=0.169), the MAR-adjusted trend is significant (p=0.013), and the slope difference (p=0.036) indicates all fatalities grew faster—then discuss implications for coding instability.  
+3. **Strengthen public health linkage**: Add one sentence to conclusions specifying that findings *suggest* monitoring rural/interstate crashes and improving coding standards, but avoid causal claims; cite an example (e.g., "Targeting rural roads aligns with NIOSH recommendations [27]").  
+
+---  
+*Word count: 1,798 (excluding headers/footers).*

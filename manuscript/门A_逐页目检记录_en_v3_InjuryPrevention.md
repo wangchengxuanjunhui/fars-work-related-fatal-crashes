@@ -1,0 +1,36 @@
+# 门 A 逐页目检记录 · B 车道阶段 3 英文稿 v3（Injury Prevention）
+
+> 日期：2026-12-27 ｜ 检查对象：主稿 `GateA_proof_Manuscript_en_v3_InjuryPrevention.pdf`（12 页，201,333 字节，SHA-256 `62be46d375398865cabfce438cd49fb8d4278c1ac04d41fbe394721e9a57053a`）与同名 Word 审阅稿 `GateA_proof_Manuscript_en_v3_InjuryPrevention.docx`（52,855 字节，SHA-256 `c180d0495c79228c1f388d08c20ee0f5430d5b867f0c61fa568b46b15ba36917`）。
+> 源文件：`Manuscript_en_v3_InjuryPrevention.md`（35,483 字节，SHA-256 `f14ee579a1269868483279a957d2384bbbb4bab624b0caea9546f49fdcfe34fa`，本轮未改动）。
+> 方法：`_src/round017_workinj/stage3/build_gate_a_proof_v3.py` 把 Markdown 原样排成 A4 审阅稿（2.54 cm 页边距，Times New Roman 12 pt，表格网格线、表头重复、行不跨页，Key messages 短点与 29 条参考文献逐条独立成段），经 Word COM 导出 PDF 后用 `render_pages.py --dpi 110` 渲染至 `_src/round017_workinj/stage3/pages_v3/p001.png` 至 `p012.png`，12 页逐页用 read_image 目检。自动边界与占位符扫描见 `_src/round017_workinj/stage3/gate_a_layout_check_v3.json` 与 `_src/round017_workinj/stage3/gate_a_proof_v3_meta.json`。
+
+## 一、逐页记录（12 页）
+
+- 第 1 页：题名三行完整（含 `a 25-year single-source FARS series, WORK_INJ coding discontinuities, and comparison with matched studies`），Authors、Affiliation、Corresponding author（邮箱 16263597@cumt.edu.cn、ORCID 0009-0002-9609-2968）、Word count（2,999 words）、Abstract word count（249 words）、Figures and tables（2 figures and 2 tables）、Keywords 六词齐全。Abstract 四段 Objective、Methods、Results、Conclusions 完整，新口径数字 953 of 1,044（91.28%）、779（74.62%）、81.74% of matched、87.07%、27,700–32,300 与 −0.718%、−1.209 to −0.225、+1.050%、56 state-year jumps 21 states、79.60%、11.07%、64.62% 显示正常，无越界。
+- 第 2 页：Key messages 三个小标题与 7 条短点逐条独立成段，悬挂缩进正常（其中 matched-only agreement ratios 81.74% 与 87.07% 表述已按 v3 更新）。Introduction 前两段起排，[1] 至 [8] 编号引用完整，91.28%、953 of 1,044、3,822 crashes、4,060 workers、3,581 drivers 等数字清楚，无重叠。
+- 第 3 页：Introduction 余段（WORK_INJ 编码来源 [19,20]、四问与 STROBE [18]）完整。Methods 标题，Data source and study population 段（486,160,019 字节、881,056、965,736、2,216,286），Definitions 段（codes 0/1/8/9 与 [28]，code 7 与 2020–2024 files [29]，2002 Florida code 8，PER_TYP 分组，FUNC_SYS 与 RUR_URB 自 2015、LGT_COND 全期），Statistical analysis 标题与首段起排，R² 上标正常。
+- 第 4 页：Statistical analysis 余段（OLS 对数线性 HC1、准泊松 IRR、六个窗口、observed 与 MAR 与 upper bound 三序列、斜率差交互项、51 辖区 25 年 1,275 cells、≥20 百分点跳变规则、卡方与 Cramér V、八个预设敏感性场景、外部比较 [6][7] 及其分母表述、exact inverse ratios 1.1485 and 1.3402、245 与 796 assertions），Patient and public involvement 段，Ethics and reproducibility 段。Cramér 的 é 与 R² 显示正常。
+- 第 5 页：Results 标题，Data validation and coding distribution 段（965,736、24,102 与 2.50%、23,025 crashes、859,604/89.01%、1,770/0.18%、2002 Florida 1、80,259/8.31%、8.49%、336 至 379 与 0.79% 至 0.92%、51 jurisdictions、1,275 rows、245 与 796 assertions）。National burden and trends 三段（1,070 至 857 与 −19.91%、1,040 至 810 与 −22.12%、41,945 至 39,254 与 −6.42%、2005 年 1,192、2009 年 677、2.00% 至 2.84%、Table 1 与 Figure 1A、−0.718%、−0.911%、−0.913%、slope difference p=0.267、+0.711%、+1.959%、0.01231、SE 0.00587、z=2.098、p=0.036、+1.050%、p=0.076、+1.154%、−0.009 与 −0.0294、Table 2 与 Figure 1B、8,210 与 6,517）。Unknown and redacted coding 首段（3.23% 至 17.02%、56 与 21、57 与 22、最大下降三例）起排，负号与 en dash 无换行错位。
+- 第 6 页：编码段余文（Hawaii 2001–2002 17.14% 至 81.51%、2024 年 California 2,954/76.21% 与全国 5,304 的 55.7%、Texas 796/19.13%、Wisconsin 416/69.92%、New Mexico 188/45.97%、1,164 cells 与 82/31/14、12 states、Louisiana 30.44% 与 Texas 26.62% 与 New York 24.67% 与 Virginia 17.22% 与 Georgia 15.32%、median 2.28%、range 0.03% 至 30.44%、Figure 2、21 个不稳定州名单）。Composition of decedents 两段（19,185/79.60%、2,025/8.40%、2,669/11.07%、42/25/156、2024 年 653/68/125、行人份额 9.90%/11.72%/12.44%、卡方 58.092 df 10、Cramér V 0.0347、合并四类 51.789 df 6、0.0328、+0.457% 与 +1.380%、22,251/92.32%、1,838/7.63%、13、15,660/64.97%、5,705/5,074/4,881、3,990、2,541）。Roadway environment, 2015–2024 段（9,003 of 358,460、349,457、2,998/33.30%、442/4.91%、3,440/38.21%、16.36%、chi-square 3,755.206 df 9、V 0.1024、rural 5,818/64.62% 对 41.99%、urban 3,149/34.98% 对 57.59%、1,849.601 df 4、V 0.0718、daylight 5,658/62.85% 对 45.71%、1,470.802 df 8、V 0.0641、2024 年 517/63.83% 与 288/35.56%）。数字均无重叠。
+- 第 7 页：Sensitivity analyses and external calibration 两段（七个终点与高未知场景、2010–2019 窗口 +2.709% 与 +2.647%、exclude 2024 observed +1.089%/p=0.032、MAR +1.221%/p=0.013、unknown 与 redacted ≥20% observed −0.368% 与 +1.019%、MAR −0.393% 与 +1.157%、21 州 observed −0.794% 与 +1.433%、MAR −0.858% 与 +1.470%、五州 observed −0.998% 与 +0.978%、MAR −1.187% 与 +1.222%、2010 年 953 of 1,044（91.28%）、779 与 74.62%、81.74% of the 953 matched cases、ratio 1.3402（1,044/779）、2011–2014 年 3,535 of 4,060（87.07%，ratio 1.1485）、3,368 of 3,822（88.12%）、2,822/79.83% 对 3,581/88.20%、27,681.5 与 32,301.0、27,700–32,300、static scaling）。Discussion 标题与两段起排（24,102 与 23,025、约 0.7% 与 0.9%、+0.711%、p=0.036、+1.050%、p=0.076、[3,4]、8.31%/0.18%/8.49%、56/21、+1.470%、+1.222%、+1.157%、[19,20]、California 2,954、81.74% 与 87.07%、[21]、27,700–32,300）。无文字压边。
+- 第 8 页：Discussion 余三段（74.62% of the 1,044 CFOI 2010 highway cases、91.28%、[21]、+31% [22]、27,700–32,300 static illustration、驾驶员约 80% 与行人 11% 与 9.90% 至 12.44%、[15][16]、男性 92%、35–64 岁 65%、rural 64.62% 与 Interstate 33.30%、42.56% 与 12.50%、[23]、FARS 与 CFOI [6,7]、[10]、[24,25]、[26,27]、三段局限、收尾段）。Declarations 标题与 Contributors、Funding、Competing interests、Patient consent for publication、Ethics approval 五项。文字无裁切。
+- 第 9 页：Data availability statement（写明 FARS 公开可得，分析计划、派生面板、分析代码与结果文件在录用后存入公开仓库，无方括号待填标记）、Provenance and peer review、Use of artificial intelligence 三段完整。References 标题与第 1 至 13 条完整（Lai 2024 至 Iacobucci 2023），每条独立成段，悬挂缩进正常，DOI 与 PMID 换行未截断。
+- 第 10 页：References 第 14 条至第 29 条（Northcutt 2024 至 NHTSA FARS analytical user's manual 1975–2024，含新增 [29] DOI 10.21949/dz60-ft73），29 条编号连续无重复、无粘连，页面余白正常。
+- 第 11 页：Tables 标题，Table 1 表题、表头 10 列、9 个年份行（2000 至 2024）与 Note 完整同页，未跨页断表，1,289.50 等小数与负数正常。Table 2 表题、表头 6 列（Series、Window、Annual change % (95% CI)、p、Quasi-Poisson IRR (95% CI)、p）、7 行趋势与 Note 完整同页，CI 与 IRR 数值对齐，无截断错位。
+- 第 12 页：Figure legends 标题与 Figure 1、Figure 2 两段图注完整，均未跨页断开。全稿页码 Page 1 of 12 至 Page 12 of 12 连续，无空白页。
+
+## 二、发现与处理
+
+1. 首版构建即为 12 页，逐页目检未发现需要重新排版的版式缺陷（表格完整同页、图注完整、短点与参考文献逐条成段）。构建时唯一修正是文本抽取检查项：初版检查词表包含刊名全称 Injury Prevention，但 v3 稿件仅以缩写 Inj Prev 出现在参考文献中，属检查词表设置问题而非稿件缺字，改为 Inj Prev 后 32 项检查全中，源稿件未改动。
+2. 未填标记检查：`gate_a_layout_check_v3.json` 占位符命中 0 处，无方括号 URL。Data availability statement 写明仓库于录用后存放，属作者既定表述。若 A 车道按 BMJ 投稿流程要求投稿时提供仓库地址，可在投稿包阶段评估是否提前建库回填。
+3. 图件未嵌入主稿：按 Injury Prevention 与 BMJ 投稿惯例，Figure 1 与 Figure 2 的 TIF 与 PNG 为独立图件（前轮已生成并目检），主稿保留 Figure legends 节，本门禁核对两段图注与稿件一致。
+4. 版式定位说明：本次为 Gate A 内部审阅稿（A4，12 pt，1.15 倍行距，单栏），不是最终期刊投稿排版。正式投稿排版待门 B 复评、门 C、writing-gate 与公开仓库完成后由 A 车道按 BMJ Author Hub 最新要求制作并重新过门 A。
+
+## 三、自动检查与结论
+
+- 自动检查 `gate_a_layout_check_v3.json`：12 页全部 A4（595.3×841.9 pt），越出页面边界文本块 0 个，图线边界越界 0 个，占位符命中 0 处。
+- 文本抽取核对 `gate_a_proof_v3_meta.json`：32 项全部命中（题名、Abstract、Key messages、三个小标题、Introduction、Methods、Results、Discussion、Declarations、References、Table 1、Table 2、Figure 1、Figure 2、24,102、23,025、8.31、81.74、27,700、74.62、91.28、32,301.0、27,681.5、1.3402、1.1485、Inj Prev、29、2,999、249、Data availability statement、Patient and public involvement、STROBE）。
+- 12 页逐页目检完成，未见整段正文塞入表格、图件缺失、表头错位、文字裁切、公式溢出、页眉页脚异常或空白页。
+- 本轮只新增审阅稿 Word 与 PDF、排版脚本、自动检查与渲染图，未改动稿件正文、STROBE v3、Numbers_traceability、图件、阶段 1 与阶段 2 文件、A 车道目录与共享台账。
+
+结论：门 A 渲染目检对 `Manuscript_en_v3_InjuryPrevention.md` 判 PASS（12 页已看，0 占位符，表 1 与表 2 各完整同页，29 条参考文献逐条成段）。下一步：门 B v3 复评（至少 2 家、含至少 1 家 v2 未用厂商）确认 P0 清零，随后门 C、writing-gate、公开仓库与匿名回读。

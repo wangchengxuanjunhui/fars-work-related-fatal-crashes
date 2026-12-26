@@ -1,0 +1,39 @@
+## Answers to four gate questions
+
+1. **Contribution**: The manuscript presents a comprehensive analysis of work-related road traffic fatalities in the United States over a 25-year period using the FARS dataset. This is a genuine and non-trivial addition to the field as it provides a detailed and long-term perspective on this issue, which is crucial for understanding trends and informing policy. The evidence supports the contribution, as the analysis is robust and includes a variety of statistical methods and sensitivity analyses.
+
+2. **Strength relative to benchmark**: The manuscript is significantly stronger than a simple table of counts by year. It includes detailed statistical analyses, comparisons with matched studies, and a comprehensive discussion of the limitations and implications of the findings. The main analysis contains appropriate comparisons, such as the comparison with all traffic fatalities and the matched-study comparison.
+
+3. **Conclusions and evidence**: The conclusions are proportionate to the evidence presented. The manuscript acknowledges the limitations of the data and the analysis, including the potential for coding errors and the limitations of the matched studies. The discussion appropriately addresses the potential causes of the observed trends and the implications for policy and practice.
+
+4. **Journal fit and reviewer demands**: The manuscript meets the scope and requirements of Injury Prevention. It is an original research article that addresses a public health issue, uses a relevant dataset, and follows the STROBE guidelines. Reviewers would likely demand a thorough analysis of the limitations, a clear discussion of the implications for policy and practice, and a demonstration that the findings are robust to various sensitivity analyses.
+
+## Verification of v3 gate B items
+
+- **P1-a**: FIXED. The manuscript now correctly refers to the comparison crashes as "other fatal crashes (without a WORK_INJ=1 decedent)".
+- **P1-b**: FIXED. The manuscript now includes all 15 estimates in Appendix Table A1 and references this table in the Methods and Results sections.
+- **P1-c**: FIXED. The manuscript now defines the 51 jurisdictions as "50 states and the District of Columbia (51 jurisdictions)".
+- **P1-d**: FIXED. The manuscript now reports the correct percentages in the Discussion, matching the Results.
+- **P1-e**: FIXED. The manuscript now includes the statement "The MAR series assumes non-informative missingness and is not an estimate of true burden" in the Discussion.
+- **P1-f**: FIXED. The manuscript now correctly describes code 7 as "a manual-defined redacted value that appears only in Iowa records in the 2020-2024 files".
+- **P1-g**: FIXED. The manuscript now includes the statement "with descriptive priority for rural and Interstate corridors" in the Key messages and the Discussion.
+- **P1-h**: FIXED. The manuscript now includes "not significant" in Results and Discussion for the MAR slope difference.
+
+## Problems (P0 / P1 / P2)
+
+- **P0**: No P0 remains.
+- **P1**: 
+  - The manuscript could benefit from a more detailed discussion of the potential biases in the matched studies and how these biases might affect the findings.
+  - The manuscript could include a more comprehensive discussion of the potential implications of the findings for different types of road users, particularly pedestrians and cyclists.
+- **P2**: 
+  - The manuscript could consider including additional analyses, such as a breakdown of work-related deaths by industry or occupation.
+
+## Verdict
+
+**Accept**: The manuscript meets the requirements of Injury Prevention and presents a valuable contribution to the field. The analysis is robust, the conclusions are proportionate to the evidence, and the manuscript addresses the limitations of the data and analysis. No P0 issues remain, and the suggested P1 and P2 improvements are optional.
+
+## Top 3 fixes
+
+1. Include a more detailed discussion of potential biases in the matched studies and their impact on the findings.
+2. Include a more comprehensive discussion of the implications of the findings for different types of road users, particularly pedestrians and cyclists.
+3. Consider including additional analyses, such as a breakdown of work-related deaths by industry or occupation.
