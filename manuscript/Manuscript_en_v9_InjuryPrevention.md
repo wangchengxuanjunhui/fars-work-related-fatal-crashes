@@ -12,7 +12,7 @@
 
 **Figures and tables:** 2 figures and 2 tables (main text); 2 supplementary tables (Appendix Tables A1 and A2)
 
-**Keywords:** work-related injury; road traffic crash; FARS; WORK_INJ; occupational safety; coding completeness
+**Keywords:** work-related road traffic crashes; FARS; occupational mortality; coding completeness
 
 ## Abstract
 
@@ -33,14 +33,14 @@
 
 **What this study adds**
 
-- A 25-year national FARS series of 24,102 work-related decedents and 23,025 crashes, declining over 2000–2024, with no significant observed trend after 2010 and a lower observed slope than all traffic deaths.
-- Unknown and redacted WORK_INJ codes covered 8.49% of decedents, and unknown shares jumped by at least 20 percentage points in 56 state-years across 21 states.
-- Scaling by matched-study ratios under constant capture gave a static order of 27,700–32,300 deaths, not an annual corrected count.
+- A 25-year national FARS series of 24,102 work-related decedents and 23,025 crashes declined over 2000–2024, with no significant observed trend after 2010 and a lower observed slope than all traffic deaths.
+- Unknown and redacted WORK_INJ codes covered 8.49% of decedents, unknown shares jumped by at least 20 percentage points in 56 state-years across 21 states, and scaling by matched-study ratios under constant capture gave a static order of 27,700–32,300 deaths, not an annual corrected count.
 
 **How might this study affect research, practice, or policy**
 
-- Studies using FARS WORK_INJ should report unknown and redacted shares and test for state-year coding discontinuities.
-- Occupational road safety monitoring should link FARS with CFOI and other sources, with descriptive priority for rural and Interstate corridors.
+- Studies using FARS WORK_INJ should report unknown and redacted shares and test for state-year coding discontinuities, and monitoring should link FARS with CFOI and other sources with descriptive priority for rural and Interstate corridors.
+
+
 
 ## Introduction
 

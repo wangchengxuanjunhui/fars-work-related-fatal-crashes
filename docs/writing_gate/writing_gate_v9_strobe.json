@@ -1,7 +1,7 @@
 [
   {
-    "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\STROBE_checklist_en_v8.md",
-    "chars": 23870,
+    "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\STROBE_checklist_en_v9.md",
+    "chars": 24057,
     "level": "PASS_WITH_WARN",
     "reason": "存在 2 处警告项，需逐条判断后改写",
     "ai": {
@@ -17,7 +17,7 @@
         {
           "index": 1,
           "score": 19.0,
-          "len": 383
+          "len": 406
         },
         {
           "index": 2,
@@ -247,7 +247,7 @@
         {
           "index": 47,
           "score": 19.0,
-          "len": 1138
+          "len": 1302
         }
       ]
     },
@@ -258,8 +258,8 @@
         "severity": "advisory",
         "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
         "match": "limitation",
-        "offset": 8768,
-        "end": 8778,
+        "offset": 8791,
+        "end": 8801,
         "line": 20,
         "paragraph": 3
       },
@@ -269,8 +269,8 @@
         "severity": "advisory",
         "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
         "match": "limitation",
-        "offset": 11974,
-        "end": 11984,
+        "offset": 11997,
+        "end": 12007,
         "line": 25,
         "paragraph": 3
       },
@@ -280,8 +280,8 @@
         "severity": "advisory",
         "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
         "match": "limitation",
-        "offset": 19228,
-        "end": 19238,
+        "offset": 19251,
+        "end": 19261,
         "line": 40,
         "paragraph": 3
       },
@@ -291,8 +291,8 @@
         "severity": "advisory",
         "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
         "match": "limitation",
-        "offset": 20385,
-        "end": 20395,
+        "offset": 20408,
+        "end": 20418,
         "line": 41,
         "paragraph": 3
       },
@@ -302,8 +302,8 @@
         "severity": "warn",
         "advice": "密度门控；单次出现不必改，≥阈值时用具体证据替换（'robust performance' → 'RMSE 2.1→1.3'）。",
         "match": "robust",
-        "offset": 9520,
-        "end": 9526,
+        "offset": 9543,
+        "end": 9549,
         "line": 22,
         "paragraph": 3
       },
@@ -313,8 +313,8 @@
         "severity": "warn",
         "advice": "密度门控；单次出现不必改，≥阈值时用具体证据替换（'robust performance' → 'RMSE 2.1→1.3'）。",
         "match": "robust",
-        "offset": 9752,
-        "end": 9758,
+        "offset": 9775,
+        "end": 9781,
         "line": 22,
         "paragraph": 3
       }

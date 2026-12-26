@@ -1,45 +1,45 @@
 {
- "generated": "2026-12-27 05:24:20",
- "source_main": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\Manuscript_en_v8_InjuryPrevention.md",
- "source_main_sha256": "3c8238822bde87e0ef62f1b2e919f2fc6af4a5c7c6565392d8ee9ce9ef22e9e8",
- "source_appendix": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\Appendix_en_v8_InjuryPrevention.md",
- "source_appendix_sha256": "4ee46f1635c4ecfef6b4f76c43f0035e140e9c4893d4cb89d1168c28691e474a",
+ "generated": "2026-12-27 05:34:56",
+ "source_main": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\Manuscript_en_v9_InjuryPrevention.md",
+ "source_main_sha256": "ee3ae04cf1179730be98d0f9bdefe8e1c418a5431a4e94da822300cf0e16d90f",
+ "source_appendix": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\Appendix_en_v9_InjuryPrevention.md",
+ "source_appendix_sha256": "2a82e8e48f67489d4df870a5ac28971a05d400cbda4215909a4164adbc30174c",
  "main": {
-  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v8_InjuryPrevention.docx",
-  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v8_InjuryPrevention.pdf",
-  "docx_sha256": "f4662c2a4d21b7ae3c8fea99d656de1cdb9c6dd73d81c89c25c95ce59cc007bc",
-  "pdf_sha256": "d1a6856ea38cbb905d94abba93a60e95f9adb00c7b086e5e0fab4366e289e0a8",
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v9_InjuryPrevention.docx",
+  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v9_InjuryPrevention.pdf",
+  "docx_sha256": "dbbfc67038e7286dbea6ee3cd28048c105a0c9a804616170e13e57a812667c1f",
+  "pdf_sha256": "26c0423f7b04309dc7b7d95fd27d40e3b64788b675f14d401b1f111de3761302",
   "pdf_pages": 12,
-  "blocks": 119,
+  "blocks": 117,
   "counts": {
    "title": 1,
    "h1": 10,
    "h2": 13,
    "p": 57,
-   "bullet": 7,
+   "bullet": 5,
    "refitem": 29,
    "table": 2
   },
   "page_map": [
    {
     "page": 1,
-    "chars": 2422,
+    "chars": 2409,
     "head": "Page 1 of 12 Work-related road traffic fatalities in the United States, 2000– 2024: a 25-year single-source FARS series, WORK_INJ "
    },
    {
     "page": 2,
-    "chars": 2720,
+    "chars": 2778,
     "head": "Page 2 of 12 Conclusions: The observed series declined; after 2010 it had no significant trend but a lower slope than all traffic "
    },
    {
     "page": 3,
-    "chars": 2937,
-    "head": "Page 3 of 12 Acosta et al matched 2011–2014 data (3,822 crashes, 4,060 workers, 3,581 drivers) [7]. Neither provides a 25-year sin"
+    "chars": 2934,
+    "head": "Page 3 of 12 Neither provides a 25-year single-source series or audits reporting codes. State and industry studies cover a 2000–20"
    },
    {
     "page": 4,
-    "chars": 3093,
-    "head": "Page 4 of 12 annual percentage change as (exp(β)−1)×100 and R². A Poisson model with year alone, adjusted for Pearson overdispersi"
+    "chars": 3009,
+    "head": "Page 4 of 12 adjusted for Pearson overdispersion, gave quasi-Poisson incidence rate ratios (IRRs). We report four main windows (20"
    },
    {
     "page": 5,
@@ -84,10 +84,10 @@
   ]
  },
  "appendix": {
-  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v8_InjuryPrevention.docx",
-  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v8_InjuryPrevention.pdf",
-  "docx_sha256": "c307dbf6f0b4d68a905ad1e6d827534854c0dec31b842dbc78cbfec81f0b2a0e",
-  "pdf_sha256": "605905e51e6c40e19ab621abe887fb06eda2694ec8375229008428eac9c31239",
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v9_InjuryPrevention.docx",
+  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v9_InjuryPrevention.pdf",
+  "docx_sha256": "044d70f97daaf16c51b7c1267bae01389dd618b52c7693423c3cf22c6e898910",
+  "pdf_sha256": "070be242c3e8ab6bcaed17f609e140d54cdb11ec72c99efb4a3e32ae750834c8",
   "pdf_pages": 2,
   "blocks": 9,
   "counts": {
@@ -114,13 +114,13 @@
  },
  "word_pdf": {
   "main": {
-   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v8_InjuryPrevention.docx",
-   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v8_InjuryPrevention.pdf",
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v9_InjuryPrevention.docx",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v9_InjuryPrevention.pdf",
    "pages": 12
   },
   "appendix": {
-   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v8_InjuryPrevention.docx",
-   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v8_InjuryPrevention.pdf",
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v9_InjuryPrevention.docx",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v9_InjuryPrevention.pdf",
    "pages": 2
   }
  },
@@ -300,6 +300,14 @@
   {
    "key": "data/national_year_panel.csv",
    "present": true
+  },
+  {
+   "key": "work-related road traffic crashes; FARS; occupational mortality; coding completeness",
+   "present": true
+  },
+  {
+   "key": "unknown shares jumped by at least 20 percentage points in 56 state-years across 21 states",
+   "present": true
   }
  ],
  "pdf_text_checks_appendix": [
@@ -408,7 +416,7 @@
    "present": true
   },
   {
-   "key": "Manuscript_en_v8_InjuryPrevention.md",
+   "key": "Manuscript_en_v9_InjuryPrevention.md",
    "present": true
   },
   {

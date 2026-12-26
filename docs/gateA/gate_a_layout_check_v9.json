@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27 05:24:24",
+ "generated": "2026-12-27 05:35:01",
  "documents": {
   "main": {
    "scope": "main",
-   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v8_InjuryPrevention.pdf",
-   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v8_InjuryPrevention.docx",
-   "pdf_sha256": "d1a6856ea38cbb905d94abba93a60e95f9adb00c7b086e5e0fab4366e289e0a8",
-   "docx_sha256": "f4662c2a4d21b7ae3c8fea99d656de1cdb9c6dd73d81c89c25c95ce59cc007bc",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v9_InjuryPrevention.pdf",
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v9_InjuryPrevention.docx",
+   "pdf_sha256": "26c0423f7b04309dc7b7d95fd27d40e3b64788b675f14d401b1f111de3761302",
+   "docx_sha256": "dbbfc67038e7286dbea6ee3cd28048c105a0c9a804616170e13e57a812667c1f",
    "pages": 12,
    "page_size_a4": true,
    "out_of_page_blocks": [],
@@ -15,7 +15,7 @@
    "per_page": [
     {
      "page": 1,
-     "chars": 2455,
+     "chars": 2442,
      "text_bbox": [
       72.0,
       72.8,
@@ -30,7 +30,7 @@
     },
     {
      "page": 2,
-     "chars": 2757,
+     "chars": 2815,
      "text_bbox": [
       72.0,
       72.5,
@@ -45,7 +45,7 @@
     },
     {
      "page": 3,
-     "chars": 2974,
+     "chars": 2971,
      "text_bbox": [
       72.0,
       72.5,
@@ -60,7 +60,7 @@
     },
     {
      "page": 4,
-     "chars": 3125,
+     "chars": 3040,
      "text_bbox": [
       72.0,
       72.5,
@@ -197,10 +197,10 @@
   },
   "appendix": {
    "scope": "appendix",
-   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v8_InjuryPrevention.pdf",
-   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v8_InjuryPrevention.docx",
-   "pdf_sha256": "605905e51e6c40e19ab621abe887fb06eda2694ec8375229008428eac9c31239",
-   "docx_sha256": "c307dbf6f0b4d68a905ad1e6d827534854c0dec31b842dbc78cbfec81f0b2a0e",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v9_InjuryPrevention.pdf",
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v9_InjuryPrevention.docx",
+   "pdf_sha256": "070be242c3e8ab6bcaed17f609e140d54cdb11ec72c99efb4a3e32ae750834c8",
+   "docx_sha256": "044d70f97daaf16c51b7c1267bae01389dd618b52c7693423c3cf22c6e898910",
    "pages": 2,
    "page_size_a4": true,
    "out_of_page_blocks": [],

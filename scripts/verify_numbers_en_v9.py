@@ -1,13 +1,13 @@
 # -*- coding: utf-8 -*-
-"""Full-text number reconciliation for Manuscript_en_v8_InjuryPrevention.md.
+"""Full-text number reconciliation for Manuscript_en_v9_InjuryPrevention.md.
 
 Checks every numeric claim in the abstract, main text, tables and figure legends
 against results_stage2.json and verify_stage2_result.json (stage 2), derived
 percentages, and an explicit literature whitelist. Also verifies word counts,
-table cells, reference citation coverage, Appendix Tables A1 and A2, the v6 Data availability URL, the v7 front-page table count and Appendix backtick fix, and the v8 Table 1 note naming the public repository file.
+table cells, reference citation coverage, Appendix Tables A1 and A2, the v6 Data availability URL, the v7 front-page table count and Appendix backtick fix, the v8 Table 1 note naming the public repository file, and the v9 BMJ format corrections (4 keywords without prohibited words and a 5-bullet Key messages box).
 
-Usage: python verify_numbers_en_v8.py [--md PATH] [--version v8]
-Writes verify_numbers_en_v8_result.json next to the stage 3 directory.
+Usage: python verify_numbers_en_v9.py [--md PATH] [--version v9]
+Writes verify_numbers_en_v9_result.json next to the stage 3 directory.
 """
 import io
 import json
@@ -18,15 +18,15 @@ import hashlib
 BASE = r"C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线"
 S3 = BASE + r"\阶段3-B-工作相关致命道路事故"
 S2 = BASE + r"\阶段2-B-工作相关致命道路事故"
-MD_DEFAULT = S3 + r"\Manuscript_en_v8_InjuryPrevention.md"
-APP_DEFAULT = S3 + r"\Appendix_en_v8_InjuryPrevention.md"
+MD_DEFAULT = S3 + r"\Manuscript_en_v9_InjuryPrevention.md"
+APP_DEFAULT = S3 + r"\Appendix_en_v9_InjuryPrevention.md"
 RES = S2 + r"\results_stage2.json"
 VER = S2 + r"\verify_stage2_result.json"
 FIGS = S3 + r"\figures\figure_sources.json"
 REFS = S3 + r"\refs_verify_v1_result.json"
-OUT = S3 + r"\verify_numbers_en_v8_result.json"
+OUT = S3 + r"\verify_numbers_en_v9_result.json"
 SUPP = S3 + r"\supplemental_v3_recompute.json"
-APPT = S3 + r"\appendix_v8_tables.json"
+APPT = S3 + r"\appendix_v9_tables.json"
 HAC = S3 + r"\supplemental_v5_hac.json"
 
 
@@ -48,7 +48,7 @@ def fmt(x):
 
 md_path = MD_DEFAULT
 app_path = APP_DEFAULT
-version = "v8"
+version = "v9"
 args = sys.argv[1:]
 if "--md" in args:
     md_path = args[args.index("--md") + 1]
@@ -524,7 +524,13 @@ awc_calc = len(abs_body.split())
 ck(awc is not None and int(awc.group(1)) == awc_calc, "K_awc_calc", f"claim vs {awc_calc}")
 ck(awc_calc <= 250, "K_awc_limit", awc_calc)
 kw = re.search(r"\*\*Keywords:\*\* (.+)", raw)
-ck(kw is not None and len([x.strip() for x in kw.group(1).split(";")]) == 6, "K_keywords", kw.group(1) if kw else None)
+kws = [x.strip() for x in kw.group(1).split(";")] if kw else []
+ck(len(kws) == 4, "K_keywords", kws)
+ck(not any(any(w in k.lower() for w in ["injury", "prevention", "accident"]) for k in kws), "v9_keywords_no_prohibited_terms", kws)
+km_text = raw[raw.index("## Key messages"):raw.index("## Introduction")]
+km_bullets = re.findall(r"^- .+$", km_text, flags=re.M)
+ck(len(km_bullets) == 5, "v9_key_messages_five_bullets", len(km_bullets))
+ck(all(h in km_text for h in ["What is already known on this topic", "What this study adds", "How might this study affect research, practice, or policy"]), "v9_key_messages_headings")
 ck("2 figures and 2 tables" in raw, "K_fig_tables_claim")
 
 # --------------------------------------------------------------- L. refs
@@ -774,8 +780,8 @@ ck(FRONT_NEW in raw, "v7_front_supplementary_two", FRONT_NEW)
 ck(FRONT_OLD not in raw, "v7_front_old_count_absent")
 ck("1 supplementary table" not in raw, "v7_no_one_supplementary")
 ck("`" not in app_raw, "v7_appendix_no_backticks")
-ck(app_raw.splitlines()[4] == "This appendix accompanies Manuscript_en_v8_InjuryPrevention.md and contains Tables A1 and A2 referenced in the main text.",
-   "v8_appendix_opening_line", app_raw.splitlines()[4] if len(app_raw.splitlines()) > 4 else "")
+ck(app_raw.splitlines()[4] == "This appendix accompanies Manuscript_en_v9_InjuryPrevention.md and contains Tables A1 and A2 referenced in the main text.",
+   "v9_appendix_opening_line", app_raw.splitlines()[4] if len(app_raw.splitlines()) > 4 else "")
 
 # v8 Table 1 note unified with the public repository cited in the Data availability statement
 T1_NOTE_NEW = "The full 25-year series is available in the public repository (data/national_year_panel.csv)."
@@ -789,7 +795,7 @@ ck(raw.count(T1_NOTE_NEW) == 1, "v8_t1_note_once", raw.count(T1_NOTE_NEW))
 app_txt = nrm(app_raw)
 ck("### Table A1." in app_raw, "O_table_a1_heading")
 ck("### Table A2." in app_raw, "O_table_a2_heading")
-ck("Manuscript_en_v8_InjuryPrevention.md" in app_raw, "O_appendix_names_v8")
+ck("Manuscript_en_v9_InjuryPrevention.md" in app_raw, "O_appendix_names_v9")
 ck("All 16 rows are prespecified" in app_raw, "O_appendix_note_prespecified")
 ck("are not national totals" in app_raw, "O_appendix_note_subsets")
 ck("The 2010\u20132019-only scenario and the 2000\u20132009 window each fit a 10-year window" in app_raw, "O_appendix_note_window")

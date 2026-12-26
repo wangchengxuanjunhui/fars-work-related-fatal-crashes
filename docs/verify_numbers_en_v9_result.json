@@ -1,0 +1,30 @@
+{
+  "manuscript": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\Manuscript_en_v9_InjuryPrevention.md",
+  "appendix": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\Appendix_en_v9_InjuryPrevention.md",
+  "appendix_sha256": "2a82e8e48f67489d4df870a5ac28971a05d400cbda4215909a4164adbc30174c",
+  "appendix_table_a1_rows": 16,
+  "appendix_table_a2_rows": 8,
+  "appendix_table_a1_checks": 80,
+  "appendix_table_a2_checks": 32,
+  "version": "v9",
+  "sha256": "ee3ae04cf1179730be98d0f9bdefe8e1c418a5431a4e94da822300cf0e16d90f",
+  "bytes": 35723,
+  "checked": 651,
+  "passed": 651,
+  "failed": 0,
+  "fails": [],
+  "warnings": [
+    {
+      "kind": "numeric_tokens_uncovered",
+      "values": [],
+      "count": 0
+    }
+  ],
+  "word_count_main": 2997,
+  "word_count_abstract": 250,
+  "table1_cells": 81,
+  "table2_checks": 54,
+  "refs": 29,
+  "self_citations_injprev": 13,
+  "self_citations_injprev_2021_2026": 12
+}
