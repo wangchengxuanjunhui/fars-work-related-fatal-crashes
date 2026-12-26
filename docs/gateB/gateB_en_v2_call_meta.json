@@ -1,0 +1,145 @@
+{
+ "deepseek": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 96.5,
+  "requested_at": "2026-12-27T03:35:06",
+  "usage": {
+   "prompt_tokens": 14826,
+   "completion_tokens": 10986,
+   "total_tokens": 25812,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 9278,
+    "safety_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 14826
+  },
+  "error": null,
+  "text_chars": 7375,
+  "prompt_file": "gateB_en_v2_prompt_deepseek.txt",
+  "prompt_bytes": 51540,
+  "prompt_sha256": "0aee9b1455fbb6b39db23dcda9440ce5edd4c28a871fd036951654b925a6a7e9",
+  "raw_file": "gateB_en_v2_deepseek_raw.json",
+  "raw_bytes": 8215,
+  "raw_sha256": "ddf7d0f772a7f2ee06a58aabfbc6c77b0cbe0be4b6945b83f6c47530aeaa6085",
+  "text_file": "gateB_en_v2_deepseek_text.txt",
+  "text_bytes": 7479,
+  "text_sha256": "deb84907c9ecf757a0a484a6c12eea367a37d47841371ae9f3aafeae18ae9fef",
+  "text_lines": 57
+ },
+ "qwen38": {
+  "provider": "siliconflow",
+  "model": "Qwen/Qwen3.8-27B",
+  "ok": false,
+  "finish": null,
+  "elapsed_sec": 811.5,
+  "requested_at": "2026-12-27T03:35:06",
+  "usage": null,
+  "error": "HTTP 503 {\"code\":50508,\"message\":\"System is too busy now. Please try again later.\",\"data\":null}",
+  "text_chars": 0,
+  "prompt_file": "gateB_en_v2_prompt_qwen.txt",
+  "prompt_bytes": 51379,
+  "prompt_sha256": "3a70b7560ef112ee8eda241da044bd37eeb3964ba9aa69e098db057ac98bd850",
+  "raw_file": "gateB_en_v2_qwen38_raw.json",
+  "raw_bytes": 420,
+  "raw_sha256": "b065f3dcd017e6033bdd4355904271c849c81f0cac37cc0555b399c6895254cf",
+  "text_file": "gateB_en_v2_qwen38_text.txt",
+  "text_bytes": 0,
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "text_lines": 0
+ },
+ "zhipu": {
+  "provider": "zhipu",
+  "model": "glm-4-flash",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 9.3,
+  "requested_at": "2026-12-27T03:35:06",
+  "usage": {
+   "completion_tokens": 504,
+   "prompt_tokens": 15242,
+   "total_tokens": 15746
+  },
+  "error": null,
+  "text_chars": 2660,
+  "prompt_file": "gateB_en_v2_prompt_zhipu.txt",
+  "prompt_bytes": 51086,
+  "prompt_sha256": "35fd32707a8677091fa9900427a7e4f4b63cbaa7fedb96ba949299ddfe8cd2c7",
+  "raw_file": "gateB_en_v2_zhipu_raw.json",
+  "raw_bytes": 3119,
+  "raw_sha256": "94312c3204490c62ee3689fdf500e2ceb4198737e51a84b41176bf7f09715b4c",
+  "text_file": "gateB_en_v2_zhipu_text.txt",
+  "text_bytes": 2660,
+  "text_sha256": "1034c9b0b5cedd4469e2775af92f8016c3df1cc651b106dd99463d6d3322beca",
+  "text_lines": 28
+ },
+ "ling": {
+  "provider": "siliconflow",
+  "model": "inclusionAI/Ling-flash-2.0",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 28.5,
+  "requested_at": "2026-12-27T03:35:06",
+  "usage": {
+   "prompt_tokens": 18131,
+   "completion_tokens": 1554,
+   "total_tokens": 19685,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 18131
+  },
+  "error": null,
+  "text_chars": 5971,
+  "prompt_file": "gateB_en_v2_prompt_ling.txt",
+  "prompt_bytes": 51046,
+  "prompt_sha256": "0c46383b54d59cc35f34fb03ab810d34aae707933c2d4393edf6c11e5f0f7ba7",
+  "raw_file": "gateB_en_v2_ling_raw.json",
+  "raw_bytes": 6657,
+  "raw_sha256": "4bedb8cd5d976209fd6d174aa48198e345bbafb7cda6881912b8464805dda2d6",
+  "text_file": "gateB_en_v2_ling_text.txt",
+  "text_bytes": 6004,
+  "text_sha256": "b72b2a7a42a8684ad3fa608fc6a48b4d405176b6e19f5b665c2004ad4e4ebc38",
+  "text_lines": 36
+ },
+ "kimi": {
+  "provider": "siliconflow",
+  "model": "Pro/moonshotai/Kimi-K2.6",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 509.3,
+  "requested_at": "2026-12-27T03:48:44",
+  "usage": {
+   "prompt_tokens": 14807,
+   "completion_tokens": 16229,
+   "total_tokens": 31036,
+   "completion_tokens_details": {
+    "reasoning_tokens": 15320
+   },
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 14807
+  },
+  "error": null,
+  "text_chars": 4182,
+  "prompt_file": "gateB_en_v2_prompt_kimi.txt",
+  "prompt_bytes": 51379,
+  "prompt_sha256": "3a70b7560ef112ee8eda241da044bd37eeb3964ba9aa69e098db057ac98bd850",
+  "raw_file": "gateB_en_v2_kimi_raw.json",
+  "raw_bytes": 4915,
+  "raw_sha256": "9698019c907fc9d6b6912bdfe066c75316fd35675307e52b0cc94c8a136f9a82",
+  "text_file": "gateB_en_v2_kimi_text.txt",
+  "text_bytes": 4220,
+  "text_sha256": "a9b4d8d0d2ed499bdd0e93fcd8275e52e2abd650edc15b58af2c856cff1da59c",
+  "text_lines": 32
+ }
+}

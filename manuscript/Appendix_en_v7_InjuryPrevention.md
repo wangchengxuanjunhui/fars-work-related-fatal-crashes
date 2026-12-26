@@ -2,7 +2,7 @@
 
 **Work-related road traffic fatalities in the United States, 2000–2024: a 25-year single-source FARS series, WORK_INJ coding discontinuities, and comparison with matched studies**
 
-This appendix accompanies `Manuscript_en_v5_InjuryPrevention.md` and contains Tables A1 and A2 referenced in the main text.
+This appendix accompanies Manuscript_en_v7_InjuryPrevention.md and contains Tables A1 and A2 referenced in the main text.
 
 ### Table A1. Prespecified sensitivity analyses and the 2000–2009 window for annual trends in work-related road traffic fatalities, 2000–2024 and 2010–2024
 

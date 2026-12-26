@@ -1,13 +1,13 @@
 # -*- coding: utf-8 -*-
-"""Full-text number reconciliation for Manuscript_en_v5_InjuryPrevention.md.
+"""Full-text number reconciliation for Manuscript_en_v7_InjuryPrevention.md.
 
 Checks every numeric claim in the abstract, main text, tables and figure legends
 against results_stage2.json and verify_stage2_result.json (stage 2), derived
 percentages, and an explicit literature whitelist. Also verifies word counts,
-table cells, reference citation coverage, Appendix Tables A1 and A2 and the v5 fixes.
+table cells, reference citation coverage, Appendix Tables A1 and A2, the v6 Data availability URL and the v7 front-page table count and Appendix backtick fix.
 
-Usage: python verify_numbers_en_v5.py [--md PATH] [--version v5]
-Writes verify_numbers_en_v5_result.json next to the stage 3 directory.
+Usage: python verify_numbers_en_v7.py [--md PATH] [--version v7]
+Writes verify_numbers_en_v7_result.json next to the stage 3 directory.
 """
 import io
 import json
@@ -18,15 +18,15 @@ import hashlib
 BASE = r"C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线"
 S3 = BASE + r"\阶段3-B-工作相关致命道路事故"
 S2 = BASE + r"\阶段2-B-工作相关致命道路事故"
-MD_DEFAULT = S3 + r"\Manuscript_en_v5_InjuryPrevention.md"
-APP_DEFAULT = S3 + r"\Appendix_en_v5_InjuryPrevention.md"
+MD_DEFAULT = S3 + r"\Manuscript_en_v7_InjuryPrevention.md"
+APP_DEFAULT = S3 + r"\Appendix_en_v7_InjuryPrevention.md"
 RES = S2 + r"\results_stage2.json"
 VER = S2 + r"\verify_stage2_result.json"
 FIGS = S3 + r"\figures\figure_sources.json"
 REFS = S3 + r"\refs_verify_v1_result.json"
-OUT = S3 + r"\verify_numbers_en_v5_result.json"
+OUT = S3 + r"\verify_numbers_en_v7_result.json"
 SUPP = S3 + r"\supplemental_v3_recompute.json"
-APPT = S3 + r"\appendix_v5_tables.json"
+APPT = S3 + r"\appendix_v7_tables.json"
 HAC = S3 + r"\supplemental_v5_hac.json"
 
 
@@ -48,7 +48,7 @@ def fmt(x):
 
 md_path = MD_DEFAULT
 app_path = APP_DEFAULT
-version = "v5"
+version = "v7"
 args = sys.argv[1:]
 if "--md" in args:
     md_path = args[args.index("--md") + 1]
@@ -706,6 +706,9 @@ banned = {
     "old_through_2024": "for 2000 through 2024",
     "old_lighting_restricted": "lighting was restricted to the same window",
     "old_driver_near79": "driver share stayed near 79%",
+    # v6 fixes (Gate B v4 P1-d Data availability URL backfill)
+    "old_upon_acceptance": "upon acceptance",
+    "old_will_be_deposited": "will be deposited",
 }
 for k, b in banned.items():
     ck(b not in raw, "N_fixed_" + k, b)
@@ -754,11 +757,31 @@ for needle, label in [
 ]:
     ck(needle in txt, label, f"missing: {needle}")
 
+# v6 P1-d Data availability repository URL
+REPO_URL = "https://github.com/wangchengxuanjunhui/fars-work-related-fatal-crashes"
+ck(("**Data availability statement:**" in raw), "v6_da_statement_label")
+ck(("openly available at " + REPO_URL + ".") in raw, "v6_da_repo_url", REPO_URL)
+ck(raw.count(REPO_URL) == 1, "v6_da_url_once", raw.count(REPO_URL))
+ck("upon acceptance" not in raw, "v6_da_no_upon_acceptance")
+ck("will be deposited" not in raw, "v6_da_no_will_be_deposited")
+ck("FARS data are publicly available from the National Highway Traffic Safety Administration." in raw, "v6_da_fars_source")
+ck(REPO_URL not in app_raw, "v6_appendix_unaffected")
+
+# v7 front-page supplementary-table count and Appendix backtick fix
+FRONT_NEW = "**Figures and tables:** 2 figures and 2 tables (main text); 2 supplementary tables (Appendix Tables A1 and A2)"
+FRONT_OLD = "**Figures and tables:** 2 figures and 2 tables (main text); 1 supplementary table (Appendix Table A1)"
+ck(FRONT_NEW in raw, "v7_front_supplementary_two", FRONT_NEW)
+ck(FRONT_OLD not in raw, "v7_front_old_count_absent")
+ck("1 supplementary table" not in raw, "v7_no_one_supplementary")
+ck("`" not in app_raw, "v7_appendix_no_backticks")
+ck(app_raw.splitlines()[4] == "This appendix accompanies Manuscript_en_v7_InjuryPrevention.md and contains Tables A1 and A2 referenced in the main text.",
+   "v7_appendix_opening_line", app_raw.splitlines()[4] if len(app_raw.splitlines()) > 4 else "")
+
 # --------------------------------------------------------------- O. Appendix Tables A1 and A2
 app_txt = nrm(app_raw)
 ck("### Table A1." in app_raw, "O_table_a1_heading")
 ck("### Table A2." in app_raw, "O_table_a2_heading")
-ck("Manuscript_en_v5_InjuryPrevention.md" in app_raw, "O_appendix_names_v5")
+ck("Manuscript_en_v7_InjuryPrevention.md" in app_raw, "O_appendix_names_v7")
 ck("All 16 rows are prespecified" in app_raw, "O_appendix_note_prespecified")
 ck("are not national totals" in app_raw, "O_appendix_note_subsets")
 ck("The 2010\u20132019-only scenario and the 2000\u20132009 window each fit a 10-year window" in app_raw, "O_appendix_note_window")

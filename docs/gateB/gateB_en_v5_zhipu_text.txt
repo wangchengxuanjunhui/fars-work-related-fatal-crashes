@@ -1,0 +1,31 @@
+## Answers to four gate questions
+
+1. **Contribution**: The manuscript presents a comprehensive 25-year analysis of work-related road traffic fatalities in the United States using the FARS dataset. This is a genuine and non-trivial addition to the field as it provides a detailed and long-term perspective on this issue, which is crucial for understanding trends and informing policy. The evidence supporting this contribution is robust, with detailed statistical analyses and comparisons with matched studies.
+
+2. **Strength relative to benchmark**: The manuscript significantly strengthens the simple benchmark of FARS WORK_INJ=1 counts by year. It includes a comprehensive analysis of trends, coding completeness, and comparisons with matched studies, providing a more nuanced understanding of the data. The main analysis contains appropriate comparisons, including the MAR-adjusted series and sensitivity analyses.
+
+3. **Conclusions and evidence support**: The conclusions are proportionate to the evidence presented. The manuscript acknowledges the limitations of the data, such as the potential for coding errors and the lack of a denominator for incidence rates. The discussion appropriately handles competing explanations for the rise in unknown shares and provides a balanced view of the findings.
+
+4. **Journal fit and reviewer demands**: The manuscript meets the scope and requirements of Injury Prevention. It is an original research article that addresses a public health issue, fits within the journal's focus on injury prevention, and adheres to the journal's formatting and submission guidelines. Reviewers would likely demand further clarification on the interpretation of the MAR-adjusted series and a more detailed discussion of the limitations of the matched study comparison.
+
+## Verification of v4 gate B items
+
+- **P1-a**: FIXED. The 2000-2009 estimates are reported in the Results and Appendix Table A1.
+- **P1-b**: FIXED. The MAR series is defined as applying the work-related share under a non-informative missingness assumption.
+- **P1-c**: FIXED. The manuscript includes the HC1 and Newey-West HAC lag 1-3 results for the 2010-2024 slope differences.
+- **P1-d**: FIXED. The Data availability statement now points to the public GitHub URL.
+- **P1-e**: FIXED. The exact inverse ratios are referred to in the Methods and Results.
+- **P1-f**: FIXED. The Abstract now reads "slope difference vs all traffic fatalities p=0.076".
+- **P2 items**: FIXED. The Discussion adds "without a WORK_INJ=1 decedent" and "manually defined" for code 7.
+
+## Problems (P0 / P1 / P2)
+
+- **No P0 remains**: There are no issues that would be fatal to credibility or journal acceptance.
+
+## Verdict
+
+- **Accept**: The manuscript meets the journal's scope and requirements and provides a valuable contribution to the field of injury prevention. The evidence is robust, and the conclusions are proportionate to the evidence presented.
+
+## Top 3 fixes
+
+- **No further mandatory fix is needed**: The manuscript is ready for acceptance as it meets all the requirements and addresses the reviewer's concerns.

@@ -10,7 +10,7 @@
 
 **Abstract word count:** 250 words
 
-**Figures and tables:** 2 figures and 2 tables (main text); 1 supplementary table (Appendix Table A1)
+**Figures and tables:** 2 figures and 2 tables (main text); 2 supplementary tables (Appendix Tables A1 and A2)
 
 **Keywords:** work-related injury; road traffic crash; FARS; WORK_INJ; occupational safety; coding completeness
 
@@ -146,7 +146,7 @@ FARS recorded 24,102 work-related road traffic deaths over 25 years, a declining
 
 **Ethics approval:** Not required, because the study used publicly available de-identified administrative data.
 
-**Data availability statement:** FARS data are publicly available from the National Highway Traffic Safety Administration. The analysis plan, derived panels, analytic code and result files will be deposited in a public repository upon acceptance.
+**Data availability statement:** FARS data are publicly available from the National Highway Traffic Safety Administration. The analysis plan, derived panels, analytic code and result files are openly available at https://github.com/wangchengxuanjunhui/fars-work-related-fatal-crashes.
 
 **Provenance and peer review:** Not commissioned; externally peer reviewed.
 

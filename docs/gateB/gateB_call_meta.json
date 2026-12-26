@@ -265,5 +265,93 @@
    "text_chars": 4292,
    "sha256": "6a27ca054adc583a528cc7318a58f6c7c8369bd9734149007ea0019d92229734"
   }
+ ],
+ "v5": [
+  {
+   "file": "gateB_en_v5_deepseek_raw.json",
+   "provider": "deepseek",
+   "model": "deepseek-v4-pro",
+   "ok": true,
+   "finish_reason": "stop",
+   "elapsed_sec": 105.3,
+   "requested_at": "2026-12-27T05:10:37",
+   "usage": {
+    "prompt_tokens": 18209,
+    "completion_tokens": 13300,
+    "total_tokens": 31509,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 11240,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 18209
+   },
+   "text_chars": 8563,
+   "sha256": "7375d029ea1d39f3263186a3ca186e2bce804b21e29689f221ee0d428f67a9a9"
+  },
+  {
+   "file": "gateB_en_v5_ling_raw.json",
+   "provider": "siliconflow",
+   "model": "inclusionAI/Ling-flash-2.0",
+   "ok": true,
+   "finish_reason": "stop",
+   "elapsed_sec": 33.1,
+   "requested_at": "2026-12-27T05:10:37",
+   "usage": {
+    "prompt_tokens": 22223,
+    "completion_tokens": 1921,
+    "total_tokens": 24144,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 22223
+   },
+   "text_chars": 6848,
+   "sha256": "4ed1179dd40ab6bbb46dfc94c15e3f23ae00916bdf760214ca0d687332c37f03"
+  },
+  {
+   "file": "gateB_en_v5_seed_raw.json",
+   "provider": "siliconflow",
+   "model": "ByteDance-Seed/Seed-OSS-36B-Instruct",
+   "ok": true,
+   "finish_reason": "stop",
+   "elapsed_sec": 58.7,
+   "requested_at": "2026-12-27T05:10:37",
+   "usage": {
+    "prompt_tokens": 22507,
+    "completion_tokens": 2356,
+    "total_tokens": 24863,
+    "completion_tokens_details": {
+     "reasoning_tokens": 910
+    },
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 22507
+   },
+   "text_chars": 5771,
+   "sha256": "200df4289d945fa5a4dd7b1242311b69742fa283301885eab79922d5fa9caa28"
+  },
+  {
+   "file": "gateB_en_v5_zhipu_raw.json",
+   "provider": "zhipu",
+   "model": "glm-4-flash",
+   "ok": true,
+   "finish_reason": "stop",
+   "elapsed_sec": 12.6,
+   "requested_at": "2026-12-27T05:10:37",
+   "usage": {
+    "completion_tokens": 629,
+    "prompt_tokens": 18845,
+    "total_tokens": 19474
+   },
+   "text_chars": 3104,
+   "sha256": "5fe6266f9388f37600567d1c4d22449be5b4ca2eee0a6b9796a8d1a0a2c34432"
+  }
  ]
 }

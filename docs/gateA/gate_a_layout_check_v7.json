@@ -1,0 +1,247 @@
+{
+ "generated": "2026-12-27 05:07:55",
+ "documents": {
+  "main": {
+   "scope": "main",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v7_InjuryPrevention.pdf",
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v7_InjuryPrevention.docx",
+   "pdf_sha256": "72bea1aaf99313f91af142097e60df8c82f4c9535fb285c0965229b7f84d3d98",
+   "docx_sha256": "1d935832d14ea0115f259df2ed8b678ea08d006e488962393c21bd521f008e26",
+   "pages": 12,
+   "page_size_a4": true,
+   "out_of_page_blocks": [],
+   "placeholders": [],
+   "backticks": [],
+   "per_page": [
+    {
+     "page": 1,
+     "chars": 2455,
+     "text_bbox": [
+      72.0,
+      72.8,
+      525.5,
+      806.7
+     ],
+     "page_size_pt": [
+      595.3,
+      841.9
+     ],
+     "drawings_min_margin_pt": 0
+    },
+    {
+     "page": 2,
+     "chars": 2757,
+     "text_bbox": [
+      72.0,
+      72.5,
+      523.4,
+      806.7
+     ],
+     "page_size_pt": [
+      595.3,
+      841.9
+     ],
+     "drawings_min_margin_pt": 0
+    },
+    {
+     "page": 3,
+     "chars": 2974,
+     "text_bbox": [
+      72.0,
+      72.5,
+      525.7,
+      806.7
+     ],
+     "page_size_pt": [
+      595.3,
+      841.9
+     ],
+     "drawings_min_margin_pt": 0
+    },
+    {
+     "page": 4,
+     "chars": 3125,
+     "text_bbox": [
+      72.0,
+      72.5,
+      525.2,
+      806.7
+     ],
+     "page_size_pt": [
+      595.3,
+      841.9
+     ],
+     "drawings_min_margin_pt": 0
+    },
+    {
+     "page": 5,
+     "chars": 2950,
+     "text_bbox": [
+      72.0,
+      72.5,
+      526.0,
+      806.7
+     ],
+     "page_size_pt": [
+      595.3,
+      841.9
+     ],
+     "drawings_min_margin_pt": 0
+    },
+    {
+     "page": 6,
+     "chars": 3279,
+     "text_bbox": [
+      72.0,
+      72.5,
+      536.4,
+      806.7
+     ],
+     "page_size_pt": [
+      595.3,
+      841.9
+     ],
+     "drawings_min_margin_pt": 0
+    },
+    {
+     "page": 7,
+     "chars": 3496,
+     "text_bbox": [
+      72.0,
+      72.5,
+      536.2,
+      806.7
+     ],
+     "page_size_pt": [
+      595.3,
+      841.9
+     ],
+     "drawings_min_margin_pt": 0
+    },
+    {
+     "page": 8,
+     "chars": 3634,
+     "text_bbox": [
+      72.0,
+      72.5,
+      525.1,
+      806.7
+     ],
+     "page_size_pt": [
+      595.3,
+      841.9
+     ],
+     "drawings_min_margin_pt": 0
+    },
+    {
+     "page": 9,
+     "chars": 3403,
+     "text_bbox": [
+      72.0,
+      72.6,
+      524.8,
+      806.7
+     ],
+     "page_size_pt": [
+      595.3,
+      841.9
+     ],
+     "drawings_min_margin_pt": 0
+    },
+    {
+     "page": 10,
+     "chars": 4072,
+     "text_bbox": [
+      72.0,
+      72.5,
+      525.0,
+      806.7
+     ],
+     "page_size_pt": [
+      595.3,
+      841.9
+     ],
+     "drawings_min_margin_pt": 0
+    },
+    {
+     "page": 11,
+     "chars": 2582,
+     "text_bbox": [
+      72.0,
+      72.6,
+      526.4,
+      806.7
+     ],
+     "page_size_pt": [
+      595.3,
+      841.9
+     ],
+     "drawings_min_margin_pt": 707.38
+    },
+    {
+     "page": 12,
+     "chars": 695,
+     "text_bbox": [
+      72.0,
+      72.7,
+      516.1,
+      806.7
+     ],
+     "page_size_pt": [
+      595.3,
+      841.9
+     ],
+     "drawings_min_margin_pt": 0
+    }
+   ]
+  },
+  "appendix": {
+   "scope": "appendix",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v7_InjuryPrevention.pdf",
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v7_InjuryPrevention.docx",
+   "pdf_sha256": "33fb72144db20e26ab91af812e3ab1b5b9ab872cbe883447794b5158f6e9f30b",
+   "docx_sha256": "7ca962564c763ead6470acfef4aa85012ac10868b77abeaa3217d72e3c9a9ce2",
+   "pages": 2,
+   "page_size_a4": true,
+   "out_of_page_blocks": [],
+   "placeholders": [],
+   "backticks": [],
+   "per_page": [
+    {
+     "page": 1,
+     "chars": 3026,
+     "text_bbox": [
+      72.0,
+      72.7,
+      527.5,
+      806.7
+     ],
+     "page_size_pt": [
+      595.3,
+      841.9
+     ],
+     "drawings_min_margin_pt": 647.38
+    },
+    {
+     "page": 2,
+     "chars": 1543,
+     "text_bbox": [
+      72.0,
+      72.5,
+      524.1,
+      806.7
+     ],
+     "page_size_pt": [
+      595.3,
+      841.9
+     ],
+     "drawings_min_margin_pt": 735.1
+    }
+   ]
+  }
+ },
+ "all_a4": true,
+ "all_bounds_ok": true,
+ "all_no_placeholders": true,
+ "all_no_backticks": true
+}

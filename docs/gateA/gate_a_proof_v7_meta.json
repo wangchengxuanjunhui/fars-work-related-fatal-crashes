@@ -1,0 +1,425 @@
+{
+ "generated": "2026-12-27 05:07:52",
+ "source_main": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\Manuscript_en_v7_InjuryPrevention.md",
+ "source_main_sha256": "87462fe9dedbaf381c15a9d6f0040b3dbe8741a9be1d10435edb11185944c96e",
+ "source_appendix": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\Appendix_en_v7_InjuryPrevention.md",
+ "source_appendix_sha256": "ae5c0b4cf34b5c6ca88467a4ec8465bb94c5152fdd638a7e01edaa36bd744137",
+ "main": {
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v7_InjuryPrevention.docx",
+  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v7_InjuryPrevention.pdf",
+  "docx_sha256": "1d935832d14ea0115f259df2ed8b678ea08d006e488962393c21bd521f008e26",
+  "pdf_sha256": "72bea1aaf99313f91af142097e60df8c82f4c9535fb285c0965229b7f84d3d98",
+  "pdf_pages": 12,
+  "blocks": 119,
+  "counts": {
+   "title": 1,
+   "h1": 10,
+   "h2": 13,
+   "p": 57,
+   "bullet": 7,
+   "refitem": 29,
+   "table": 2
+  },
+  "page_map": [
+   {
+    "page": 1,
+    "chars": 2422,
+    "head": "Page 1 of 12 Work-related road traffic fatalities in the United States, 2000– 2024: a 25-year single-source FARS series, WORK_INJ "
+   },
+   {
+    "page": 2,
+    "chars": 2720,
+    "head": "Page 2 of 12 Conclusions: The observed series declined; after 2010 it had no significant trend but a lower slope than all traffic "
+   },
+   {
+    "page": 3,
+    "chars": 2937,
+    "head": "Page 3 of 12 Acosta et al matched 2011–2014 data (3,822 crashes, 4,060 workers, 3,581 drivers) [7]. Neither provides a 25-year sin"
+   },
+   {
+    "page": 4,
+    "chars": 3093,
+    "head": "Page 4 of 12 annual percentage change as (exp(β)−1)×100 and R². A Poisson model with year alone, adjusted for Pearson overdispersi"
+   },
+   {
+    "page": 5,
+    "chars": 2914,
+    "head": "Page 5 of 12 Ethics and reproducibility FARS is a public de-identified dataset, so this analysis required no ethical approval and "
+   },
+   {
+    "page": 6,
+    "chars": 3239,
+    "head": "Page 6 of 12 Unknown and redacted coding The national unknown share ranged from 3.23% in 2017 to 17.02% in 2000. Under the jump ru"
+   },
+   {
+    "page": 7,
+    "chars": 3458,
+    "head": "Page 7 of 12 1,849.601, df 4, p<0.001, Cramér V 0.0718). Daylight crashes were 5,658 (62.85%) among work-related crashes versus 45"
+   },
+   {
+    "page": 8,
+    "chars": 3595,
+    "head": "Page 8 of 12 align with documented variation in external cause coding completeness [19,20]. California alone recorded 2,954 unknow"
+   },
+   {
+    "page": 9,
+    "chars": 3363,
+    "head": "Page 9 of 12 Declarations Contributors: Chengxuan Wang designed the study, analysed the data, wrote the manuscript and approved th"
+   },
+   {
+    "page": 10,
+    "chars": 4025,
+    "head": "Page 10 of 12 12. Ore T, Fosbroke DE. Motor vehicle fatalities in the United States construction industry. Accid Anal Prev. 1997;2"
+   },
+   {
+    "page": 11,
+    "chars": 2392,
+    "head": "Page 11 of 12 Tables Table 1. National work-related road traffic fatalities and fatal crashes, selected years, 2000–2024 Year All "
+   },
+   {
+    "page": 12,
+    "chars": 688,
+    "head": "Page 12 of 12 Figure legends Figure 1. National work-related road traffic fatalities and reporting shares, 2000–2024. (A) Annual c"
+   }
+  ]
+ },
+ "appendix": {
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v7_InjuryPrevention.docx",
+  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v7_InjuryPrevention.pdf",
+  "docx_sha256": "7ca962564c763ead6470acfef4aa85012ac10868b77abeaa3217d72e3c9a9ce2",
+  "pdf_sha256": "33fb72144db20e26ab91af812e3ab1b5b9ab872cbe883447794b5158f6e9f30b",
+  "pdf_pages": 2,
+  "blocks": 9,
+  "counts": {
+   "title": 1,
+   "h1": 0,
+   "h2": 2,
+   "p": 4,
+   "bullet": 0,
+   "refitem": 0,
+   "table": 2
+  },
+  "page_map": [
+   {
+    "page": 1,
+    "chars": 2868,
+    "head": "Page 1 of 2 Appendix Work-related road traffic fatalities in the United States, 2000–2024: a 25-year single- source FARS series, W"
+   },
+   {
+    "page": 2,
+    "chars": 1461,
+    "head": "Page 2 of 2 Table A2. Slope difference between work-related and all traffic fatality trends, 2010– 2024: HC1 and Newey–West HAC ro"
+   }
+  ]
+ },
+ "word_pdf": {
+  "main": {
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v7_InjuryPrevention.docx",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Manuscript_en_v7_InjuryPrevention.pdf",
+   "pages": 12
+  },
+  "appendix": {
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v7_InjuryPrevention.docx",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关致命道路事故\\GateA_proof_Appendix_en_v7_InjuryPrevention.pdf",
+   "pages": 2
+  }
+ },
+ "pdf_text_checks": [
+  {
+   "key": "Work-related road traffic fatalities in the United States, 2000",
+   "present": true
+  },
+  {
+   "key": "Abstract",
+   "present": true
+  },
+  {
+   "key": "Key messages",
+   "present": true
+  },
+  {
+   "key": "What is already known on this topic",
+   "present": true
+  },
+  {
+   "key": "Introduction",
+   "present": true
+  },
+  {
+   "key": "Methods",
+   "present": true
+  },
+  {
+   "key": "Results",
+   "present": true
+  },
+  {
+   "key": "Discussion",
+   "present": true
+  },
+  {
+   "key": "Declarations",
+   "present": true
+  },
+  {
+   "key": "References",
+   "present": true
+  },
+  {
+   "key": "Table 1.",
+   "present": true
+  },
+  {
+   "key": "Table 2.",
+   "present": true
+  },
+  {
+   "key": "Figure 1.",
+   "present": true
+  },
+  {
+   "key": "Figure 2.",
+   "present": true
+  },
+  {
+   "key": "24,102",
+   "present": true
+  },
+  {
+   "key": "23,025",
+   "present": true
+  },
+  {
+   "key": "8.31",
+   "present": true
+  },
+  {
+   "key": "81.74",
+   "present": true
+  },
+  {
+   "key": "27,700",
+   "present": true
+  },
+  {
+   "key": "Data availability statement",
+   "present": true
+  },
+  {
+   "key": "74.62",
+   "present": true
+  },
+  {
+   "key": "91.28",
+   "present": true
+  },
+  {
+   "key": "32,301.0",
+   "present": true
+  },
+  {
+   "key": "27,681.5",
+   "present": true
+  },
+  {
+   "key": "Inj Prev",
+   "present": true
+  },
+  {
+   "key": "29",
+   "present": true
+  },
+  {
+   "key": "2,997",
+   "present": true
+  },
+  {
+   "key": "250",
+   "present": true
+  },
+  {
+   "key": "Patient and public involvement",
+   "present": true
+  },
+  {
+   "key": "STROBE",
+   "present": true
+  },
+  {
+   "key": "Appendix Table A1",
+   "present": true
+  },
+  {
+   "key": "Appendix Table A2",
+   "present": true
+  },
+  {
+   "key": "2000–2009",
+   "present": true
+  },
+  {
+   "key": "−3.421",
+   "present": true
+  },
+  {
+   "key": "−3.507",
+   "present": true
+  },
+  {
+   "key": "6.755",
+   "present": true
+  },
+  {
+   "key": "6.736",
+   "present": true
+  },
+  {
+   "key": "0.052",
+   "present": true
+  },
+  {
+   "key": "0.040",
+   "present": true
+  },
+  {
+   "key": "fars-work-related-fatal-crashes",
+   "present": true
+  },
+  {
+   "key": "2 supplementary tables",
+   "present": true
+  },
+  {
+   "key": "Appendix Tables A1 and A2",
+   "present": true
+  }
+ ],
+ "pdf_text_checks_appendix": [
+  {
+   "key": "Table A1",
+   "present": true
+  },
+  {
+   "key": "Exclude 2020–2021",
+   "present": true
+  },
+  {
+   "key": "Exclude 2024",
+   "present": true
+  },
+  {
+   "key": "Exclude 2000",
+   "present": true
+  },
+  {
+   "key": "2010–2019 only",
+   "present": true
+  },
+  {
+   "key": "Drop 21 unstable states",
+   "present": true
+  },
+  {
+   "key": "Drop five highest-unknown states",
+   "present": true
+  },
+  {
+   "key": "−0.639",
+   "present": true
+  },
+  {
+   "key": "2.709",
+   "present": true
+  },
+  {
+   "key": "1.157",
+   "present": true
+  },
+  {
+   "key": "1.222",
+   "present": true
+  },
+  {
+   "key": "All 16 rows are prespecified",
+   "present": true
+  },
+  {
+   "key": "Table A2",
+   "present": true
+  },
+  {
+   "key": "HC1 and Newey–West HAC",
+   "present": true
+  },
+  {
+   "key": "2000–2009",
+   "present": true
+  },
+  {
+   "key": "−3.421",
+   "present": true
+  },
+  {
+   "key": "−3.507",
+   "present": true
+  },
+  {
+   "key": "6.755",
+   "present": true
+  },
+  {
+   "key": "6.736",
+   "present": true
+  },
+  {
+   "key": "0.052",
+   "present": true
+  },
+  {
+   "key": "0.040",
+   "present": true
+  },
+  {
+   "key": "0.01231",
+   "present": true
+  },
+  {
+   "key": "2.278",
+   "present": true
+  },
+  {
+   "key": "1.900",
+   "present": true
+  },
+  {
+   "key": "2.109",
+   "present": true
+  },
+  {
+   "key": "2.204",
+   "present": true
+  },
+  {
+   "key": "Manuscript_en_v7_InjuryPrevention.md",
+   "present": true
+  },
+  {
+   "key": "Tables A1 and A2 referenced in the main text",
+   "present": true
+  }
+ ],
+ "pdf_absent_checks": [
+  {
+   "key": "1 supplementary table",
+   "absent": true
+  }
+ ],
+ "pdf_absent_checks_appendix": [
+  {
+   "key": "`",
+   "absent": true
+  }
+ ],
+ "all_text_checks_pass": true,
+ "all_text_checks_pass_appendix": true
+}

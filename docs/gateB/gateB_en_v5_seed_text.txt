@@ -1,0 +1,58 @@
+## Answers to four gate questions  
+
+### 1. Contribution in one sentence: is it supported by the evidence actually shown?  
+The study contributes a 25-year single-source FARS series of work-related traffic fatalities (24,102 deaths), documenting declining overall trends, state-year coding discontinuities (8.49% unknown/redacted shares), and external consistency with matched CFOI studies—all supported by complete data validation (245+796 assertions passed), trend analyses (log-linear/quasi-Poisson), sensitivity checks (16 scenarios), and state-level audits (56+ jumps across 21 states).  
+
+### 2. How much stronger is it than the simplest reasonable benchmark, and does the main analysis contain the appropriate comparison?  
+Far stronger than a plain table of counts: it adds **trend inference** (annual percentage changes, slope differences vs all traffic fatalities), **measurement validation** (MAR adjustment, unknown/redacted audits), **composition analysis** (person type, roadway environment), and **external calibration** (CFOI matched ratios). The main analysis appropriately compares work-related trends to *all traffic fatalities* (to contextualize slope differences) and uses sensitivity analyses to address coding uncertainty—key gaps in basic tabular summaries.  
+
+### 3. Do the conclusions exceed what the evidence supports? Are competing explanations for the unknown-share rise handled adequately?  
+Conclusions are mostly appropriately cautious:  
+- Claims about "lower slope than all traffic deaths" (observed, p=0.036) and "declining overall series" are supported by statistical tests.  
+- Coding discontinuities are framed as *reporting practice* (not real mortality) and mitigated by sensitivity analyses (dropping unstable states/high-unknown cells).  
+- The only potential overreach is calling the "static scaling" (27,700–32,300 deaths) an "order of magnitude"—but this is explicitly labeled as *illustrative*, not a burden estimate. Competing explanations for unknown shares (e.g., real mortality changes) are dismissed by linking jumps to documented coding variability [19,20] and state-level audit results.  
+
+### 4. Would Injury Prevention send it for review/accept its scope, and what would reviewers demand?  
+**Yes, it fits Injury Prevention’s scope** (public health-focused, data-driven, policy-relevant) and meets all stated requirements:  
+- Word count (2,997) and abstract (250) under limits.  
+- Key Messages (three headings), PPI statement, Data Availability, STROBE (33/34 items), ORCID, no "accident", Vancouver references (29, 13 from IP 2021–26).  
+- Figures/tables (2+2 main + 2 supplementary = 6 total, under limit).  
+Reviewers might demand:  
+- Confirmation the GitHub repo is updated to v7 (currently planned post-Gate B).  
+- Minor clarification on redacted code (code 7) operationalization (already cites ref 29, but could expand).  
+- Explicit statement that "upper bound" is not a validity claim (already in text, but could emphasize).  
+
+
+## Verification of v4 gate B items  
+
+| Item | Status | Evidence from v7 |  
+|------|--------|------------------|  
+| **P1-a (all prespecified windows reported)** | FIXED | Methods list 4 main windows + 2000–2009/2010–2019 in Appendix A1; Results report 2000–2009 estimates; Appendix A1 has 16 rows (all scenarios). |  
+| **P1-b (MAR naming/assumption)** | FIXED | Methods: "MAR series applying the work-related share among classified decedents under a non-informative missingness assumption"; Discussion: "assumes non-informative missingness and is not an estimate of true burden." |  
+| **P1-c (serial-correlation robustness)** | FIXED | Appendix A2 reports HC1 + Newey-West HAC lags 1–3 for 2010–2024 slope differences; Limitations: "observed contrast remained significant at HAC lags 1–3 while MAR contrast was nominally significant at lags 2–3." |  
+| **P1-d (Data availability)** | FIXED | No longer "upon acceptance"; states: "analysis plan, derived panels, analytic code and result files are openly available at the public GitHub URL." |  
+| **P1-e (exact inverse ratios)** | FIXED | Methods/Results refer to exact ratios (4,060/3,535, 1,044/779) instead of labeling approximations "exact"; retains scaled values (27,681.5; 32,301.0). |  
+| **P1-f (abstract comparison object)** | FIXED | Abstract: "slope difference vs all traffic fatalities p=0.076" (previously unclear). |  
+| **Accepted P2 items** | FIXED | Discussion adds "without a WORK_INJ=1 decedent" to comparison group; Methods uses "manually defined" for code 7; v6 Appendix table count fixed to 2 ("2 supplementary tables"). |  
+
+
+## Problems (P0 / P1 / P2)  
+
+**No P0 remains** (all gate B items fixed, no fatal flaws in evidence or compliance).  
+
+**P1 (should fix: material weakness)**  
+- None critical—all limitations are explicitly addressed (e.g., MAR assumptions, coding jumps).  
+
+**P2 (optional improvement)**  
+- Minor: Expand Methods on why code 7 (redacted) was labeled "manually defined" (currently cites ref 29 but could clarify NHTSA/Iowa-specific rationale).  
+- Minor: Ensure GitHub repo is updated to v7 *before* submission (currently planned post-Gate B).  
+
+
+## Verdict  
+**Accept**—meets all Injury Prevention requirements, evidence strongly supports contributions, limitations are transparent, and gate B items are fully resolved.  
+
+
+## Top 3 fixes  
+1. **Update GitHub repo to v7** (final anonymous read-back) before submission to fulfill Data Availability commitments.  
+2. **Minor clarification** in Methods: Explicitly state why code 7 (Iowa 2020–2024) was classified as "manually defined" (e.g., NHTSA archive notes).  
+3. **Emphasize** in Results/Discussion that the "upper bound" series is purely sensitivity-based (already noted, but reinforcing avoids misinterpretation).
